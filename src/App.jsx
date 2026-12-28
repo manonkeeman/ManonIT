@@ -35,8 +35,6 @@ const ArticleRoute = lazy(() => import("./pages/ArticlesJournal/ArticleRoute.jsx
 const Privacy  = lazy(() => import("./pages/Privacy.jsx"));
 const Colofon  = lazy(() => import("./pages/Colofon.jsx"));
 
-// Unlisted pricing pages — not in nav, not indexed
-const OfferteDavidBroeksma = lazy(() => import("./pages/Offerte.jsx"));
 
 // Prefetch alles zodra browser idle is — zodat scrollen geen laadtijd geeft
 const prefetch = () => {
@@ -364,18 +362,6 @@ function AppRoutes() {
                 {/* Redirects */}
                 <Route path="/frontend"            element={<Navigate to="/frontendvredestein"   replace />} />
                 <Route path="/webdesignacupunture" element={<Navigate to="/webdesignacupuncture" replace />} />
-
-                {/* Unlisted — prijspagina per klant (niet in nav, noindex) */}
-                <Route
-                    path="/offerte/david-broeksma"
-                    element={
-                        <Layout>
-                            <Suspense fallback={<PageLoader />}>
-                                <OfferteDavidBroeksma />
-                            </Suspense>
-                        </Layout>
-                    }
-                />
 
                 {/* 404 */}
                 <Route path="*" element={<Layout><Helmet><title>Pagina niet gevonden · ManonIT</title><meta name="robots" content="noindex, follow" /></Helmet><div style={{ padding: 24 }}>Page not found</div></Layout>} />
