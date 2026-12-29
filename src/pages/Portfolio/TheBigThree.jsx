@@ -230,7 +230,7 @@ export default function TheBigThree() {
         .bt-badge {
           font-size: .7rem; font-weight: 700; letter-spacing: .1em;
           text-transform: uppercase;
-          background: var(--accent); color: var(--bordeaux);
+          background: var(--accent); color: var(--on-accent);
           padding: 3px 10px; border-radius: 99px;
         }
         .bt-label {

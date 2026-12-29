@@ -35,7 +35,7 @@ export default function Footer() {
             <div className="footer-inner">
                 {/* Col 1 — Brand */}
                 <div className="footer-col footer-brand">
-                    <img src="/logo-compact-light.svg" alt="ManonIT" width="176" height="44" style={{ borderRadius: 0 }} />
+                    <img src="/logo-compact-light.svg" alt="ManonIT" width="135" height="44" style={{ borderRadius: 0 }} />
                     <p className="footer-tagline">{t('footer.tagline')}</p>
                     <div className="footer-socials">
                         <a href="https://github.com/manonkeeman" target="_blank" rel="noreferrer" aria-label="GitHub"><FaGithub /></a>
@@ -109,8 +109,9 @@ export default function Footer() {
         .footer {
           --f-text: var(--muted);
           --f-dim:  var(--muted);
-          --f-line: rgba(0,0,0,.1);
-          background: var(--bg-alt);
+          --f-line: var(--border);
+          --card: rgba(251,246,238,.1);
+          background: var(--dark);
           color: var(--text);
           padding: 0 20px 24px;
           font-size: .9rem;
@@ -127,7 +128,7 @@ export default function Footer() {
         .footer-cta h2 { color: var(--text); margin: 0 0 6px; font-size: clamp(22px, 2.6vw, 30px); }
         .footer-cta p { color: var(--f-text); margin: 0; }
         .footer-cta-btns { display: flex; gap: 12px; flex-wrap: wrap; }
-        .footer-cta-wa { color: var(--text); border-color: rgba(0,0,0,.18); background: transparent; }
+        .footer-cta-wa { color: var(--text); border-color: var(--border); background: transparent; }
         .footer-cta-wa svg { color: #25D366; }
         .footer-cta-wa:hover { border-color: var(--text); }
 
@@ -167,7 +168,7 @@ export default function Footer() {
           color: var(--text); font-size: 1.05rem;
           transition: background .2s ease, color .2s ease, transform .2s ease;
         }
-        .footer .footer-socials a:hover { background: var(--text); color: #0A0908; }
+        .footer .footer-socials a:hover { background: var(--text); color: var(--dark); }
 
         .footer-bottom {
           max-width: 1160px; margin: 0 auto;

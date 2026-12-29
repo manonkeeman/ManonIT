@@ -9,17 +9,13 @@ import Navbar from "./assets/Components/Navbar.jsx";
 import Footer from "./assets/Components/Footer.jsx";
 import StickyWhatsApp from "./assets/Components/StickyWhatsApp.jsx";
 import CookieConsent from "./assets/Components/CookieConsent.jsx";
-import Preloader from "./assets/Components/Preloader.jsx";
 import Seo from "./assets/Components/Seo.jsx";
 import { Helmet } from "react-helmet-async";
 
-// Hero — altijd direct geladen (above the fold)
-import Hero from "./pages/Hero.jsx";
+// Homepage: altijd direct geladen
+import Home from "./pages/Home.jsx";
 
-// Home secties — lazy: eigen chunks, meteen geprefetcht na hero
-const Services      = lazy(() => import("./pages/Services.jsx"));
 const Portfolio     = lazy(() => import("./pages/Portfolio.jsx"));
-const Testimonials  = lazy(() => import("./pages/Testimonials.jsx"));
 const Contact       = lazy(() => import("./pages/Contact.jsx"));
 
 // Detail pages — lazy loaded (only fetched when user navigates there)
@@ -38,7 +34,6 @@ const Colofon  = lazy(() => import("./pages/Colofon.jsx"));
 
 // Prefetch alles zodra browser idle is — zodat scrollen geen laadtijd geeft
 const prefetch = () => {
-    import("./pages/Services.jsx");
     import("./pages/Portfolio.jsx");
     import("./pages/Contact.jsx");
     import("./pages/About.jsx");
@@ -69,7 +64,6 @@ function Layout({ children }) {
 
     return (
         <>
-            <Preloader />
             <Navbar />
             <main>{children}</main>
             <Footer />
@@ -179,18 +173,15 @@ export default function App() {
 function AppRoutes() {
     return (
         <Routes>
-                {/* Home — Hero direct, rest lazy (geprefetcht bij idle) */}
+                {/* Home: direct geladen, alleen het contactformulier lazy */}
                 <Route
                     path="/"
                     element={
                         <Layout>
                             <HomeSeo />
-                            <section id="home" className="section"><Hero /></section>
+                            <Home />
                             <Suspense fallback={null}>
-                                <Services />
-                                <Portfolio />
-                                <Testimonials />
-                                <section id="contact"   className="section"><Contact /></section>
+                                <section id="contact" className="hm-contact"><Contact /></section>
                             </Suspense>
                         </Layout>
                     }

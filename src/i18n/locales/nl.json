@@ -1021,15 +1021,24 @@
       "alt": "Omslag van het boek 147 Hoofdstraat"
     }
   },
-  "cine": {
-    "eyebrow": "ManonIT · Webdesign & development",
+  "home": {
     "line1": "De meeste websites worden gelezen.",
     "line2": "Die van mij worden beleefd.",
     "sub": "Ontwerp, code en teksten van één persoon, voor ondernemers, makers en verhuurders.",
-    "practice": "De aanpak",
-    "p1": "Een pagina is iets waar je naar kijkt.",
-    "p2": "Een wereld is iets waar je in staat.",
-    "scroll": "Scroll",
-    "loading": "Laden"
+    "workA": "Kijk rond in",
+    "workB": "recent werk.",
+    "workSub": "Kies een project en zie wat erin zit.",
+    "allWork": "Bekijk al het werk",
+    "reviewsTitle": "Echte klanten, eigen woorden.",
+    "stepsTitle": "Eerst zien, dan kiezen.",
+    "allSteps": "Alle stappen bekijken",
+    "priceA": "Eén vast maandbedrag,",
+    "priceB": "één aanspreekpunt.",
+    "barLabel": "Op deze pagina",
+    "quotes": {
+      "saskia": "Professioneel, doortastend en meedenkend! Een verademing.",
+      "villa": "Ineens hoefde ik geen Excel-sheet meer te vervloeken.",
+      "marie": "Manon dank je wel, voor het luisteren, het bouwen…"
+    }
   }
 }

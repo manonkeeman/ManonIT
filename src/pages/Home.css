@@ -1,0 +1,130 @@
+/* Homepage in de brand guide-stijl: bordeaux, crème, oranje, Roboto Slab 500 */
+main:has(.hm-hero){ background:#5C1A1B }
+.hm-in{ max-width:1160px; margin:0 auto }
+.hm-section{ padding:clamp(56px,7vw,100px) 24px; scroll-margin-top:var(--nav-h) }
+.hm-dark{ background:var(--bg) }
+.hm-section h2, .hm-contact h2{ font-size:clamp(1.85rem,3.4vw,2.85rem); line-height:1.15; margin:0 0 16px; text-wrap:balance }
+.hm-accent{ color:var(--accent) }
+
+/* Crème vlak: dezelfde variabelen, lichte waarden */
+.hm-cream{
+  --bg:#FBF6EE; --bg-alt:#FBF6EE; --card:#FFFFFF; --text:#2A1010; --muted:#8B4A2B; --accent-ink:#8B4A2B; --border:#E8E0D0;
+  background:var(--bg); color:var(--text);
+}
+.hm-cream h2, .hm-cream h3{ color:#5C1A1B }
+.hm-cream h2{ margin-bottom:36px }
+.hm-joined{ padding-top:0 }
+
+/* Verwijzing naar de volgende stap */
+.hm-next{
+  display:inline-flex; align-items:center; min-height:44px; font-weight:500;
+  text-decoration:underline !important; text-decoration-color:var(--accent) !important; text-underline-offset:6px; text-decoration-thickness:2px;
+}
+
+/* Opening */
+.hm-hero{ padding:clamp(28px,4vw,56px) 24px clamp(44px,6vw,80px) }
+.hm-hero-grid{ display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:40px 48px; align-items:center }
+.hm-hero h1{ font-size:clamp(2.2rem,4.5vw,3.8rem); line-height:1.1; margin:0 0 22px; overflow-wrap:break-word }
+.hm-hero h1 .hm-accent{ display:block }
+.hm-lead{ font-size:clamp(1.05rem,1.4vw,1.2rem); line-height:1.6; max-width:46ch; margin:0 0 28px }
+.hm-ctas{ display:flex; flex-wrap:wrap; gap:12px }
+.hm-proof{ margin:26px 0 0; font-size:1rem; line-height:1.6; color:var(--muted) }
+.hm-gate{ --open:0; position:relative; display:block; aspect-ratio:660/600 }
+.hm-gate-view{
+  position:absolute; inset:0; overflow:hidden;
+  clip-path:polygon(
+    calc(10% - 6.667% * var(--open)) 96.667%, calc(39.545% - 6.667% * var(--open)) 3.333%,
+    calc(90% + 6.667% * var(--open)) 3.333%, calc(60.455% + 6.667% * var(--open)) 96.667%);
+}
+.hm-gate-view img{ position:absolute; left:2.27%; top:0; width:136.36%; max-width:none; height:100%; object-fit:cover; border-radius:0 }
+.hm-gate svg{ position:absolute; inset:0; width:100%; height:100%; overflow:visible }
+.hm-slash{ stroke:var(--accent); stroke-width:34; stroke-linecap:round }
+.hm-slash--l{ transform:translateX(calc(var(--open) * -44px)) }
+.hm-slash--r{ transform:translateX(calc(var(--open) * 44px)) }
+
+/* Werk */
+.hm-work{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.5fr); grid-template-rows:auto 1fr; gap:12px 52px; align-items:start }
+.hm-work-pick > p{ margin:0 0 20px; color:var(--muted) }
+.hm-work-show{ grid-column:2; grid-row:1 / span 2; align-self:center }
+.hm-options{ display:grid; gap:10px }
+.hm-options button{
+  display:block; width:100%; text-align:left; font:inherit; color:var(--text); cursor:pointer;
+  padding:14px 18px; border-radius:14px; border:1px solid var(--border); background:transparent;
+  transition:background .2s ease, border-color .2s ease;
+}
+.hm-options button:hover{ border-color:var(--muted) }
+.hm-options button[aria-pressed="true"]{ background:#5C1A1B; border-color:var(--accent) }
+.hm-options button:focus-visible, .hm-bar a:focus-visible{ outline:3px solid var(--accent); outline-offset:3px }
+.hm-options strong{ display:block; font-weight:500; font-size:1.1rem }
+.hm-options span{ display:block; margin-top:2px; font-size:.92rem; line-height:1.5; color:var(--muted) }
+.hm-work-show img{ width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; border-radius:18px }
+.hm-tags{ list-style:none; margin:-22px 0 0; padding:0 14px; position:relative; display:flex; flex-wrap:wrap; justify-content:center; gap:8px }
+.hm-tags li{
+  padding:9px 16px; border-radius:999px; background:#FBF6EE; color:#5C1A1B; font-weight:500; font-size:.95rem; line-height:1.5;
+  animation:hm-tag .45s ease-out;
+}
+@keyframes hm-tag{ from{ opacity:0; transform:translateY(12px) } }
+
+/* Diensten */
+.hm-services{ list-style:none; margin:0 0 24px; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:28px 40px }
+.hm-services li{ display:flex; gap:16px }
+.hm-services svg{ flex:none; width:24px; height:24px; margin-top:2px; color:#5C1A1B }
+.hm-services h3{ font-size:1.2rem; margin:0 0 6px }
+.hm-services p{ margin:0; line-height:1.6 }
+
+/* Reviews */
+.hm-quotes{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:32px 40px }
+.hm-quotes figure{ margin:0; padding-top:22px; border-top:2px solid #5C1A1B }
+.hm-quotes blockquote{ margin:0 0 16px; font-family:var(--font-display); font-weight:500; font-size:1.35rem; line-height:1.4 }
+.hm-quote--google blockquote{ font-family:var(--font-ui); font-weight:400; font-size:1rem; line-height:1.6 }
+.hm-quotes figcaption{ color:var(--muted) }
+.hm-google{ display:flex; flex-wrap:wrap; align-items:center; gap:4px 24px; margin:24px 0 0; color:var(--muted) }
+
+/* Werkwijze */
+.hm-steps{ list-style:none; margin:0 0 24px; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:16px }
+.hm-steps li{ display:flex; flex-direction:column; gap:10px; padding:26px; border-radius:18px; border:1px solid var(--border); background:var(--card) }
+.hm-steps h3{ font-size:1.4rem; margin:0 }
+.hm-steps p{ margin:0; line-height:1.6; flex-grow:1 }
+.hm-steps .hm-fact{ flex-grow:0; font-weight:500; color:var(--muted) }
+
+/* Tarieven */
+.hm-price{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); gap:36px 64px; align-items:center }
+.hm-price > div > p{ line-height:1.65; margin:0 0 12px }
+.hm-plans{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:16px }
+.hm-plans article{ padding:26px; border-radius:18px; background:#FBF6EE; color:#2A1010 }
+.hm-plans h3{ display:flex; flex-wrap:wrap; align-items:center; gap:4px 10px; font-size:1.35rem; margin:0; color:#5C1A1B }
+.hm-plans small{ padding:3px 10px; border-radius:999px; background:#5C1A1B; color:#FBF6EE; font:500 .82rem/1.5 var(--font-ui) }
+.hm-plans p{ margin:0; line-height:1.55 }
+.hm-plans .hm-amount{ margin:8px 0 2px; font-family:var(--font-display); font-weight:500; font-size:3.1rem; line-height:1.1; color:#5C1A1B }
+.hm-plans .hm-terms{ margin-bottom:14px; font-size:.95rem; color:#8B4A2B }
+
+/* Zwevende sectiebalk */
+.hm-bar{
+  position:fixed; left:0; right:0; bottom:16px; z-index:40; display:flex; justify-content:center; pointer-events:none;
+  visibility:hidden; opacity:0; transform:translateY(12px); transition:opacity .25s ease, transform .25s ease, visibility 0s .25s;
+}
+.hm-bar.is-on{ visibility:visible; opacity:1; transform:none; transition-delay:0s }
+.hm-bar > div{ position:relative; overflow:hidden; display:flex; max-width:calc(100vw - 24px); padding:4px 8px; border-radius:999px; background:#1A1A1A; border:1px solid #8B4A2B; pointer-events:auto }
+.hm-bar a{ display:inline-flex; align-items:center; min-height:44px; padding:0 16px; font-size:.95rem; font-weight:500; white-space:nowrap }
+.hm-bar a[aria-current]{ color:var(--accent) }
+.hm-bar i{ position:absolute; left:0; right:0; bottom:0; height:3px; background:var(--accent); transform:scaleX(0); transform-origin:left }
+
+/* Contact */
+.hm-contact{ background:var(--bg); padding:clamp(56px,7vw,100px) 24px 120px; scroll-margin-top:var(--nav-h) }
+
+@media (max-width:920px){
+  .hm-hero-grid, .hm-price{ grid-template-columns:minmax(0,1fr) }
+  .hm-gate{ width:100%; max-width:520px; margin:0 auto }
+  .hm-work{ grid-template-columns:minmax(0,1fr); gap:24px }
+  .hm-work-show{ grid-column:1; grid-row:auto }
+  /* De WhatsApp-knop en de knop naar boven staan anders op de balk */
+  body:has(.hm-bar a[href="#contact"][aria-current]) .hm-bar{ visibility:hidden; opacity:0 }
+  body:has(.hm-bar.is-on) .sticky-wa{ bottom:84px }
+  body:has(.hm-bar) .scroll-to-top{ display:none }
+}
+@media (max-width:560px){
+  .hm-section, .hm-hero, .hm-contact{ padding-left:20px; padding-right:20px }
+  .hm-joined{ padding-top:0 }
+  .hm-bar > div{ overflow-x:auto; scrollbar-width:none }
+  .hm-bar a{ padding:0 8px; font-size:.82rem }
+}

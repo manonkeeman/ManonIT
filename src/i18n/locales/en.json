@@ -1021,15 +1021,24 @@
       "alt": "Cover of the book 147 Hoofdstraat"
     }
   },
-  "cine": {
-    "eyebrow": "ManonIT · Web design & development",
+  "home": {
     "line1": "Most websites are read.",
     "line2": "Mine are experienced.",
     "sub": "Design, code and copy from one person, for entrepreneurs, makers and holiday rentals.",
-    "practice": "The practice",
-    "p1": "A page is something you look at.",
-    "p2": "A world is something you're inside of.",
-    "scroll": "Scroll",
-    "loading": "Loading"
+    "workA": "Take a look at",
+    "workB": "recent work.",
+    "workSub": "Pick a project and see what went into it.",
+    "allWork": "View all work",
+    "reviewsTitle": "Real clients, their own words.",
+    "stepsTitle": "See first, then choose.",
+    "allSteps": "View all steps",
+    "priceA": "One fixed monthly fee,",
+    "priceB": "one point of contact.",
+    "barLabel": "On this page",
+    "quotes": {
+      "saskia": "Professional, decisive and collaborative! A breath of fresh air.",
+      "villa": "Suddenly I had no spreadsheet left to curse at.",
+      "marie": "Manon, thank you for listening, for building…"
+    }
   }
 }

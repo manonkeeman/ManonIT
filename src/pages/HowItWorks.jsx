@@ -184,7 +184,7 @@ export default function HowItWorks() {
                     font-size: .74rem; font-weight: 700; letter-spacing: .02em;
                 }
                 .wk-who--me { background: color-mix(in srgb, var(--accent) 16%, var(--bg)); color: var(--accent-ink); }
-                .wk-who--together { background: rgba(255,200,80,.16); color: #FFD27A; }
+                .wk-who--together { background: rgba(251,246,238,.16); color: #FBF6EE; }
                 .wk-who--client { background: #DDEBFF; color: #1d4b86; }
 
                 .wk-section { padding-top: 40px; }
@@ -203,7 +203,7 @@ export default function HowItWorks() {
                 }
                 .wk-line-fill {
                     display: block; width: 100%; height: 100%;
-                    background: linear-gradient(180deg, var(--accent), #ffb27a);
+                    background: linear-gradient(180deg, var(--accent), #8B4A2B);
                     transform-origin: top; transition: transform .15s linear;
                 }
 
@@ -225,7 +225,7 @@ export default function HowItWorks() {
                 .wk-step--r .wk-node { left: -29px; }
                 .wk-step.is-passed .wk-node { border-color: var(--accent); color: var(--accent-ink); }
                 .wk-step.is-active .wk-node {
-                    background: var(--accent); border-color: var(--accent); color: #fff;
+                    background: var(--accent); border-color: var(--accent); color: var(--on-accent);
                     transform: scale(1.1); box-shadow: 0 0 0 8px color-mix(in srgb, var(--accent) 18%, transparent);
                 }
 
@@ -238,7 +238,7 @@ export default function HowItWorks() {
                     content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px;
                     background: var(--border); transition: background .3s;
                 }
-                .wk-step.is-passed .wk-card::before { background: linear-gradient(180deg, var(--accent), #ffb27a); }
+                .wk-step.is-passed .wk-card::before { background: linear-gradient(180deg, var(--accent), #8B4A2B); }
                 .wk-card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(0,0,0,.09); }
                 .wk-step.is-active .wk-card { border-color: color-mix(in srgb, var(--accent) 50%, var(--border)); }
                 .wk-big {
@@ -264,14 +264,12 @@ export default function HowItWorks() {
                 .wk-detail.open > p { padding: 14px 0 22px; border-top-color: var(--border); }
 
                 .wk-end {
-                    max-width: 780px; margin: 10px auto 0; text-align: center; color: #fff;
-                    background: linear-gradient(135deg, var(--accent-ink), var(--accent));
-                    border-radius: 26px; padding: 44px 24px; box-shadow: 0 22px 50px color-mix(in srgb, var(--accent) 35%, transparent);
+                    max-width: 780px; margin: 10px auto 0; text-align: center; color: #FBF6EE;
+                    background: #5C1A1B;
+                    border-radius: 26px; padding: 44px 24px;
                 }
-                .wk-end h2 { margin: 0 0 8px; color: #fff; }
+                .wk-end h2 { margin: 0 0 8px; }
                 .wk-end p { margin: 0 0 22px; color: rgba(255,255,255,.9); }
-                .wk-end .btn-primary { background: #fff; color: var(--accent-ink); box-shadow: none; }
-                .wk-end .btn-primary:hover { background: #fff3ea; }
 
                 @media (max-width: 860px) {
                     .wk-facts { grid-template-columns: repeat(2, 1fr); }

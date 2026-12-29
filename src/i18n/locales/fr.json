@@ -1020,5 +1020,25 @@
       "text": "A published house biography about Villa Vredestein: the history of one house and the people who lived there, written and designed by me.",
       "alt": "Cover of the book 147 Hoofdstraat"
     }
+  },
+  "home": {
+    "line1": "La plupart des sites se lisent.",
+    "line2": "Les miens se vivent.",
+    "sub": "Design, code et textes par une seule personne, pour les entrepreneurs, les créateurs et les locations.",
+    "workA": "Découvrez mes",
+    "workB": "projets récents.",
+    "workSub": "Choisissez un projet et voyez ce qu'il contient.",
+    "allWork": "Voir tous les projets",
+    "reviewsTitle": "De vrais clients, leurs propres mots.",
+    "stepsTitle": "D'abord voir, ensuite choisir.",
+    "allSteps": "Voir toutes les étapes",
+    "priceA": "Un montant fixe par mois,",
+    "priceB": "une seule interlocutrice.",
+    "barLabel": "Sur cette page",
+    "quotes": {
+      "saskia": "Professionnelle, déterminée et collaborative ! Un vrai bol d'air frais.",
+      "villa": "D'un coup je n'avais plus besoin de maudire mon tableur Excel.",
+      "marie": "Manon, merci d'avoir écouté, d'avoir construit…"
+    }
   }
 }
