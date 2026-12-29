@@ -792,8 +792,8 @@
       "client": "Klant"
     },
     "step": "Stap",
-    "expand": "Alles openen",
-    "collapse": "Alles sluiten",
+    "expand": "Alles omdraaien",
+    "collapse": "Alles terugdraaien",
     "endTitle": "Klaar om te beginnen?",
     "endText": "Stap 1 kost niets: een gratis scan, vrijblijvend.",
     "steps": [
@@ -1088,6 +1088,73 @@
     },
     "priceTitle": "Vooraf weten wat het kost.",
     "priceText": "Een project krijgt vooraf een vaste prijs. Liever een vast bedrag per maand? Dan is er een abonnement, inclusief onderhoud en back-ups.",
-    "scanMax": "Maximaal vier scans per maand"
+    "scanMax": "Maximaal vier scans per maand",
+    "googleCount_one": "{{count}} beoordeling op Google",
+    "googleCount_other": "{{count}} beoordelingen op Google",
+    "viaGoogle": "via Google",
+    "orbit": {
+      "you": "Jij",
+      "title": "Jij doet je vak, de rest draait mee.",
+      "sub": "Vier dingen die nu tijd kosten. Kies er een en zie wat ik ervan overneem.",
+      "items": [
+        [
+          "Website",
+          "Een site die bijblijft",
+          "Ik houd je site snel, veilig en actueel. Jij hoeft er niet aan te denken."
+        ],
+        [
+          "Mail",
+          "Een antwoord dat al klaarstaat",
+          "AI schrijft een concept bij een nieuwe aanvraag. Jij leest het na en verstuurt."
+        ],
+        [
+          "Opvolging",
+          "Geen klant die blijft liggen",
+          "Per aanvraag zie je de volgende stap: offerte maken, bellen of herinneren."
+        ],
+        [
+          "Vindbaarheid",
+          "Gevonden zonder advertenties",
+          "Goede teksten en techniek, zodat klanten je vinden in Google en in AI-zoekmachines."
+        ]
+      ]
+    },
+    "better": {
+      "title": "Na de oplevering wordt je site steeds beter.",
+      "sub": "Met een onderhoudsabonnement kijk ik elke maand wat er beter kan.",
+      "items": [
+        [
+          "Ik meet",
+          "Snelheid, beveiliging en vindbaarheid, elke maand opnieuw."
+        ],
+        [
+          "Ik verbeter",
+          "Kleine punten los ik op binnen je onderhoudsuren."
+        ],
+        [
+          "Jij beslist",
+          "Grotere wijzigingen gaan pas door na jouw akkoord."
+        ]
+      ],
+      "link": "Bekijk het onderhoud",
+      "listTitle": "Verbeterlijst",
+      "list": [
+        "Foto's lichter gemaakt",
+        "Titel van de homepage aangescherpt",
+        "Updates en back-up gedaan",
+        "Formulier getest",
+        "Nieuwe vraag toegevoegd aan de FAQ"
+      ]
+    },
+    "numbers": [
+      "projecten in mijn portfolio",
+      "talen op deze site",
+      "werkdagen tot je gratis scan",
+      "persoon voor ontwerp, code en teksten"
+    ]
+  },
+  "flip": {
+    "more": "Draai om",
+    "back": "Draai terug"
   }
 }

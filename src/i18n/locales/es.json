@@ -792,8 +792,8 @@
       "client": "Cliente"
     },
     "step": "Paso",
-    "expand": "Abrir todo",
-    "collapse": "Cerrar todo",
+    "expand": "Dar la vuelta a todo",
+    "collapse": "Volver todo",
     "endTitle": "¿Listo para empezar?",
     "endText": "El paso 1 no cuesta nada: un análisis gratuito, sin compromiso.",
     "steps": [
@@ -1088,6 +1088,74 @@
     },
     "priceTitle": "Saber el precio de antemano.",
     "priceText": "Cada proyecto recibe un precio fijo por adelantado. ¿Prefieres un importe fijo al mes? Hay una suscripción, con mantenimiento y copias de seguridad.",
-    "scanMax": "Cuatro análisis al mes como máximo"
+    "scanMax": "Cuatro análisis al mes como máximo",
+    "googleCount_one": "{{count}} reseña en Google",
+    "googleCount_other": "{{count}} reseñas en Google",
+    "googleCount_many": "{{count}} reseñas en Google",
+    "viaGoogle": "vía Google",
+    "orbit": {
+      "you": "Tú",
+      "title": "Tú haces tu trabajo, el resto gira contigo.",
+      "sub": "Cuatro cosas que ahora te quitan tiempo. Elige una y mira qué asumo yo.",
+      "items": [
+        [
+          "Web",
+          "Una web que se mantiene al día",
+          "Mantengo tu web rápida, segura y actualizada. No tienes que pensar en ello."
+        ],
+        [
+          "Correo",
+          "Una respuesta ya preparada",
+          "La IA redacta un borrador para cada nueva solicitud. Tú lo lees y lo envías."
+        ],
+        [
+          "Seguimiento",
+          "Ningún cliente olvidado",
+          "En cada solicitud ves el siguiente paso: presupuesto, llamada o recordatorio."
+        ],
+        [
+          "Visibilidad",
+          "Que te encuentren sin anuncios",
+          "Buenos textos y buena técnica, para que te encuentren en Google y en buscadores con IA."
+        ]
+      ]
+    },
+    "better": {
+      "title": "Después de la entrega, tu web sigue mejorando.",
+      "sub": "Con un plan de mantenimiento reviso cada mes qué se puede mejorar.",
+      "items": [
+        [
+          "Yo mido",
+          "Velocidad, seguridad y visibilidad, cada mes."
+        ],
+        [
+          "Yo mejoro",
+          "Resuelvo los puntos pequeños dentro de tus horas de mantenimiento."
+        ],
+        [
+          "Tú decides",
+          "Los cambios grandes solo siguen adelante con tu aprobación."
+        ]
+      ],
+      "link": "Ver el mantenimiento",
+      "listTitle": "Lista de mejoras",
+      "list": [
+        "Fotos aligeradas",
+        "Título de la página de inicio afinado",
+        "Actualizaciones y copia de seguridad hechas",
+        "Formulario probado",
+        "Nueva pregunta añadida a las FAQ"
+      ]
+    },
+    "numbers": [
+      "proyectos en mi portfolio",
+      "idiomas en esta web",
+      "días laborables hasta tu análisis gratuito",
+      "persona para diseño, código y textos"
+    ]
+  },
+  "flip": {
+    "more": "Dar la vuelta",
+    "back": "Volver"
   }
 }

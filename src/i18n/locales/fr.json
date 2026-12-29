@@ -792,8 +792,8 @@
       "client": "Client"
     },
     "step": "Étape",
-    "expand": "Tout ouvrir",
-    "collapse": "Tout fermer",
+    "expand": "Tout retourner",
+    "collapse": "Tout remettre",
     "endTitle": "Prêt à commencer ?",
     "endText": "L'étape 1 ne coûte rien : un scan gratuit, sans engagement.",
     "steps": [
@@ -1088,6 +1088,74 @@
     },
     "priceTitle": "Connaître le prix à l'avance.",
     "priceText": "Chaque projet reçoit un prix fixe à l'avance. Vous préférez un montant fixe par mois ? Il existe un abonnement, maintenance et sauvegardes comprises.",
-    "scanMax": "Quatre scans par mois au maximum"
+    "scanMax": "Quatre scans par mois au maximum",
+    "googleCount_one": "{{count}} avis sur Google",
+    "googleCount_other": "{{count}} avis sur Google",
+    "googleCount_many": "{{count}} avis sur Google",
+    "viaGoogle": "via Google",
+    "orbit": {
+      "you": "Vous",
+      "title": "Vous faites votre métier, le reste suit.",
+      "sub": "Quatre choses qui vous prennent du temps. Choisissez-en une et voyez ce que je reprends.",
+      "items": [
+        [
+          "Site web",
+          "Un site qui reste à jour",
+          "Je garde votre site rapide, sûr et à jour. Vous n'avez pas à y penser."
+        ],
+        [
+          "E-mail",
+          "Une réponse déjà prête",
+          "L'IA prépare un brouillon pour chaque nouvelle demande. Vous relisez et envoyez."
+        ],
+        [
+          "Suivi",
+          "Aucun client oublié",
+          "Pour chaque demande, vous voyez l'étape suivante : devis, appel ou rappel."
+        ],
+        [
+          "Visibilité",
+          "Trouvé sans publicité",
+          "De bons textes et une bonne technique, pour être trouvé dans Google et les moteurs d'IA."
+        ]
+      ]
+    },
+    "better": {
+      "title": "Après la mise en ligne, votre site continue de s'améliorer.",
+      "sub": "Avec un abonnement de maintenance, je regarde chaque mois ce qui peut être amélioré.",
+      "items": [
+        [
+          "Je mesure",
+          "Vitesse, sécurité et visibilité, chaque mois."
+        ],
+        [
+          "J'améliore",
+          "Je règle les petits points dans vos heures de maintenance."
+        ],
+        [
+          "Vous décidez",
+          "Les changements plus importants attendent votre accord."
+        ]
+      ],
+      "link": "Voir la maintenance",
+      "listTitle": "Liste d'améliorations",
+      "list": [
+        "Photos allégées",
+        "Titre de l'accueil affiné",
+        "Mises à jour et sauvegarde faites",
+        "Formulaire testé",
+        "Nouvelle question ajoutée à la FAQ"
+      ]
+    },
+    "numbers": [
+      "projets dans mon portfolio",
+      "langues sur ce site",
+      "jours ouvrés jusqu'à votre scan gratuit",
+      "personne pour le design, le code et les textes"
+    ]
+  },
+  "flip": {
+    "more": "Retourner",
+    "back": "Revenir"
   }
 }

@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiCheck, FiShield, FiCalendar, FiArrowRight, FiFileText } from "react-icons/fi";
 import { useLangPrefix } from "../assets/Components/useLangPrefix.js";
+import FlipCard from "../assets/Components/FlipCard.jsx";
 import Seo from "../assets/Components/Seo.jsx";
 import JsonLd from "../assets/Components/JsonLd.jsx";
 import ServiceStyles from "./ServiceStyles.jsx";
@@ -45,6 +46,18 @@ export default function Pricing() {
         k,
         values: t(`pricingCompare.${k}.values`, { returnObjects: true }),
     }));
+
+    // Eerste drie regels op de voorkant, de rest op de achterkant
+    const rows = (values, from, to) => (
+        <dl className="cmp-rows">
+            {Array.isArray(labels) && labels.slice(from, to).map((l, i) => (
+                <div key={l} className="cmp-row">
+                    <dt>{l}</dt>
+                    <dd>{Array.isArray(values) ? values[from + i] : ""}</dd>
+                </div>
+            ))}
+        </dl>
+    );
 
     const offerSchema = {
         "@context": "https://schema.org",
@@ -109,22 +122,20 @@ export default function Pricing() {
                     </div>
                     <div className="cmp-grid">
                         {cmp.map(({ k, values }) => (
-                            <article key={k} className={`cmp-card cmp-card--${k}`}>
-                                <p className="cmp-name">{t(`pricingCompare.${k}.name`)}</p>
-                                <p className="cmp-tag">{t(`pricingCompare.${k}.tag`)}</p>
-                                <dl className="cmp-rows">
-                                    {Array.isArray(labels) && labels.map((l, i) => (
-                                        <div key={l} className="cmp-row">
-                                            <dt>{l}</dt>
-                                            <dd>{Array.isArray(values) ? values[i] : ""}</dd>
-                                        </div>
-                                    ))}
-                                </dl>
-                                <button type="button" className="btn sub-btn" onClick={() => pick(k)}>
-                                    <span>{t(`pricingCompare.${k}.cta`)}</span>
-                                    <FiArrowRight className="sub-btn-arrow" aria-hidden="true"/>
-                                </button>
-                            </article>
+                            <FlipCard
+                                key={k}
+                                className="cmp-card"
+                                front={<>
+                                    <p className="cmp-name">{t(`pricingCompare.${k}.name`)}</p>
+                                    <p className="cmp-tag">{t(`pricingCompare.${k}.tag`)}</p>
+                                    {rows(values, 0, 3)}
+                                    <button type="button" className="btn sub-btn" onClick={() => pick(k)}>
+                                        <span>{t(`pricingCompare.${k}.cta`)}</span>
+                                        <FiArrowRight className="sub-btn-arrow" aria-hidden="true"/>
+                                    </button>
+                                </>}
+                                back={rows(values, 3)}
+                            />
                         ))}
                     </div>
                 </div>

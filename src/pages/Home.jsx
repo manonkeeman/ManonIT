@@ -4,6 +4,7 @@ import { FiCode, FiPenTool, FiEdit3, FiSearch, FiCamera, FiShare2 } from "react-
 import { Link } from "../assets/Components/LocaleLink.jsx";
 import { useLangPrefix } from "../assets/Components/useLangPrefix.js";
 import AiDemos from "./AiDemos.jsx";
+import { Orbit, Better, Numbers, Stars } from "./HomeExtras.jsx";
 import { useFlight } from "./useFlight.js";
 import "./Home.css";
 
@@ -175,34 +176,46 @@ export default function Home() {
                 </div>
             </section>
 
+            <Orbit />
+
             {/* AI ALS EXTRA */}
             <AiDemos ctaHref={`${prefix}/#contact`} />
+
+            <Better />
 
             {/* REVIEWS */}
             <section id="reviews" className="hm-section">
                 <div className="hm-in">
                     <span className="hm-anchor hm-anchor--reviews" data-anchor="0.3 19" aria-hidden="true" />
-                    <h2 data-fly="0 60 0 0">{t("home.reviewsTitle")}</h2>
-                    <div className="hm-quotes">
-                        {REVIEWS.map((r, i) => (
-                            <figure key={r.key} data-fly={`${[-260, 0, 260][i]} ${[120, 260, 160][i]} -420 ${[-14, 5, 13][i]}`} data-depth={[0.02, 0.08, -0.04][i]}>
-                                <blockquote>“{t(`home.quotes.${r.key}`)}”</blockquote>
-                                <figcaption>{r.name}, {r.where || t(`testimonials.reviews.${r.key}.role`)}</figcaption>
-                            </figure>
-                        ))}
-                        {google.reviews.map((r, i) => (
-                            <figure key={`google-${i}`} className="hm-quote--google">
-                                <blockquote>“{r.text}”</blockquote>
-                                <figcaption>{r.author}, Google</figcaption>
-                            </figure>
-                        ))}
+                    <div className="hm-reviews">
+                        <div className="hm-score" data-fly="-90 70 -200 0">
+                            <h2>{t("home.reviewsTitle")}</h2>
+                            {google.rating && (
+                                <>
+                                    <p className="hm-rating">{google.rating.toLocaleString(i18n.language, { minimumFractionDigits: 1 })} <span>/ 5</span></p>
+                                    <Stars n={google.rating} />
+                                    <p className="hm-based">{t("home.googleCount", { count: google.totalRatings })}</p>
+                                </>
+                            )}
+                            <a href="https://g.page/r/CU8Tt-dWqRrqEAE/review" target="_blank" rel="noreferrer" className="hm-next">{t("testimonials.cta")}</a>
+                        </div>
+                        <div className="hm-quotes">
+                            {[
+                                ...google.reviews.map((r) => ({ id: r.author, text: r.text, name: r.author, where: t("home.viaGoogle"), rating: r.rating })),
+                                ...REVIEWS.map((r) => ({ id: r.key, text: t(`home.quotes.${r.key}`), name: r.name, where: r.where || t(`testimonials.reviews.${r.key}.role`) })),
+                            ].map((r, i) => (
+                                <figure key={r.id} className={r.rating ? "hm-quote--google" : ""} data-fly={i % 2 ? "260 160 -420 12" : "160 240 -420 -9"}>
+                                    {r.rating && <Stars n={r.rating} />}
+                                    <blockquote>“{r.text}”</blockquote>
+                                    <figcaption><strong>{r.name}</strong>{r.where}</figcaption>
+                                </figure>
+                            ))}
+                        </div>
                     </div>
-                    <p className="hm-google">
-                        {google.rating && <span>Google {google.rating.toFixed(1)} / 5 ({google.totalRatings})</span>}
-                        <a href="https://g.page/r/CU8Tt-dWqRrqEAE/review" target="_blank" rel="noreferrer" className="hm-next">{t("testimonials.cta")}</a>
-                    </p>
                 </div>
             </section>
+
+            <Numbers />
 
             {/* WERKWIJZE */}
             <section id="werkwijze" className="hm-section">

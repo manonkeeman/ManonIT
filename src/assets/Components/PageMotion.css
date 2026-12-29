@@ -1,0 +1,45 @@
+/* Beweging op alle pagina's buiten de homepage. De animatielus zit in pages/useFlight.js */
+.pm{ position:relative }
+/* De slashes vliegen achter de inhoud langs. body is een eigen laag, anders vallen ze achter de paginakleur */
+body{ isolation:isolate }
+.pm > .hm-slashes{ z-index:-1 }
+.is-flying .section-alt, .is-flying .dx-alt, .is-flying .dx-hero, .is-flying .wk-head{ background:transparent }
+
+/* Landingsplekken: rond de kop en daarna om en om in de marge */
+.pm > .pm-anchor--head{ top:64px; left:50%; width:min(1200px, calc(100vw - 90px)); height:190px; margin-left:calc(min(1200px, 100vw - 90px) / -2) }
+.pm > .pm-anchor--a{ top:28%; right:max(26px, calc(50% - 650px)); height:130px }
+.pm > .pm-anchor--b{ top:50%; left:max(26px, calc(50% - 650px)); height:130px }
+.pm > .pm-anchor--c{ top:73%; right:max(26px, calc(50% - 650px)); height:130px }
+.pm > .pm-anchor--end{ bottom:90px; left:max(26px, calc(50% - 650px)); height:110px }
+/* Met een groot beeld in de kop staan ze daar half achter, zoals op de homepage */
+.pm:has(.dx-hero-visual, .about-photo) > .pm-anchor--head{ top:70px; left:calc(50% + 350px); width:200px; height:680px; margin-left:-100px }
+.pm:has(.vr-hero, .mb-hero, .bt-hero) > .pm-anchor--head{ top:90px; left:calc(50% + 250px); width:180px; height:480px; margin-left:-90px }
+@media (max-width:1300px){
+  .pm > .pm-anchor--a, .pm > .pm-anchor--c{ right:6px } .pm > .pm-anchor--b, .pm > .pm-anchor--end{ left:6px }
+  .pm > .pm-anchor--a, .pm > .pm-anchor--b, .pm > .pm-anchor--c, .pm > .pm-anchor--end{ height:80px }
+}
+@media (max-width:700px){
+  .pm > .pm-anchor--head{ top:26px; width:calc(100vw - 16px); margin-left:calc(-50vw + 8px); height:64px }
+  .pm:not(:has(.section-head h1, .journal-title)) > .pm-anchor--head{ top:22px; left:auto; right:14px; width:26px; height:52px; margin:0 }
+  .pm > .pm-anchor--a, .pm > .pm-anchor--c{ right:-4px } .pm > .pm-anchor--b, .pm > .pm-anchor--end{ left:-4px }
+  .pm > .pm-anchor--a, .pm > .pm-anchor--b, .pm > .pm-anchor--c, .pm > .pm-anchor--end{ height:46px }
+}
+
+/* Leesvoortgang onder de menubalk */
+.pm > .pm-bar{ position:fixed; inset:var(--nav-h) 0 auto; z-index:45; display:block; height:3px; opacity:1; transform:none }
+.is-flying > .pm-bar{ visibility:visible }
+
+/* useFlight schrijft transform: geen eigen overgang of onthulanimatie ernaast. Optillen gaat via translate */
+.pm [data-fly], .pm [data-out]{ will-change:transform }
+.is-flying [data-fly], .is-flying .wk-step, .is-flying .section-head{ animation:none !important }
+.is-flying [data-fly], .is-flying [data-out]{ transition:translate .25s ease, border-color .25s ease, box-shadow .25s ease }
+@media (hover:hover){
+  .is-flying [data-fly]:is(.price-card, .care-plan, .sub-card, .vr-card, .mb-card, .bt-card, .about-journal-cta, .dx-job):hover,
+  .is-flying .wk-facts li:hover, .is-flying .about-stack span:hover{ translate:0 -6px }
+}
+
+/* Nieuwe pagina: de kop vliegt binnen */
+.is-flying.is-entering :is(.section-head, .vr-hero, .mb-hero, .bt-hero, .dx-hero-grid, .about-grid, .blog-header, .journal-title){
+  animation:pm-enter .7s cubic-bezier(.2,.8,.3,1) both !important;
+}
+@keyframes pm-enter{ from{ opacity:0; transform:perspective(1100px) translate3d(0,70px,-260px) } }

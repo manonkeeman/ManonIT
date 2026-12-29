@@ -792,8 +792,8 @@
       "client": "Kunde"
     },
     "step": "Schritt",
-    "expand": "Alle öffnen",
-    "collapse": "Alle schließen",
+    "expand": "Alle umdrehen",
+    "collapse": "Alle zurückdrehen",
     "endTitle": "Bereit für den Start?",
     "endText": "Schritt 1 kostet nichts: ein kostenloser Scan, unverbindlich.",
     "steps": [
@@ -1088,6 +1088,73 @@
     },
     "priceTitle": "Vorher wissen, was es kostet.",
     "priceText": "Jedes Projekt bekommt vorab einen Festpreis. Lieber ein fester Betrag pro Monat? Dafür gibt es ein Abo, inklusive Wartung und Backups.",
-    "scanMax": "Höchstens vier Scans pro Monat"
+    "scanMax": "Höchstens vier Scans pro Monat",
+    "googleCount_one": "{{count}} Bewertung auf Google",
+    "googleCount_other": "{{count}} Bewertungen auf Google",
+    "viaGoogle": "über Google",
+    "orbit": {
+      "you": "Du",
+      "title": "Du machst deine Arbeit, der Rest läuft mit.",
+      "sub": "Vier Dinge, die jetzt Zeit kosten. Wähle eins und sieh, was ich übernehme.",
+      "items": [
+        [
+          "Website",
+          "Eine Website, die aktuell bleibt",
+          "Ich halte deine Website schnell, sicher und aktuell. Du musst nicht daran denken."
+        ],
+        [
+          "Mail",
+          "Eine Antwort, die schon bereitliegt",
+          "KI schreibt einen Entwurf zu einer neuen Anfrage. Du liest ihn und schickst ihn ab."
+        ],
+        [
+          "Follow-up",
+          "Kein Kunde bleibt liegen",
+          "Zu jeder Anfrage siehst du den nächsten Schritt: Angebot, Anruf oder Erinnerung."
+        ],
+        [
+          "Sichtbarkeit",
+          "Gefunden ohne Werbung",
+          "Gute Texte und Technik, damit Kunden dich in Google und in KI-Suchen finden."
+        ]
+      ]
+    },
+    "better": {
+      "title": "Nach dem Start wird deine Website immer besser.",
+      "sub": "Mit einem Wartungsabo schaue ich jeden Monat, was besser geht.",
+      "items": [
+        [
+          "Ich messe",
+          "Tempo, Sicherheit und Sichtbarkeit, jeden Monat neu."
+        ],
+        [
+          "Ich verbessere",
+          "Kleine Punkte löse ich innerhalb deiner Wartungsstunden."
+        ],
+        [
+          "Du entscheidest",
+          "Größere Änderungen gibt es erst nach deiner Zusage."
+        ]
+      ],
+      "link": "Wartung ansehen",
+      "listTitle": "Verbesserungsliste",
+      "list": [
+        "Fotos verkleinert",
+        "Titel der Startseite geschärft",
+        "Updates und Backup erledigt",
+        "Formular getestet",
+        "Neue Frage in der FAQ ergänzt"
+      ]
+    },
+    "numbers": [
+      "Projekte in meinem Portfolio",
+      "Sprachen auf dieser Website",
+      "Werktage bis zu deinem kostenlosen Scan",
+      "Person für Design, Code und Texte"
+    ]
+  },
+  "flip": {
+    "more": "Umdrehen",
+    "back": "Zurückdrehen"
   }
 }

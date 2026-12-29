@@ -10,6 +10,7 @@ import Footer from "./assets/Components/Footer.jsx";
 import StickyWhatsApp from "./assets/Components/StickyWhatsApp.jsx";
 import CookieConsent from "./assets/Components/CookieConsent.jsx";
 import Seo from "./assets/Components/Seo.jsx";
+import PageMotion from "./assets/Components/PageMotion.jsx";
 import { Helmet } from "react-helmet-async";
 
 // Homepage: altijd direct geladen
@@ -193,7 +194,7 @@ function AppRoutes() {
                     element={
                         <Layout>
                             <Suspense fallback={<PageLoader />}>
-                                <About />
+                                <PageMotion><About /></PageMotion>
                             </Suspense>
                         </Layout>
                     }
@@ -205,7 +206,7 @@ function AppRoutes() {
                     element={
                         <Layout>
                             <Suspense fallback={<PageLoader />}>
-                                <Pricing />
+                                <PageMotion><Pricing /></PageMotion>
                             </Suspense>
                         </Layout>
                     }
@@ -215,7 +216,7 @@ function AppRoutes() {
                     element={
                         <Layout>
                             <Suspense fallback={<PageLoader />}>
-                                <HowItWorks />
+                                <PageMotion><HowItWorks /></PageMotion>
                             </Suspense>
                         </Layout>
                     }
@@ -225,7 +226,7 @@ function AppRoutes() {
                     element={
                         <Layout>
                             <Suspense fallback={<PageLoader />}>
-                                <TekstenDocumentatie />
+                                <PageMotion><TekstenDocumentatie /></PageMotion>
                             </Suspense>
                         </Layout>
                     }
@@ -235,7 +236,7 @@ function AppRoutes() {
                     element={
                         <Layout>
                             <Suspense fallback={<PageLoader />}>
-                                <Portfolio asPage />
+                                <PageMotion><Portfolio asPage /></PageMotion>
                             </Suspense>
                         </Layout>
                     }
@@ -245,7 +246,7 @@ function AppRoutes() {
                     element={
                         <Layout>
                             <Suspense fallback={<PageLoader />}>
-                                <Faq />
+                                <PageMotion><Faq /></PageMotion>
                             </Suspense>
                         </Layout>
                     }
@@ -257,7 +258,7 @@ function AppRoutes() {
                     element={
                         <Layout>
                             <Suspense fallback={<PageLoader />}>
-                                <Journal />
+                                <PageMotion><Journal /></PageMotion>
                             </Suspense>
                         </Layout>
                     }
@@ -269,7 +270,7 @@ function AppRoutes() {
                     element={
                         <Layout>
                             <Suspense fallback={<PageLoader />}>
-                                <ArticleRoute />
+                                <PageMotion><ArticleRoute /></PageMotion>
                             </Suspense>
                         </Layout>
                     }
@@ -281,7 +282,7 @@ function AppRoutes() {
                     element={
                         <Layout>
                             <Suspense fallback={<PageLoader />}>
-                                <FrontendVredestein />
+                                <PageMotion><FrontendVredestein /></PageMotion>
                             </Suspense>
                         </Layout>
                     }
@@ -291,7 +292,7 @@ function AppRoutes() {
                     element={
                         <Layout>
                             <Suspense fallback={<PageLoader />}>
-                                <WebdesignAcupuncture />
+                                <PageMotion><WebdesignAcupuncture /></PageMotion>
                             </Suspense>
                         </Layout>
                     }
@@ -301,7 +302,7 @@ function AppRoutes() {
                     element={
                         <Layout>
                             <Suspense fallback={<PageLoader />}>
-                                <BackendStudentenDashboard />
+                                <PageMotion><BackendStudentenDashboard /></PageMotion>
                             </Suspense>
                         </Layout>
                     }
@@ -312,7 +313,7 @@ function AppRoutes() {
                     element={
                         <Layout>
                             <Suspense fallback={<PageLoader />}>
-                                <TheBigThree />
+                                <PageMotion><TheBigThree /></PageMotion>
                             </Suspense>
                         </Layout>
                     }
@@ -322,7 +323,7 @@ function AppRoutes() {
                     element={
                         <Layout>
                             <Suspense fallback={<PageLoader />}>
-                                <MarieboddaertWriterSite />
+                                <PageMotion><MarieboddaertWriterSite /></PageMotion>
                             </Suspense>
                         </Layout>
                     }
@@ -334,7 +335,7 @@ function AppRoutes() {
                     element={
                         <Layout>
                             <Suspense fallback={<PageLoader />}>
-                                <Privacy />
+                                <PageMotion><Privacy /></PageMotion>
                             </Suspense>
                         </Layout>
                     }
@@ -344,7 +345,7 @@ function AppRoutes() {
                     element={
                         <Layout>
                             <Suspense fallback={<PageLoader />}>
-                                <Colofon />
+                                <PageMotion><Colofon /></PageMotion>
                             </Suspense>
                         </Layout>
                     }

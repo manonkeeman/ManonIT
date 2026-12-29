@@ -226,13 +226,11 @@ export default function ServiceStyles() {
                 .faq-item p { color: var(--muted); line-height: 1.65; margin: 10px 0 0; font-size: .95rem; }
                 .cmp-section { padding-bottom: 8px; }
                 .cmp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; max-width: 980px; margin: 0 auto; }
-                .cmp-card {
-                    background: var(--card); border: 1px solid var(--border); border-radius: 24px; padding: 30px 28px;
-                    display: flex; flex-direction: column; box-shadow: 0 12px 32px rgba(0,0,0,.05);
-                }
-                .cmp-card--sub { border-color: color-mix(in srgb, var(--accent) 55%, var(--border)); box-shadow: 0 18px 44px color-mix(in srgb, var(--accent) 16%, transparent); }
+                .cmp-card .flip-side { padding: 30px 28px 16px; }
+                .cmp-card .sub-btn { margin: auto 0 8px; }
+                .cmp-card .flip-btn { margin-top: 0; }
                 .cmp-name { margin: 0; font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-ink); }
-                .cmp-tag { margin: 6px 0 18px; font-size: 1.7rem; font-weight: 800; line-height: 1.15; }
+                .cmp-tag { margin: 6px 0 18px; font-family: var(--font-display); font-size: clamp(1.7rem, 3vw, 2.4rem); font-weight: 500; line-height: 1.15; }
                 .cmp-rows { margin: 0 0 24px; display: grid; gap: 0; flex: 1; }
                 .cmp-row { display: grid; grid-template-columns: 9.5rem 1fr; gap: 12px; padding: 11px 0; border-top: 1px solid var(--border); }
                 .cmp-row dt { font-size: .85rem; color: var(--muted); }

@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 import { SiSubstack } from "react-icons/si";
 import data from "../content/contentJournal.json";
 import { toCard } from "../assets/Helpers/contentHelpers";
+import FlipCard from "../assets/Components/FlipCard.jsx";
 import Seo from "../assets/Components/Seo.jsx";
 
 export default function Journal() {
@@ -43,8 +44,10 @@ export default function Journal() {
                     const title   = t(`journalSection.articles.${item.slug}.title`);
                     const excerpt = t(`journalSection.articles.${item.slug}.excerpt`);
                     return (
-                        <article key={item.slug} className="journal-card">
-                            <Link to={`/journal/${item.slug}`} className="card-link">
+                        <FlipCard
+                            key={item.slug}
+                            className="journal-card"
+                            front={<>
                                 <div className="card-img">
                                     {isMultiSize ? (
                                         <picture>
@@ -80,7 +83,6 @@ export default function Journal() {
                                         />
                                     )}
                                 </div>
-
                                 <div className="card-meta">
                                     <time dateTime={item.dateISO}>{item.dateLabel}</time> {" • "}
                                     <span>{mounted ? item.ageLabel : ""}</span>
@@ -91,10 +93,14 @@ export default function Journal() {
                                         </>
                                     ) : null}
                                 </div>
-                                <h3>{title}</h3>
-                                <p>{excerpt}</p>
-                            </Link>
-                        </article>
+                                <h2><Link to={`/journal/${item.slug}`}>{title}</Link></h2>
+                            </>}
+                            back={<>
+                                <p className="journal-name">{title}</p>
+                                <p className="journal-excerpt">{excerpt}</p>
+                                <Link to={`/journal/${item.slug}`} className="btn btn-primary" data-arrow aria-label={title}>{t("homeJournal.read")}</Link>
+                            </>}
+                        />
                     );
                 })}
             </div>
@@ -133,20 +139,15 @@ export default function Journal() {
           gap: 24px;
           margin: 24px auto;
           max-width: 1200px;
-          padding: 0 3cm;
         }
 
-        .journal-card {
-          background: var(--bg-alt);
-          border: 1px solid var(--border);
-          border-radius: 14px;
-          overflow: hidden;
-          box-shadow: var(--shadow);
-          transition: transform .2s ease, box-shadow .2s ease;
-        }
-        .journal-card:hover { transform: translateY(-4px); box-shadow: 0 8px 28px rgba(0,0,0,.45); }
-
-        .card-link { display: flex; flex-direction: column; color: inherit; text-decoration: none; height: 100%; }
+        .journal-card h2 { margin: 8px 20px 10px; font-size: 1.2rem; line-height: 1.3; }
+        .journal-card h2 a:hover { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
+        .journal-card .flip-btn { margin: auto 20px 8px; }
+        .journal-card .flip-back { padding-top: 26px; }
+        .journal-card .btn { align-self: flex-start; margin: 4px 20px 0; }
+        .journal-name { margin: 0 20px 8px; font-weight: 500; color: var(--accent-ink); }
+        .journal-excerpt { margin: 0 20px 16px; font-size: 1.05rem; line-height: 1.6; }
 
         /* Afbeelding bovenaan de card */
         .card-img {
@@ -161,15 +162,14 @@ export default function Journal() {
           height: 100%;
         }
         .card-img img {
+          border-radius: 0;
           width: 100%;
           height: 100%;
           object-fit: cover;
           display: block;
         }
 
-        .card-meta { font-size: .85rem; color: var(--muted); margin: 12px 16px 0; }
-        .journal-card h3 { margin: 8px 16px; }
-        .journal-card p { margin: 0 16px 16px; line-height: 1.5; }
+        .card-meta { font-size: .85rem; color: var(--muted); margin: 16px 20px 0; }
 
         @media (max-width: 920px) {
           .journal-grid { grid-template-columns: repeat(2, 1fr); padding: 0 16px; }

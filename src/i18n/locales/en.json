@@ -792,8 +792,8 @@
       "client": "Client"
     },
     "step": "Step",
-    "expand": "Open all",
-    "collapse": "Close all",
+    "expand": "Flip all",
+    "collapse": "Flip all back",
     "endTitle": "Ready to start?",
     "endText": "Step 1 costs nothing: a free scan, no strings attached.",
     "steps": [
@@ -1088,6 +1088,73 @@
     },
     "priceTitle": "Know the cost in advance.",
     "priceText": "Every project gets a fixed price up front. Prefer a fixed amount per month? There is a subscription, including maintenance and back-ups.",
-    "scanMax": "Four scans a month at most"
+    "scanMax": "Four scans a month at most",
+    "googleCount_one": "{{count}} review on Google",
+    "googleCount_other": "{{count}} reviews on Google",
+    "viaGoogle": "via Google",
+    "orbit": {
+      "you": "You",
+      "title": "You do your job, the rest keeps turning.",
+      "sub": "Four things that take up your time now. Pick one and see what I take over.",
+      "items": [
+        [
+          "Website",
+          "A site that keeps up",
+          "I keep your site fast, secure and up to date. You don't have to think about it."
+        ],
+        [
+          "Mail",
+          "A reply that is already waiting",
+          "AI drafts a reply to a new enquiry. You read it and send it."
+        ],
+        [
+          "Follow-up",
+          "No customer left waiting",
+          "For every enquiry you see the next step: send a quote, call or remind."
+        ],
+        [
+          "Visibility",
+          "Found without ads",
+          "Good copy and solid code, so customers find you in Google and in AI search."
+        ]
+      ]
+    },
+    "better": {
+      "title": "After launch, your site keeps getting better.",
+      "sub": "With a maintenance plan I check every month what can be improved.",
+      "items": [
+        [
+          "I measure",
+          "Speed, security and visibility, every month again."
+        ],
+        [
+          "I improve",
+          "I fix small points within your maintenance hours."
+        ],
+        [
+          "You decide",
+          "Bigger changes only go ahead once you approve."
+        ]
+      ],
+      "link": "See maintenance plans",
+      "listTitle": "Improvement list",
+      "list": [
+        "Made photos lighter",
+        "Sharpened the homepage title",
+        "Ran updates and backup",
+        "Tested the form",
+        "Added a new question to the FAQ"
+      ]
+    },
+    "numbers": [
+      "projects in my portfolio",
+      "languages on this site",
+      "working days until your free scan",
+      "person for design, code and copy"
+    ]
+  },
+  "flip": {
+    "more": "Flip card",
+    "back": "Flip back"
   }
 }
