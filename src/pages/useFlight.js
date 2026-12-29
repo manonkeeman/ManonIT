@@ -99,7 +99,7 @@ export function useFlight(rootRef, { onProject, onSection, sections }) {
             const a = spots[i], b = spots[i + 1];
             const t = smooth(clamp((clamp((vh / 2 - a.y) / Math.max(1, b.y - a.y)) - 0.25) / 0.6));
             const lift = Math.sin(Math.PI * t);
-            const size = mix(a.h, b.h, t) * (1 - 0.35 * lift);
+            const size = mix(a.h, b.h, t) * (1 - (vw < 700 ? 0.75 : 0.35) * lift);
             pair.style.transform = `translate3d(${mix(a.x, b.x, t).toFixed(1)}px,${mix(a.y, b.y, t).toFixed(1)}px,0) scale(${(size / 600).toFixed(4)})`;
             const tilt = mix(a.tilt, b.tilt, t);
             const spin = t * 180 * (i % 2 ? -1 : 1); // halve slag: een slash ziet er daarna weer hetzelfde uit
