@@ -30,7 +30,7 @@
       }
     },
     "services": "Leistungen",
-    "cta": "Kostenloses Gespräch",
+    "cta": "Kostenloser Scan",
     "pricing": "Preise",
     "faq": "FAQ",
     "how": "Ablauf",
@@ -49,7 +49,7 @@
     "journal": "Journal",
     "available": "Verfügbar für neue Projekte",
     "ctaWork": "Meine Arbeiten",
-    "ctaContact": "Kostenloses Gespräch buchen",
+    "ctaContact": "Kostenlosen Scan anfragen",
     "points": [
       "Design, Entwicklung und Texte von derselben Person",
       "Schnell, mobilfreundlich und auffindbar",
@@ -118,25 +118,27 @@
     "form": {
       "name": "Name",
       "email": "E-Mail",
-      "message": "Nachricht",
+      "message": "Welche Arbeit machst du jede Woche aufs Neue?",
       "namePlaceholder": "Dein Name",
       "emailPlaceholder": "deine@email.de",
-      "messagePlaceholder": "Erzähl mir, woran du arbeitest...",
-      "send": "Senden",
+      "messagePlaceholder": "Zum Beispiel: immer dieselben Fragen beantworten",
+      "send": "Scan anfragen",
       "sending": "Senden...",
-      "success": "Danke! Ich melde mich bald.",
-      "error": "Etwas ist schiefgelaufen. Bitte versuche es erneut."
+      "success": "Danke! Du bekommst den Scan innerhalb von fünf Werktagen.",
+      "error": "Etwas ist schiefgelaufen. Bitte versuche es erneut.",
+      "website": "Website (falls vorhanden)",
+      "websitePlaceholder": "deineseite.de"
     },
     "title": "Lernen wir uns kennen",
     "personRole": "Webentwicklerin & Designerin · ManonIT",
     "points": [
       "Design, Text und Technik aus einer Hand",
       "Zwanzig Jahre Erfahrung als Designerin, ergänzt durch Schreiben und Programmieren",
-      "Ein unverbindliches Kennenlerngespräch von 30 Minuten, danach ein Angebot mit vorab festgelegten Kosten"
+      "Erst ein kostenloser Scan, dann ein Angebot mit vorab festgelegten Kosten"
     ],
     "whatsapp": "WhatsApp senden",
-    "formTitle": "Nachricht senden",
-    "formSub": "Erzähl kurz, was du brauchst. Ich antworte innerhalb eines Werktags.",
+    "formTitle": "Kostenlosen Scan anfragen",
+    "formSub": "Innerhalb von fünf Werktagen bekommst du eine Seite: drei Verbesserungen für deine Website und eine Aufgabe, die KI übernehmen kann. Danach ein Gespräch von 20 Minuten, wenn du möchtest.",
     "onLocation": "Ich komme zu dir vor Ort",
     "follow": "Folge meiner Arbeit und meinen Geschichten:"
   },
@@ -152,7 +154,7 @@
   "footer": {
     "rights": "Alle Rechte vorbehalten | Code & Content - Manon Keeman",
     "ctaTitle": "Bereit für eine Website, die funktioniert?",
-    "ctaSub": "Buche ein kostenloses 30-Minuten-Gespräch. Unverbindlich.",
+    "ctaSub": "Innerhalb von fünf Werktagen: drei Verbesserungen für deine Website und eine Aufgabe, die KI übernehmen kann.",
     "navHeading": "Navigation",
     "tagline": "Ich löse technische Probleme und baue die passende Website dazu."
   },
@@ -1024,7 +1026,7 @@
   "home": {
     "line1": "Die meisten Websites werden gelesen.",
     "line2": "Meine werden erlebt.",
-    "sub": "Design, Code und Texte aus einer Hand, für Unternehmer, Kreative und Vermieter.",
+    "sub": "Design, Code und Texte aus einer Hand. Und KI, die dir die langweilige Arbeit abnimmt, wenn du das möchtest.",
     "workA": "Ein Blick auf",
     "workB": "aktuelle Projekte.",
     "workSub": "Projekt wählen und sehen, was drinsteckt.",
@@ -1039,6 +1041,59 @@
       "saskia": "Professionell, entschlossen und mitdenkend! Eine echte Erfrischung.",
       "villa": "Plötzlich musste ich keine Excel-Tabelle mehr verfluchen.",
       "marie": "Manon, danke fürs Zuhören, fürs Bauen…"
+    },
+    "steps": [
+      [
+        "Kostenloser Scan",
+        "Ich schaue mir deine Website und die wiederkehrende Arbeit an. Du bekommst drei Verbesserungen und eine Aufgabe, die KI übernehmen kann.",
+        "Innerhalb von fünf Werktagen"
+      ],
+      [
+        "Kostenlose Skizze",
+        "Ein erster Entwurf der Startseite, unverbindlich. Erst sehen, dann entscheiden.",
+        "Kostet nichts"
+      ],
+      [
+        "Bauen",
+        "Zuerst die Startseite, dann der Rest. Du schaust unterwegs mit.",
+        "Zwei Korrekturrunden inklusive"
+      ]
+    ],
+    "ai": {
+      "nav": "KI",
+      "a": "KI, die die",
+      "b": "langweilige Arbeit macht.",
+      "sub": "Ein Extra zu deiner Website, wenn es dir etwas bringt. Wähle ein Beispiel und probiere es aus.",
+      "example": "Beispiel",
+      "cta": "Welche Aufgabe kann KI dir abnehmen?",
+      "items": [
+        [
+          "Assistent auf deiner Website",
+          "Beantwortet Fragen aus deinen eigenen Texten."
+        ],
+        [
+          "Hilfe bei Anfragen",
+          "Bereitet eine Antwort vor. Du liest sie und verschickst sie."
+        ],
+        [
+          "Übersetzungshilfe",
+          "Übersetzt deine Website in weitere Sprachen. Ich prüfe das Ergebnis."
+        ]
+      ],
+      "bot": "Hallo, ich bin ein KI-Assistent. Was möchtest du wissen?",
+      "q1": "Habt ihr am Montag geöffnet?",
+      "a1": "Nein, montags haben wir geschlossen. Ab Dienstag um 9 Uhr bist du willkommen.",
+      "q2": "Kann ich mit zehn Leuten kommen?",
+      "a2": "Das geht. Ich gebe deine Frage weiter, du bekommst die Bestätigung per E-Mail.",
+      "ask": "Wähle eine Frage",
+      "mail": "Neue Anfrage",
+      "mailText": "Hallo, ich suche jemanden für einen Zaun von etwa 12 Metern. Geht das im März?",
+      "draftBtn": "Antwort vorbereiten",
+      "draft": "Entwurf",
+      "draftText": "Danke für deine Anfrage. März geht. Kannst du zwei Fotos von der Stelle schicken? Dann berechne ich einen Preis für 12 Meter.",
+      "sendBtn": "Lesen und senden",
+      "sent": "Gesendet, nachdem du es gelesen hast",
+      "pick": "Wähle eine Sprache"
     }
   }
 }

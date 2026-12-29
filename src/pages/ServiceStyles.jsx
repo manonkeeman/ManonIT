@@ -120,7 +120,7 @@ export default function ServiceStyles() {
                 }
                 .price-badge {
                     position: absolute; top: -13px; left: 28px;
-                    background: var(--accent-ink); color: var(--on-accent);
+                    background: var(--accent); color: var(--on-accent);
                     font-size: .75rem; font-weight: 600;
                     padding: 5px 12px; border-radius: 980px;
                 }
@@ -240,7 +240,7 @@ export default function ServiceStyles() {
                 .cmp-tabs-wrap { display: flex; justify-content: center; padding: 28px 16px 8px; scroll-margin-top: 80px; }
                 .cmp-tabs { display: inline-flex; background: var(--bg-alt); border: 1px solid var(--border); border-radius: 999px; padding: 5px; gap: 4px; }
                 .cmp-tabs button { border: 0; background: none; font: inherit; font-weight: 700; font-size: .92rem; padding: 10px 20px; border-radius: 999px; cursor: pointer; color: var(--muted); transition: background .2s, color .2s; }
-                .cmp-tabs button.on { background: var(--accent-ink); color: var(--on-accent); }
+                .cmp-tabs button.on { background: var(--accent); color: var(--on-accent); }
                 .page-head .section-head.faq-head { margin-bottom: 72px; }
                 @media (max-width: 760px) {
                     .cmp-grid { grid-template-columns: 1fr; }

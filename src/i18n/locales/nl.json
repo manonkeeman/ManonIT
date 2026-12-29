@@ -30,7 +30,7 @@
       }
     },
     "services": "Diensten",
-    "cta": "Gratis gesprek",
+    "cta": "Gratis scan",
     "pricing": "Tarieven",
     "faq": "FAQ",
     "how": "Werkwijze",
@@ -49,7 +49,7 @@
     "journal": "Journal",
     "available": "Beschikbaar voor nieuwe opdrachten",
     "ctaWork": "Bekijk mijn werk",
-    "ctaContact": "Plan een gratis gesprek",
+    "ctaContact": "Vraag de gratis scan aan",
     "points": [
       "Ontwerp, bouw én teksten door dezelfde persoon",
       "Snel, mobielvriendelijk en vindbaar",
@@ -118,25 +118,27 @@
     "form": {
       "name": "Naam",
       "email": "E-mail",
-      "message": "Bericht",
+      "message": "Welk werk doe je elke week opnieuw?",
       "namePlaceholder": "Naam",
       "emailPlaceholder": "naam@email.nl",
-      "messagePlaceholder": "Vertel kort waar het om gaat...",
-      "send": "Versturen",
+      "messagePlaceholder": "Bijvoorbeeld: steeds dezelfde vragen beantwoorden",
+      "send": "Scan aanvragen",
       "sending": "Versturen...",
-      "success": "Bedankt! Ik neem zo snel mogelijk contact op.",
-      "error": "Er ging iets mis. Probeer het opnieuw."
+      "success": "Bedankt! Je krijgt de scan binnen vijf werkdagen.",
+      "error": "Er ging iets mis. Probeer het opnieuw.",
+      "website": "Website (als je die hebt)",
+      "websitePlaceholder": "jouwsite.nl"
     },
     "title": "Laten we kennismaken",
     "personRole": "Webdeveloper & designer · ManonIT",
     "points": [
       "Ontwerp, tekst en techniek bij één vakpersoon",
       "Twintig jaar ervaring als ontwerper, aangevuld met schrijven en programmeren",
-      "Kennismaking van 30 minuten, vrijblijvend, met een voorstel waarin de kosten vooraf vaststaan"
+      "Eerst een gratis scan, daarna een voorstel waarin de kosten vooraf vaststaan"
     ],
     "whatsapp": "Stuur een WhatsApp",
-    "formTitle": "Stuur een bericht",
-    "formSub": "Een korte omschrijving is genoeg. Reactie binnen één werkdag.",
+    "formTitle": "Vraag de gratis scan aan",
+    "formSub": "Binnen vijf werkdagen krijg je één pagina: drie verbeterpunten voor je site en één klus die AI kan overnemen. Daarna een gesprek van 20 minuten, als je dat wilt.",
     "onLocation": "Ook op locatie mogelijk",
     "follow": "Volg mijn werk en verhalen:"
   },
@@ -214,7 +216,7 @@
     "rights": "Alle rechten voorbehouden | Code & Content - Manon Keeman",
     "tagline": "Ik los technische problemen op en bouw de website die daarbij hoort.",
     "ctaTitle": "Klaar voor een website die werkt?",
-    "ctaSub": "Plan een gratis kennismaking van 30 minuten. Vrijblijvend.",
+    "ctaSub": "Binnen vijf werkdagen drie verbeterpunten voor je site en één klus die AI kan overnemen.",
     "navHeading": "Navigatie"
   },
   "portfolio": {
@@ -1024,7 +1026,7 @@
   "home": {
     "line1": "De meeste websites worden gelezen.",
     "line2": "Die van mij worden beleefd.",
-    "sub": "Ontwerp, code en teksten van één persoon, voor ondernemers, makers en verhuurders.",
+    "sub": "Ontwerp, code en teksten van één persoon. En AI die het saaie werk van je overneemt, als je dat wilt.",
     "workA": "Kijk rond in",
     "workB": "recent werk.",
     "workSub": "Kies een project en zie wat erin zit.",
@@ -1039,6 +1041,59 @@
       "saskia": "Professioneel, doortastend en meedenkend! Een verademing.",
       "villa": "Ineens hoefde ik geen Excel-sheet meer te vervloeken.",
       "marie": "Manon dank je wel, voor het luisteren, het bouwen…"
+    },
+    "steps": [
+      [
+        "Gratis scan",
+        "Ik bekijk je site en het werk dat steeds terugkomt. Je krijgt drie verbeterpunten en één klus die AI kan overnemen.",
+        "Binnen vijf werkdagen"
+      ],
+      [
+        "Gratis schets",
+        "Een eerste opzet van de homepage, vrijblijvend. Eerst zien, dan kiezen.",
+        "Kost niets"
+      ],
+      [
+        "Bouwen",
+        "De homepage eerst, daarna de rest. Onderweg kijk je mee.",
+        "Twee revisierondes inbegrepen"
+      ]
+    ],
+    "ai": {
+      "nav": "AI",
+      "a": "AI die het",
+      "b": "saaie werk doet.",
+      "sub": "Een extra bij je website, als je er iets aan hebt. Kies een voorbeeld en probeer het.",
+      "example": "Voorbeeld",
+      "cta": "Welke klus kan AI van jou overnemen?",
+      "items": [
+        [
+          "Assistent op je site",
+          "Beantwoordt vragen van bezoekers uit je eigen teksten."
+        ],
+        [
+          "Hulp bij aanvragen",
+          "Zet een antwoord klaar. Jij leest het na en verstuurt."
+        ],
+        [
+          "Vertaalhulp",
+          "Vertaalt je site naar meer talen. Ik controleer het resultaat."
+        ]
+      ],
+      "bot": "Hoi, ik ben een AI-assistent. Wat wil je weten?",
+      "q1": "Zijn jullie maandag open?",
+      "a1": "Nee, op maandag zijn we dicht. Vanaf dinsdag 9.00 uur ben je welkom.",
+      "q2": "Kan ik met tien mensen komen?",
+      "a2": "Dat kan. Ik geef je vraag door aan een medewerker, die bevestigt het per mail.",
+      "ask": "Kies een vraag",
+      "mail": "Nieuwe aanvraag",
+      "mailText": "Hoi, ik zoek iemand voor een schutting van ongeveer 12 meter. Kan dat in maart?",
+      "draftBtn": "Zet een antwoord klaar",
+      "draft": "Concept",
+      "draftText": "Dank je voor je aanvraag. Maart kan. Wil je twee foto's van de plek sturen? Dan maak ik een prijs voor 12 meter.",
+      "sendBtn": "Lezen en versturen",
+      "sent": "Verstuurd, nadat jij het las",
+      "pick": "Kies een taal"
     }
   }
 }

@@ -30,7 +30,7 @@
       }
     },
     "services": "Services",
-    "cta": "Free intro call",
+    "cta": "Free scan",
     "pricing": "Pricing",
     "faq": "FAQ",
     "how": "Process",
@@ -49,7 +49,7 @@
     "journal": "Journal",
     "available": "Available for new projects",
     "ctaWork": "View my work",
-    "ctaContact": "Book a free call",
+    "ctaContact": "Request the free scan",
     "points": [
       "Design, build and copy by the same person",
       "Fast, mobile-friendly and findable",
@@ -118,25 +118,27 @@
     "form": {
       "name": "Name",
       "email": "Email",
-      "message": "Message",
+      "message": "What work do you repeat every week?",
       "namePlaceholder": "Your name",
       "emailPlaceholder": "your@email.com",
-      "messagePlaceholder": "Tell me what you're working on...",
-      "send": "Send",
+      "messagePlaceholder": "For example: answering the same questions again and again",
+      "send": "Request the scan",
       "sending": "Sending...",
-      "success": "Thanks! I'll be in touch soon.",
-      "error": "Something went wrong. Please try again."
+      "success": "Thanks! You'll get your scan within five working days.",
+      "error": "Something went wrong. Please try again.",
+      "website": "Website (if you have one)",
+      "websitePlaceholder": "yoursite.com"
     },
     "title": "Let's get acquainted",
     "personRole": "Web developer & designer · ManonIT",
     "points": [
       "Design, copy and technology from one professional",
       "Twenty years of experience as a designer, plus writing and programming",
-      "A 30-minute introduction, without obligation, followed by a proposal with the costs fixed in advance"
+      "A free scan first, then a proposal with the costs fixed in advance"
     ],
     "whatsapp": "Send a WhatsApp",
-    "formTitle": "Send a message",
-    "formSub": "Briefly tell me what you need. I'll reply within one business day.",
+    "formTitle": "Request the free scan",
+    "formSub": "Within five working days you get one page: three improvements for your site and one job AI can take over. Followed by a 20-minute call, if you like.",
     "onLocation": "I come to you, on location",
     "follow": "Follow my work and stories:"
   },
@@ -214,7 +216,7 @@
     "rights": "All rights reserved | Code & Content - Manon Keeman",
     "tagline": "I solve technical problems and build the website that goes with it.",
     "ctaTitle": "Ready for a website that works?",
-    "ctaSub": "Book a free 30-minute intro call. No obligation.",
+    "ctaSub": "Within five working days: three improvements for your site and one job AI can take over.",
     "navHeading": "Navigation"
   },
   "portfolio": {
@@ -1024,7 +1026,7 @@
   "home": {
     "line1": "Most websites are read.",
     "line2": "Mine are experienced.",
-    "sub": "Design, code and copy from one person, for entrepreneurs, makers and holiday rentals.",
+    "sub": "Design, code and copy from one person. And AI that takes over the boring work, if you want it.",
     "workA": "Take a look at",
     "workB": "recent work.",
     "workSub": "Pick a project and see what went into it.",
@@ -1039,6 +1041,59 @@
       "saskia": "Professional, decisive and collaborative! A breath of fresh air.",
       "villa": "Suddenly I had no spreadsheet left to curse at.",
       "marie": "Manon, thank you for listening, for building…"
+    },
+    "steps": [
+      [
+        "Free scan",
+        "I look at your site and the work that keeps coming back. You get three improvements and one job AI can take over.",
+        "Within five working days"
+      ],
+      [
+        "Free sketch",
+        "A first version of the homepage, no obligation. See first, then choose.",
+        "Costs nothing"
+      ],
+      [
+        "Build",
+        "The homepage first, then the rest. You follow along as it grows.",
+        "Two revision rounds included"
+      ]
+    ],
+    "ai": {
+      "nav": "AI",
+      "a": "AI that does the",
+      "b": "boring work.",
+      "sub": "An extra with your website, if it's useful to you. Pick an example and try it.",
+      "example": "Example",
+      "cta": "Which job could AI take off your hands?",
+      "items": [
+        [
+          "Assistant on your site",
+          "Answers visitors' questions from your own texts."
+        ],
+        [
+          "Help with enquiries",
+          "Prepares a reply. You read it and send it."
+        ],
+        [
+          "Translation help",
+          "Translates your site into more languages. I check the result."
+        ]
+      ],
+      "bot": "Hi, I'm an AI assistant. What would you like to know?",
+      "q1": "Are you open on Monday?",
+      "a1": "No, we're closed on Mondays. You're welcome from Tuesday at 9 am.",
+      "q2": "Can I bring ten people?",
+      "a2": "You can. I'll pass your question to a colleague, who will confirm by email.",
+      "ask": "Pick a question",
+      "mail": "New enquiry",
+      "mailText": "Hi, I'm looking for someone to build a fence of about 12 metres. Is March possible?",
+      "draftBtn": "Prepare a reply",
+      "draft": "Draft",
+      "draftText": "Thank you for your enquiry. March is possible. Could you send two photos of the spot? Then I'll price the 12 metres.",
+      "sendBtn": "Read and send",
+      "sent": "Sent, after you read it",
+      "pick": "Pick a language"
     }
   }
 }

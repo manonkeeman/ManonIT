@@ -30,7 +30,7 @@
       }
     },
     "services": "Servizi",
-    "cta": "Colloquio gratuito",
+    "cta": "Analisi gratuita",
     "pricing": "Tariffe",
     "faq": "FAQ",
     "how": "Metodo",
@@ -49,7 +49,7 @@
     "journal": "Diario",
     "available": "Disponibile per nuovi progetti",
     "ctaWork": "Guarda i miei lavori",
-    "ctaContact": "Prenota una chiamata gratuita",
+    "ctaContact": "Richiedi l'analisi gratuita",
     "points": [
       "Design, sviluppo e testi dalla stessa persona",
       "Veloce, mobile-friendly e trovabile",
@@ -118,25 +118,27 @@
     "form": {
       "name": "Nome",
       "email": "E-mail",
-      "message": "Messaggio",
+      "message": "Quale lavoro ripeti ogni settimana?",
       "namePlaceholder": "Il tuo nome",
       "emailPlaceholder": "tua@email.it",
-      "messagePlaceholder": "Dimmi a cosa stai lavorando...",
-      "send": "Invia",
+      "messagePlaceholder": "Per esempio: rispondere sempre alle stesse domande",
+      "send": "Richiedi l'analisi",
       "sending": "Invio...",
-      "success": "Grazie! Ti contatterò presto.",
-      "error": "Qualcosa è andato storto. Riprova."
+      "success": "Grazie! Riceverai l'analisi entro cinque giorni lavorativi.",
+      "error": "Qualcosa è andato storto. Riprova.",
+      "website": "Sito web (se ne hai uno)",
+      "websitePlaceholder": "iltuosito.it"
     },
     "title": "Conosciamoci",
     "personRole": "Web developer & designer · ManonIT",
     "points": [
       "Design, testi e tecnica in una sola professionista",
       "Vent'anni di esperienza come designer, con scrittura e programmazione",
-      "Un colloquio di 30 minuti senza impegno, seguito da una proposta con costi stabiliti in anticipo"
+      "Prima un'analisi gratuita, poi una proposta con costi stabiliti in anticipo"
     ],
     "whatsapp": "Invia un WhatsApp",
-    "formTitle": "Invia un messaggio",
-    "formSub": "Raccontami brevemente di cosa hai bisogno. Rispondo entro un giorno lavorativo.",
+    "formTitle": "Richiedi l'analisi gratuita",
+    "formSub": "Entro cinque giorni lavorativi ricevi una pagina: tre miglioramenti per il tuo sito e un compito che l'IA può svolgere. Poi una chiamata di 20 minuti, se vuoi.",
     "onLocation": "Vengo da te, sul posto",
     "follow": "Segui il mio lavoro e le mie storie:"
   },
@@ -152,7 +154,7 @@
   "footer": {
     "rights": "Tutti i diritti riservati | Codice & Contenuto - Manon Keeman",
     "ctaTitle": "Pronto per un sito che funziona?",
-    "ctaSub": "Prenota un colloquio gratuito di 30 minuti. Senza impegno.",
+    "ctaSub": "Entro cinque giorni lavorativi: tre miglioramenti per il tuo sito e un compito che l'IA può svolgere.",
     "navHeading": "Navigazione",
     "tagline": "Risolvo problemi tecnici e costruisco il sito web che serve."
   },
@@ -1024,7 +1026,7 @@
   "home": {
     "line1": "La maggior parte dei siti si legge.",
     "line2": "I miei si vivono.",
-    "sub": "Design, codice e testi da una sola persona, per imprenditori, creativi e strutture ricettive.",
+    "sub": "Design, codice e testi da una sola persona. E un'IA che si occupa del lavoro noioso, se lo desideri.",
     "workA": "Uno sguardo ai",
     "workB": "lavori recenti.",
     "workSub": "Scegli un progetto e guarda cosa contiene.",
@@ -1039,6 +1041,59 @@
       "saskia": "Professionale, decisa e collaborativa! Una ventata d'aria fresca.",
       "villa": "All'improvviso non dovevo più imprecare contro un foglio Excel.",
       "marie": "Manon, grazie per aver ascoltato, per aver costruito…"
+    },
+    "steps": [
+      [
+        "Analisi gratuita",
+        "Guardo il tuo sito e il lavoro che si ripete. Ricevi tre miglioramenti e un compito che l'IA può svolgere.",
+        "Entro cinque giorni lavorativi"
+      ],
+      [
+        "Bozza gratuita",
+        "Una prima versione della homepage, senza impegno. Prima vedi, poi scegli.",
+        "Non costa nulla"
+      ],
+      [
+        "Costruzione",
+        "Prima la homepage, poi il resto. Segui i progressi lungo il percorso.",
+        "Due giri di revisione inclusi"
+      ]
+    ],
+    "ai": {
+      "nav": "IA",
+      "a": "Un'IA che fa il",
+      "b": "lavoro noioso.",
+      "sub": "Un extra per il tuo sito, se ti è utile. Scegli un esempio e provalo.",
+      "example": "Esempio",
+      "cta": "Quale compito può toglierti l'IA?",
+      "items": [
+        [
+          "Assistente sul tuo sito",
+          "Risponde ai visitatori partendo dai tuoi testi."
+        ],
+        [
+          "Aiuto con le richieste",
+          "Prepara una risposta. Tu la leggi e la invii."
+        ],
+        [
+          "Aiuto per le traduzioni",
+          "Traduce il tuo sito in altre lingue. Io controllo il risultato."
+        ]
+      ],
+      "bot": "Ciao, sono un assistente IA. Cosa vuoi sapere?",
+      "q1": "Siete aperti il lunedì?",
+      "a1": "No, il lunedì siamo chiusi. Ti aspettiamo da martedì alle 9.00.",
+      "q2": "Posso venire con dieci persone?",
+      "a2": "Sì, è possibile. Passo la domanda a un collega, che confermerà via e-mail.",
+      "ask": "Scegli una domanda",
+      "mail": "Nuova richiesta",
+      "mailText": "Ciao, cerco qualcuno per una recinzione di circa 12 metri. È possibile a marzo?",
+      "draftBtn": "Prepara una risposta",
+      "draft": "Bozza",
+      "draftText": "Grazie per la richiesta. A marzo è possibile. Puoi mandare due foto del posto? Così calcolo un prezzo per 12 metri.",
+      "sendBtn": "Leggi e invia",
+      "sent": "Inviata, dopo la tua lettura",
+      "pick": "Scegli una lingua"
     }
   }
 }

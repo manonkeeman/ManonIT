@@ -30,7 +30,7 @@
       }
     },
     "services": "Services",
-    "cta": "Échange gratuit",
+    "cta": "Scan gratuit",
     "pricing": "Tarifs",
     "faq": "FAQ",
     "how": "Méthode",
@@ -49,7 +49,7 @@
     "journal": "Journal",
     "available": "Disponible pour de nouvelles missions",
     "ctaWork": "Voir mes projets",
-    "ctaContact": "Planifier un appel gratuit",
+    "ctaContact": "Demander le scan gratuit",
     "points": [
       "Design, développement et textes par la même personne",
       "Rapide, adapté au mobile et visible",
@@ -118,25 +118,27 @@
     "form": {
       "name": "Nom",
       "email": "E-mail",
-      "message": "Message",
+      "message": "Quel travail refaites-vous chaque semaine ?",
       "namePlaceholder": "Votre nom",
       "emailPlaceholder": "votre@email.fr",
-      "messagePlaceholder": "Dites-moi sur quoi vous travaillez...",
-      "send": "Envoyer",
+      "messagePlaceholder": "Par exemple : répondre toujours aux mêmes questions",
+      "send": "Demander le scan",
       "sending": "Envoi...",
-      "success": "Merci ! Je vous contacterai bientôt.",
-      "error": "Une erreur s'est produite. Veuillez réessayer."
+      "success": "Merci ! Vous recevrez votre scan sous cinq jours ouvrés.",
+      "error": "Une erreur s'est produite. Veuillez réessayer.",
+      "website": "Site web (si vous en avez un)",
+      "websitePlaceholder": "votresite.fr"
     },
     "title": "Faisons connaissance",
     "personRole": "Développeuse web & designer · ManonIT",
     "points": [
       "Design, rédaction et technique réunis chez une seule professionnelle",
       "Vingt ans d'expérience comme designer, complétés par l'écriture et la programmation",
-      "Un entretien de 30 minutes sans engagement, suivi d'une proposition aux coûts fixés d'avance"
+      "D'abord un scan gratuit, puis une proposition aux coûts fixés d'avance"
     ],
     "whatsapp": "Envoyer un WhatsApp",
-    "formTitle": "Envoyer un message",
-    "formSub": "Dites-moi brièvement ce dont vous avez besoin. Je réponds sous un jour ouvré.",
+    "formTitle": "Demander le scan gratuit",
+    "formSub": "Sous cinq jours ouvrés, vous recevez une page : trois améliorations pour votre site et une tâche que l'IA peut reprendre. Puis un échange de 20 minutes, si vous le souhaitez.",
     "onLocation": "Je me déplace chez vous",
     "follow": "Suivez mon travail et mes histoires :"
   },
@@ -152,7 +154,7 @@
   "footer": {
     "rights": "Tous droits réservés | Code & Contenu - Manon Keeman",
     "ctaTitle": "Prêt pour un site qui fonctionne ?",
-    "ctaSub": "Réservez un échange gratuit de 30 minutes. Sans engagement.",
+    "ctaSub": "Sous cinq jours ouvrés : trois améliorations pour votre site et une tâche que l'IA peut reprendre.",
     "navHeading": "Navigation",
     "tagline": "Je résous des problèmes techniques et je construis le site web qui va avec."
   },
@@ -1024,7 +1026,7 @@
   "home": {
     "line1": "La plupart des sites se lisent.",
     "line2": "Les miens se vivent.",
-    "sub": "Design, code et textes par une seule personne, pour les entrepreneurs, les créateurs et les locations.",
+    "sub": "Design, code et textes par une seule personne. Et une IA qui prend en charge le travail répétitif, si vous le souhaitez.",
     "workA": "Découvrez mes",
     "workB": "projets récents.",
     "workSub": "Choisissez un projet et voyez ce qu'il contient.",
@@ -1039,6 +1041,59 @@
       "saskia": "Professionnelle, déterminée et collaborative ! Un vrai bol d'air frais.",
       "villa": "D'un coup je n'avais plus besoin de maudire mon tableur Excel.",
       "marie": "Manon, merci d'avoir écouté, d'avoir construit…"
+    },
+    "steps": [
+      [
+        "Scan gratuit",
+        "Je regarde votre site et le travail qui revient sans cesse. Vous recevez trois améliorations et une tâche que l'IA peut reprendre.",
+        "Sous cinq jours ouvrés"
+      ],
+      [
+        "Esquisse gratuite",
+        "Une première version de la page d'accueil, sans engagement. Voir d'abord, choisir ensuite.",
+        "Ne coûte rien"
+      ],
+      [
+        "Construction",
+        "La page d'accueil d'abord, le reste ensuite. Vous suivez l'avancement.",
+        "Deux tours de révision inclus"
+      ]
+    ],
+    "ai": {
+      "nav": "IA",
+      "a": "Une IA qui fait",
+      "b": "le travail ennuyeux.",
+      "sub": "Un extra avec votre site, si cela vous est utile. Choisissez un exemple et essayez.",
+      "example": "Exemple",
+      "cta": "Quelle tâche l'IA peut-elle reprendre pour vous ?",
+      "items": [
+        [
+          "Assistant sur votre site",
+          "Répond aux visiteurs à partir de vos propres textes."
+        ],
+        [
+          "Aide aux demandes",
+          "Prépare une réponse. Vous la relisez et l'envoyez."
+        ],
+        [
+          "Aide à la traduction",
+          "Traduit votre site en plusieurs langues. Je vérifie le résultat."
+        ]
+      ],
+      "bot": "Bonjour, je suis un assistant IA. Que souhaitez-vous savoir ?",
+      "q1": "Êtes-vous ouverts le lundi ?",
+      "a1": "Non, nous sommes fermés le lundi. Vous êtes les bienvenus dès mardi à 9 h.",
+      "q2": "Puis-je venir à dix ?",
+      "a2": "C'est possible. Je transmets votre question à un collègue, qui confirmera par e-mail.",
+      "ask": "Choisissez une question",
+      "mail": "Nouvelle demande",
+      "mailText": "Bonjour, je cherche quelqu'un pour une clôture d'environ 12 mètres. Est-ce possible en mars ?",
+      "draftBtn": "Préparer une réponse",
+      "draft": "Brouillon",
+      "draftText": "Merci pour votre demande. Mars est possible. Pouvez-vous envoyer deux photos de l'endroit ? Je calculerai alors un prix pour 12 mètres.",
+      "sendBtn": "Lire et envoyer",
+      "sent": "Envoyé, après votre lecture",
+      "pick": "Choisissez une langue"
     }
   }
 }

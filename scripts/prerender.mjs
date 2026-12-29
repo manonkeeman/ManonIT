@@ -68,6 +68,8 @@ async function main() {
     const render = async (route) => {
         try {
             const page = await browser.newPage();
+            // De scrollbeweging hoort niet in de statische HTML
+            await page.emulateMediaFeatures([{ name: "prefers-reduced-motion", value: "reduce" }]);
             // Geen cookiebanner en geen Google Analytics in de opgeslagen HTML
             await page.evaluateOnNewDocument(() => {
                 try { localStorage.setItem("cookie-consent", "denied"); } catch { /* */ }

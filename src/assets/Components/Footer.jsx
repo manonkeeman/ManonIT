@@ -107,6 +107,10 @@ export default function Footer() {
 
             <style>{`
         .footer {
+          --text: #FBF6EE;
+          --muted: color-mix(in srgb, #FBF6EE 76%, #1A1A1A);
+          --border: rgba(251,246,238,.18);
+          position: relative; z-index: 1;
           --f-text: var(--muted);
           --f-dim:  var(--muted);
           --f-line: var(--border);

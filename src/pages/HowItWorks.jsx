@@ -184,7 +184,7 @@ export default function HowItWorks() {
                     font-size: .74rem; font-weight: 700; letter-spacing: .02em;
                 }
                 .wk-who--me { background: color-mix(in srgb, var(--accent) 16%, var(--bg)); color: var(--accent-ink); }
-                .wk-who--together { background: rgba(251,246,238,.16); color: #FBF6EE; }
+                .wk-who--together { background: var(--border); color: var(--text); }
                 .wk-who--client { background: #DDEBFF; color: #1d4b86; }
 
                 .wk-section { padding-top: 40px; }
@@ -265,10 +265,10 @@ export default function HowItWorks() {
 
                 .wk-end {
                     max-width: 780px; margin: 10px auto 0; text-align: center; color: #FBF6EE;
-                    background: #5C1A1B;
+                    background: var(--dark);
                     border-radius: 26px; padding: 44px 24px;
                 }
-                .wk-end h2 { margin: 0 0 8px; }
+                .wk-end h2 { margin: 0 0 8px; color: inherit; }
                 .wk-end p { margin: 0 0 22px; color: rgba(255,255,255,.9); }
 
                 @media (max-width: 860px) {

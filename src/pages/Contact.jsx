@@ -134,6 +134,19 @@ export default function Contact() {
                                 </div>
 
                                 <div className="form-row">
+                                    <label className="form-label" htmlFor="cf-website">{t('contact.form.website')}</label>
+                                    <input
+                                        id="cf-website"
+                                        type="text"
+                                        inputMode="url"
+                                        name="website"
+                                        className="form-input"
+                                        placeholder={t('contact.form.websitePlaceholder')}
+                                        autoComplete="url"
+                                    />
+                                </div>
+
+                                <div className="form-row">
                                     <label className="form-label" htmlFor="cf-message">{t('contact.form.message')}</label>
                                     <textarea
                                         id="cf-message"
@@ -257,7 +270,7 @@ export default function Contact() {
           border: 1px solid #1FA34A; color: var(--text);
           margin: 0;
         }
-        .form-error{ color: #FBF6EE; font-size: .9rem; margin: 0; }
+        .form-error{ color: var(--accent-ink); font-size: .9rem; margin: 0; }
 
         @media (max-width: 920px){
           .contact-grid{ grid-template-columns:1fr; }

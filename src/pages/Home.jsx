@@ -3,15 +3,34 @@ import { useTranslation } from "react-i18next";
 import { FiCode, FiPenTool, FiEdit3, FiSearch, FiCamera, FiShare2 } from "react-icons/fi";
 import { Link } from "../assets/Components/LocaleLink.jsx";
 import { useLangPrefix } from "../assets/Components/useLangPrefix.js";
-import { MockupPicture } from "../assets/Helpers/imageHelpers.jsx";
+import AiDemos from "./AiDemos.jsx";
+import { useFlight } from "./useFlight.js";
 import "./Home.css";
 
 // Projecten in de kiezer. De labels zijn dezelfde tags als op /portfolio.
 const WORK = [
-    { key: "frontend", name: "Villa Vredestein", base: "/Portfolio/villa-vredestein-mockup", route: "/frontendvredestein",        tags: ["lang6", "uxui", "seogeo"] },
-    { key: "bigthree", name: "The Big Three",    base: "/Portfolio/de-grote-drie-mockup",    route: "/thebigthree",               tags: ["lang3", "cms", "seogeo"] },
-    { key: "backend",  name: "CasaCrew",         base: "/Portfolio/casacrew-mockup",         route: "/backendstudentendashboard", tags: ["webapp", "payments", "login"] },
+    { key: "backend",  name: "CasaCrew",         img: "casacrew", sizes: [656],       phone: 221, route: "/backendstudentendashboard", tags: ["webapp", "payments", "login"] },
+    { key: "bigthree", name: "The Big Three",    img: "bigthree", sizes: [640, 1200], phone: 360, route: "/thebigthree",               tags: ["lang3", "cms", "seogeo"] },
+    { key: "frontend", name: "Villa Vredestein", img: "villa",    sizes: [640, 1200], phone: 360, route: "/frontendvredestein",        tags: ["lang6", "uxui", "seogeo"] },
 ];
+
+// Echte schermafbeelding van een klantsite, los of op een telefoon
+function Screen({ work, phone = false, eager = false, alt = "" }) {
+    const widths = phone ? [work.phone] : work.sizes;
+    const base = `/home/${work.img}${phone ? "-phone" : ""}`;
+    const set = (ext) => widths.map((w) => `${base}-${w}.${ext} ${w}w`).join(", ");
+    const sizes = phone ? "200px" : "(max-width: 920px) 88vw, 640px";
+    return (
+        <span className={phone ? "hm-phone" : "hm-screen"}>
+            <picture>
+                <source type="image/avif" srcSet={set("avif")} sizes={sizes} />
+                <img src={`${base}-${widths[0]}.webp`} srcSet={set("webp")} sizes={sizes} alt={alt}
+                    width={phone ? 360 : 1600} height={phone ? 702 : 900}
+                    loading={eager ? "eager" : "lazy"} fetchPriority={eager ? "high" : undefined} decoding="async" />
+            </picture>
+        </span>
+    );
+}
 
 const SERVICES = [
     { key: "websites", Icon: FiCode },
@@ -28,9 +47,6 @@ const REVIEWS = [
     { key: "marie",  name: "Marie H. Boddaert", where: null },
 ];
 
-// Stappen uit /werkwijze: kennismaken, gratis schets, bouwen. Elk met het bijbehorende feit.
-const STEPS = [{ step: 0, fact: 0 }, { step: 3, fact: 1 }, { step: 5, fact: 2 }];
-
 const PLANS = [
     { key: "start",  monthly: 39, setup: 295 },
     { key: "growth", monthly: 59, setup: 495, featured: true },
@@ -38,6 +54,7 @@ const PLANS = [
 
 const SECTIONS = [
     { id: "portfolio",  label: "nav.portfolio" },
+    { id: "ai",         label: "home.ai.nav" },
     { id: "reviews",    label: "testimonials.title" },
     { id: "werkwijze",  label: "nav.how" },
     { id: "tarieven",   label: "nav.pricing" },
@@ -62,107 +79,87 @@ export default function Home() {
 
     const [project, setProject] = useState(0);
     const [active, setActive] = useState("");
-    const gateRef = useRef(null);
-    const progressRef = useRef(null);
+    const rootRef = useRef(null);
     const google = useGoogleReviews();
+    useFlight(rootRef, { onProject: setProject, onSection: setActive, sections: SECTIONS.map((s) => s.id) });
 
-    // Eén scroll-luisteraar: de slashes schuiven open en de sectiebalk volgt.
-    // Waarden gaan direct naar CSS, alleen een andere sectie geeft een React-render.
-    useEffect(() => {
-        const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
-        let raf = 0;
-        const update = () => {
-            raf = 0;
-            const y = window.scrollY;
-            const max = document.documentElement.scrollHeight - window.innerHeight;
-            gateRef.current?.style.setProperty("--open", reduce.matches ? 0 : Math.min(1, y / 500).toFixed(3));
-            progressRef.current?.style.setProperty("transform", `scaleX(${max > 0 ? Math.min(1, y / max).toFixed(3) : 0})`);
-            let now = "";
-            for (const { id } of SECTIONS) {
-                const el = document.getElementById(id);
-                if (el && el.getBoundingClientRect().top < window.innerHeight * 0.45) now = id;
-            }
-            setActive(now);
-        };
-        const onScroll = () => { if (!raf) raf = requestAnimationFrame(update); };
-        update();
-        window.addEventListener("scroll", onScroll, { passive: true });
-        window.addEventListener("resize", onScroll);
-        return () => {
-            window.removeEventListener("scroll", onScroll);
-            window.removeEventListener("resize", onScroll);
-            if (raf) cancelAnimationFrame(raf);
-        };
-    }, []);
+    // Klik op een project: scroll naar zijn plek in de vastgezette sectie
+    const showProject = (i) => {
+        const pin = rootRef.current.querySelector(".hm-pin");
+        if (!rootRef.current.classList.contains("is-flying")) { setProject(i); return; }
+        const top = pin.getBoundingClientRect().top + window.scrollY;
+        window.scrollTo({ top: top + (pin.offsetHeight - window.innerHeight) * (i / (WORK.length - 1)), behavior: "smooth" });
+    };
 
     const current = WORK[project];
-    const steps = t("howPage.steps", { returnObjects: true });
-    const facts = t("howPage.facts", { returnObjects: true });
+    const steps = t("home.steps", { returnObjects: true });
 
     return (
-        <>
+        <div className="hm" ref={rootRef}>
+            {/* De twee slashes uit het logo vliegen achter de inhoud mee */}
+            <div className="hm-slashes" aria-hidden="true"><div><i /><i /></div></div>
+
             {/* OPENING */}
             <section id="home" className="hm-hero">
                 <div className="hm-in hm-hero-grid">
-                    <div>
-                        <h1>{t("home.line1")} <span className="hm-accent">{t("home.line2")}</span></h1>
+                    <div data-out="-60 -80 0 0">
+                        <h1>{t("home.line1")} <span>{t("home.line2")}</span></h1>
                         <p className="hm-lead">{t("home.sub")}</p>
                         <div className="hm-ctas">
                             <a href={`${prefix}/#contact`} className="btn btn-primary">{t("hero.ctaContact")}</a>
                             <a href="#portfolio" className="btn btn-ghost">{t("hero.ctaWork")}</a>
                         </div>
-                        <p className="hm-proof">{t("hero.ratingLine")}<br />{t("homePricing.title", { price: euro(39) })}</p>
+                        <p className="hm-proof">{t("hero.ratingLine")}</p>
                     </div>
-
-                    {/* Werk, gezien door de twee slashes van het logo */}
-                    <Link to="/frontendvredestein" className="hm-gate" ref={gateRef}>
-                        <div className="hm-gate-view">
-                            <MockupPicture base={WORK[0].base} alt="Website Villa Vredestein" eager sizes="(max-width: 920px) 125vw, 780px" />
+                    <div className="hm-stage">
+                        <span className="hm-anchor hm-anchor--hero" data-anchor="0.62 19" aria-hidden="true" />
+                        <div className="hm-scene">
+                            <div className="hm-s1" data-out="260 -260 -200 14"><div className="hm-float hm-float--b"><Screen work={WORK[1]} /></div></div>
+                            <div className="hm-s2" data-out="-60 -120 320 -6"><Link to={WORK[0].route} className="hm-float"><Screen work={WORK[0]} eager alt="CasaCrew" /></Link></div>
+                            <div className="hm-s3" data-out="-420 -60 420 -24"><div className="hm-float hm-float--c"><Screen work={WORK[2]} phone /></div></div>
                         </div>
-                        <svg viewBox="0 0 660 600" aria-hidden="true">
-                            <line className="hm-slash hm-slash--l" x1="66" y1="580" x2="261" y2="20" />
-                            <line className="hm-slash hm-slash--r" x1="399" y1="580" x2="594" y2="20" />
-                        </svg>
-                    </Link>
+                    </div>
                 </div>
             </section>
 
-            {/* WERK */}
-            <section id="portfolio" className="hm-section hm-dark">
-                <div className="hm-in hm-work">
-                    <div className="hm-work-pick">
-                        <h2>{t("home.workA")} <span className="hm-accent">{t("home.workB")}</span></h2>
-                        <p>{t("home.workSub")}</p>
-                        <div className="hm-options">
+            {/* WERK: blijft staan terwijl de projecten langsvliegen */}
+            <section id="portfolio" className="hm-pin">
+                <div className="hm-pin-view">
+                    <div className="hm-in hm-work">
+                        <div className="hm-work-pick">
+                            <h2>{t("home.workA")} {t("home.workB")}</h2>
+                            <div className="hm-options">
+                                {WORK.map((p, i) => (
+                                    <button key={p.key} type="button" aria-pressed={i === project} onClick={() => showProject(i)}>
+                                        <span><strong>{p.name}</strong><small>{t(`portfolio.projects.${p.key}.desc`)}</small></span>
+                                    </button>
+                                ))}
+                            </div>
+                            <Link to="/portfolio" className="hm-next">{t("home.allWork")}</Link>
+                        </div>
+                        <div className="hm-shots">
+                            <span className="hm-anchor hm-anchor--work" data-anchor="1.1 19" aria-hidden="true" />
                             {WORK.map((p, i) => (
-                                <button key={p.key} type="button" aria-pressed={i === project} onClick={() => setProject(i)}>
-                                    <strong>{p.name}</strong>
-                                    <span>{t(`portfolio.projects.${p.key}.desc`)}</span>
-                                </button>
+                                <Link key={p.key} to={p.route} className={i === project ? "is-now" : ""} data-shot tabIndex={i === project ? undefined : -1} aria-hidden={i === project ? undefined : true}>
+                                    <Screen work={p} alt={`Website ${p.name}`} />
+                                    <Screen work={p} phone />
+                                </Link>
                             ))}
                         </div>
-                    </div>
-                    <div className="hm-work-show" aria-live="polite">
-                        <Link to={current.route}>
-                            <MockupPicture key={current.key} base={current.base} alt={`Website ${current.name}`} sizes="(max-width: 920px) 92vw, 720px" />
-                        </Link>
-                        <ul className="hm-tags" key={`${current.key}-tags`}>
+                        <ul className="hm-tags" key={current.key}>
                             {current.tags.map((tag) => <li key={tag}>{t(`portfolio.tags.${tag}`)}</li>)}
                         </ul>
-                    </div>
-                    <div className="hm-work-next">
-                        <Link to="/portfolio" className="hm-next">{t("home.allWork")}</Link>
                     </div>
                 </div>
             </section>
 
             {/* DIENSTEN */}
-            <section id="services" className="hm-section hm-cream">
+            <section id="services" className="hm-section">
                 <div className="hm-in">
                     <h2>{t("services.title")}</h2>
                     <ul className="hm-services">
-                        {SERVICES.map(({ key, Icon }) => (
-                            <li key={key}>
+                        {SERVICES.map(({ key, Icon }, i) => (
+                            <li key={key} data-fly={`${(i % 3 - 1) * 90} ${90 + (i % 3) * 40} -260 ${(i % 3 - 1) * 5}`}>
                                 <Icon aria-hidden="true" />
                                 <div>
                                     <h3>{t(`services.items.${key}.name`)}</h3>
@@ -175,13 +172,17 @@ export default function Home() {
                 </div>
             </section>
 
+            {/* AI ALS EXTRA */}
+            <AiDemos ctaHref={`${prefix}/#contact`} />
+
             {/* REVIEWS */}
-            <section id="reviews" className="hm-section hm-cream hm-joined">
+            <section id="reviews" className="hm-section">
                 <div className="hm-in">
-                    <h2>{t("home.reviewsTitle")}</h2>
+                    <span className="hm-anchor hm-anchor--reviews" data-anchor="0.3 19" aria-hidden="true" />
+                    <h2 data-fly="0 60 0 0">{t("home.reviewsTitle")}</h2>
                     <div className="hm-quotes">
-                        {REVIEWS.map((r) => (
-                            <figure key={r.key}>
+                        {REVIEWS.map((r, i) => (
+                            <figure key={r.key} data-fly={`${[-260, 0, 260][i]} ${[120, 260, 160][i]} -420 ${[-14, 5, 13][i]}`} data-depth={[0.02, 0.08, -0.04][i]}>
                                 <blockquote>“{t(`home.quotes.${r.key}`)}”</blockquote>
                                 <figcaption>{r.name}, {r.where || t(`testimonials.reviews.${r.key}.role`)}</figcaption>
                             </figure>
@@ -201,15 +202,15 @@ export default function Home() {
             </section>
 
             {/* WERKWIJZE */}
-            <section id="werkwijze" className="hm-section hm-cream hm-joined">
+            <section id="werkwijze" className="hm-section">
                 <div className="hm-in">
                     <h2>{t("home.stepsTitle")}</h2>
                     <ol className="hm-steps">
-                        {STEPS.map(({ step, fact }, i) => (
-                            <li key={step}>
-                                <h3>{i + 1}. {steps[step].title}</h3>
-                                <p>{steps[step].text}</p>
-                                <p className="hm-fact">{facts[fact].v} {facts[fact].l}</p>
+                        {steps.map(([title, text, fact], i) => (
+                            <li key={title} data-fly={`${120 + i * 120} 60 -300 ${4 + i * 3}`}>
+                                <h3>{title}</h3>
+                                <p>{text}</p>
+                                <p className="hm-fact">{fact}</p>
                             </li>
                         ))}
                     </ol>
@@ -221,13 +222,14 @@ export default function Home() {
             <section id="tarieven" className="hm-section">
                 <div className="hm-in hm-price">
                     <div>
-                        <h2>{t("home.priceA")} <span className="hm-accent">{t("home.priceB")}</span></h2>
+                        <span className="hm-anchor hm-anchor--price" data-anchor="0.3 19" aria-hidden="true" />
+                        <h2>{t("home.priceA")} {t("home.priceB")}</h2>
                         <p>{t("homePricing.text")}</p>
                         <Link to="/tarieven" className="hm-next">{t("homePricing.cta")}</Link>
                     </div>
                     <div className="hm-plans">
-                        {PLANS.map((p) => (
-                            <article key={p.key}>
+                        {PLANS.map((p, i) => (
+                            <article key={p.key} data-fly={`${i ? 240 : 120} ${i ? 200 : 120} -300 ${i ? 12 : 7}`} data-depth={i ? -0.05 : 0.04}>
                                 <h3>{t(`subscription.plans.${p.key}.name`)}{p.featured && <small>{t("subscription.popular")}</small>}</h3>
                                 <p className="hm-amount">{euro(p.monthly)}</p>
                                 <p className="hm-terms">{t("subscription.perMonth")}<br />{euro(p.setup)} {t("subscription.setup")}</p>
@@ -244,9 +246,10 @@ export default function Home() {
                     {SECTIONS.map((s) => (
                         <a key={s.id} href={`#${s.id}`} aria-current={active === s.id ? "true" : undefined}>{t(s.label)}</a>
                     ))}
-                    <i ref={progressRef} aria-hidden="true" />
+                    <i aria-hidden="true" />
                 </div>
             </nav>
-        </>
+            <span className="hm-anchor hm-anchor--end" data-anchor="0.3 19" aria-hidden="true" />
+        </div>
     );
 }
