@@ -9,9 +9,10 @@ import "./Home.css";
 
 // Projecten in de kiezer. De labels zijn dezelfde tags als op /portfolio.
 const WORK = [
-    { key: "backend",  name: "CasaCrew",         img: "casacrew", sizes: [656],       phone: 221, route: "/backendstudentendashboard", tags: ["webapp", "payments", "login"] },
-    { key: "bigthree", name: "The Big Three",    img: "bigthree", sizes: [640, 1200], phone: 360, route: "/thebigthree",               tags: ["lang3", "cms", "seogeo"] },
-    { key: "frontend", name: "Villa Vredestein", img: "villa",    sizes: [640, 1200], phone: 360, route: "/frontendvredestein",        tags: ["lang6", "uxui", "seogeo"] },
+    { key: "backend",    name: "CasaCrew",         img: "casacrew", sizes: [656],       phone: 221, route: "/backendstudentendashboard",   tags: ["webapp", "payments", "login"] },
+    { key: "frontend",   name: "Villa Vredestein", img: "villa",    sizes: [640, 1200], phone: 360, route: "/frontendvredestein",          tags: ["lang6", "uxui", "seogeo"] },
+    { key: "casareille", name: "Casa Reille",      img: "reille",   sizes: [656],       phone: 221, route: "/journal/website-vakantiehuis", tags: ["booking", "multilingual"], building: true },
+    { key: "bigthree",   name: "The Big Three",    img: "bigthree", sizes: [640, 1200], phone: 360, route: "/thebigthree",                 tags: ["lang3", "cms", "seogeo"] },
 ];
 
 // Echte schermafbeelding van een klantsite, los of op een telefoon
@@ -47,9 +48,10 @@ const REVIEWS = [
     { key: "marie",  name: "Marie H. Boddaert", where: null },
 ];
 
+// Projectprijzen, gelijk aan /tarieven
 const PLANS = [
-    { key: "start",  monthly: 39, setup: 295 },
-    { key: "growth", monthly: 59, setup: 495, featured: true },
+    { key: "custom", price: 4250 },
+    { key: "cms",    price: 2450, featured: true },
 ];
 
 const SECTIONS = [
@@ -109,14 +111,14 @@ export default function Home() {
                             <a href={`${prefix}/#contact`} className="btn btn-primary">{t("hero.ctaContact")}</a>
                             <a href="#portfolio" className="btn btn-ghost">{t("hero.ctaWork")}</a>
                         </div>
-                        <p className="hm-proof">{t("hero.ratingLine")}</p>
+                        <p className="hm-proof">{t("home.scanMax")}<br />{t("hero.ratingLine")}</p>
                     </div>
                     <div className="hm-stage">
                         <span className="hm-anchor hm-anchor--hero" data-anchor="0.62 19" aria-hidden="true" />
                         <div className="hm-scene">
-                            <div className="hm-s1" data-out="260 -260 -200 14"><div className="hm-float hm-float--b"><Screen work={WORK[1]} /></div></div>
+                            <div className="hm-s1" data-out="260 -260 -200 14"><div className="hm-float hm-float--b"><Screen work={WORK[2]} /></div></div>
                             <div className="hm-s2" data-out="-60 -120 320 -6"><Link to={WORK[0].route} className="hm-float"><Screen work={WORK[0]} eager alt="CasaCrew" /></Link></div>
-                            <div className="hm-s3" data-out="-420 -60 420 -24"><div className="hm-float hm-float--c"><Screen work={WORK[2]} phone /></div></div>
+                            <div className="hm-s3" data-out="-420 -60 420 -24"><div className="hm-float hm-float--c"><Screen work={WORK[1]} phone /></div></div>
                         </div>
                     </div>
                 </div>
@@ -147,6 +149,7 @@ export default function Home() {
                             ))}
                         </div>
                         <ul className="hm-tags" key={current.key}>
+                            {current.building && <li>{t("portfolio.status.inDevelopment")}</li>}
                             {current.tags.map((tag) => <li key={tag}>{t(`portfolio.tags.${tag}`)}</li>)}
                         </ul>
                     </div>
@@ -223,17 +226,17 @@ export default function Home() {
                 <div className="hm-in hm-price">
                     <div>
                         <span className="hm-anchor hm-anchor--price" data-anchor="0.3 19" aria-hidden="true" />
-                        <h2>{t("home.priceA")} {t("home.priceB")}</h2>
-                        <p>{t("homePricing.text")}</p>
-                        <Link to="/tarieven" className="hm-next">{t("homePricing.cta")}</Link>
+                        <h2>{t("home.priceTitle")}</h2>
+                        <p>{t("home.priceText")}</p>
+                        <Link to="/tarieven" className="hm-next">{t("nav.pricing")}</Link>
                     </div>
                     <div className="hm-plans">
                         {PLANS.map((p, i) => (
                             <article key={p.key} data-fly={`${i ? 240 : 120} ${i ? 200 : 120} -300 ${i ? 12 : 7}`} data-depth={i ? -0.05 : 0.04}>
-                                <h3>{t(`subscription.plans.${p.key}.name`)}{p.featured && <small>{t("subscription.popular")}</small>}</h3>
-                                <p className="hm-amount">{euro(p.monthly)}</p>
-                                <p className="hm-terms">{t("subscription.perMonth")}<br />{euro(p.setup)} {t("subscription.setup")}</p>
-                                <p>{t(`subscription.plans.${p.key}.tagline`)}</p>
+                                <h3>{t(`pricing.packages.${p.key}.name`)}{p.featured && <small>{t("pricing.popular")}</small>}</h3>
+                                <p className="hm-amount"><span>{t("pricing.from")}</span> {euro(p.price)}</p>
+                                <p className="hm-terms">{t("pricing.vat")}</p>
+                                <p>{t(`pricing.packages.${p.key}.tagline`)}</p>
                             </article>
                         ))}
                     </div>

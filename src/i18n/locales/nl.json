@@ -138,7 +138,7 @@
     ],
     "whatsapp": "Stuur een WhatsApp",
     "formTitle": "Vraag de gratis scan aan",
-    "formSub": "Binnen vijf werkdagen krijg je één pagina: drie verbeterpunten voor je site en één klus die AI kan overnemen. Daarna een gesprek van 20 minuten, als je dat wilt.",
+    "formSub": "Binnen vijf werkdagen krijg je één pagina: drie verbeterpunten voor je site en één klus die AI kan overnemen. Daarna een gesprek van 20 minuten, als je dat wilt. Maximaal vier scans per maand.",
     "onLocation": "Ook op locatie mogelijk",
     "follow": "Volg mijn werk en verhalen:"
   },
@@ -280,8 +280,8 @@
   },
   "seo": {
     "home": {
-      "title": "Website laten maken vanaf €39 per maand | Webdesign & SEO | ManonIT",
-      "description": "Website laten maken door één webdesigner en developer. Vanaf €39 per maand of als project vanaf €1.200. Snel en vindbaar in Google en AI."
+      "title": "Website laten maken en AI voor het werk erachter | ManonIT",
+      "description": "Ik bouw je website en neem het werk erachter uit handen. Voor verhuur, verblijf en andere ondernemers. Vraag de gratis scan aan."
     },
     "about": {
       "title": "Over mij | Manon Keeman | Full Stack Developer",
@@ -368,8 +368,8 @@
       "description": "Antwoorden over kosten, looptijd, domein, teksten, hosting, vindbaarheid en meertaligheid bij een website van ManonIT."
     },
     "how": {
-      "title": "Werkwijze | In 8 stappen van gesprek naar live website | ManonIT",
-      "description": "Zo werkt het: 8 stappen van eerste gesprek tot website die online staat, met gratis schets van de homepage, twee revisierondes en 24 maanden onderhoud."
+      "title": "Werkwijze | In 7 stappen van scan naar live website | ManonIT",
+      "description": "Zo werkt het: 7 stappen van gratis scan tot website die online staat, met een vaste prijs vooraf, twee revisierondes en onderhoud."
     },
     "portfolioPage": {
       "title": "Portfolio | Websites en apps door ManonIT",
@@ -567,7 +567,7 @@
     "perMonth": "per maand, excl. btw",
     "setup": "eenmalige opstart, excl. btw",
     "total": "Totaal over 24 maanden: {{total}} excl. btw",
-    "cta": "Plan een kennismaking van 30 minuten",
+    "cta": "Vraag de gratis scan aan",
     "noOtherTitle": "Hosting en domein.",
     "noOther": "De hostingkosten (circa €8 tot 15 per maand) en het domein (circa €12 tot 15 per jaar) betaalt de klant zelf, rechtstreeks aan de aanbieder. Dat geldt voor een abonnement en voor een project. Onderhoud, back-ups en beveiligingsupdates zitten bij een abonnement in de maandprijs.",
     "plans": {
@@ -611,8 +611,8 @@
       "Een kleine wijziging is tekst of beeld vervangen, maximaal 15 minuten. Niet opspaarbaar. Groter werk krijgt vooraf een vaste prijs.",
       "Het domein staat altijd op naam van de klant."
     ],
-    "sketchTitle": "Eerst zien, dan kiezen",
-    "sketch": "Na het kennismakingsgesprek maak ik gratis een schets van de homepage: hoe de site eruit zou kunnen zien. Zo is zichtbaar wat het wordt voordat er iets besloten is, zonder verplichting.",
+    "sketchTitle": "Eerst een scan, dan een plan.",
+    "sketch": "Ik bekijk je site en het werk dat steeds terugkomt. Binnen vijf werkdagen krijg je drie verbeterpunten en één klus die AI kan overnemen. Daarna een gesprek van 20 minuten, als je dat wilt. Ik doe maximaal vier scans per maand.",
     "more": "Meer nodig, zoals een webapp met inlog en database (zoals CasaCrew), een webshop of volledig maatwerk? Bekijk de projectprijzen hieronder."
   },
   "faq": {
@@ -782,15 +782,10 @@
   "faqPage": {
     "intro": "Antwoorden over kosten, looptijd, techniek en samenwerking. Staat de vraag er niet tussen? Neem gerust contact op."
   },
-  "homePricing": {
-    "title": "Een website vanaf {{price}} per maand",
-    "text": "Kies een abonnement met Start, Groei of Merk, of laat een project met vaste prijs bouwen. Bij een abonnement zijn onderhoud, back-ups en beveiliging inbegrepen. Hosting en domein betaalt de klant zelf.",
-    "cta": "Bekijk de tarieven"
-  },
   "howPage": {
     "eyebrow": "Werkwijze",
     "title": "Van eerste idee tot website die werkt",
-    "intro": "Ik zorg voor ontwerp, teksten en techniek. Het enige wat nodig is: een idee en een gesprek.",
+    "intro": "Ik zorg voor ontwerp, teksten en techniek. Het begint met een gratis scan.",
     "who": {
       "me": "Ik",
       "together": "Samen",
@@ -800,12 +795,12 @@
     "expand": "Alles openen",
     "collapse": "Alles sluiten",
     "endTitle": "Klaar om te beginnen?",
-    "endText": "Stap 1 kost niets: een gesprek van 30 minuten, vrijblijvend.",
+    "endText": "Stap 1 kost niets: een gratis scan, vrijblijvend.",
     "steps": [
       {
-        "title": "Kennismaken",
-        "text": "Een gratis gesprek van 30 minuten. Ik luister eerst, daarna denk ik mee.",
-        "detail": "Bellen, appen of mailen: wat het best bevalt."
+        "title": "Gratis scan",
+        "text": "Ik bekijk je site en het werk dat steeds terugkomt. Binnen vijf werkdagen krijg je drie verbeterpunten en één klus die AI kan overnemen.",
+        "detail": "Daarna een gesprek van 20 minuten, als je dat wilt. Ik doe maximaal vier scans per maand."
       },
       {
         "title": "Basis aanleveren",
@@ -818,13 +813,8 @@
         "detail": "Zo past het ontwerp bij de maker, niet bij een sjabloon."
       },
       {
-        "title": "Gratis schets",
-        "text": "Een eerste opzet van de homepage, vrijblijvend. Eerst zien, dan kiezen.",
-        "detail": "Past het niet, dan stopt het hier, zonder kosten."
-      },
-      {
         "title": "Akkoord",
-        "text": "Bevalt de schets, dan volgt een voorstel met een vaste prijs of een vast maandbedrag.",
+        "text": "Je krijgt een voorstel met een vaste prijs of een vast maandbedrag. Akkoord? Dan begin ik.",
         "detail": "Bij een abonnement: eenmalige opstart (€295, €495 of €795), daarna het maandbedrag."
       },
       {
@@ -845,12 +835,12 @@
     ],
     "facts": [
       {
-        "v": "30'",
-        "l": "gratis kennismaking"
+        "v": "€0",
+        "l": "gratis scan"
       },
       {
-        "v": "€0",
-        "l": "schets van de homepage"
+        "v": "4",
+        "l": "scans per maand, maximaal"
       },
       {
         "v": "2×",
@@ -1024,18 +1014,16 @@
     }
   },
   "home": {
-    "line1": "De meeste websites worden gelezen.",
-    "line2": "Die van mij worden beleefd.",
-    "sub": "Ontwerp, code en teksten van één persoon. En AI die het saaie werk van je overneemt, als je dat wilt.",
+    "line1": "Ik bouw je website",
+    "line2": "en neem het werk erachter uit handen.",
+    "sub": "Voor verhuur, verblijf en andere ondernemers. Ontwerp, code en teksten van één persoon, met AI voor het werk dat steeds terugkomt.",
     "workA": "Kijk rond in",
     "workB": "recent werk.",
     "workSub": "Kies een project en zie wat erin zit.",
     "allWork": "Bekijk al het werk",
     "reviewsTitle": "Echte klanten, eigen woorden.",
-    "stepsTitle": "Eerst zien, dan kiezen.",
+    "stepsTitle": "Eerst een scan, dan een plan.",
     "allSteps": "Alle stappen bekijken",
-    "priceA": "Eén vast maandbedrag,",
-    "priceB": "één aanspreekpunt.",
     "barLabel": "Op deze pagina",
     "quotes": {
       "saskia": "Professioneel, doortastend en meedenkend! Een verademing.",
@@ -1049,9 +1037,9 @@
         "Binnen vijf werkdagen"
       ],
       [
-        "Gratis schets",
-        "Een eerste opzet van de homepage, vrijblijvend. Eerst zien, dan kiezen.",
-        "Kost niets"
+        "Voorstel",
+        "Een plan met een vaste prijs, zodat je vooraf weet waar je aan toe bent.",
+        "Pas daarna kies je"
       ],
       [
         "Bouwen",
@@ -1093,7 +1081,13 @@
       "draftText": "Dank je voor je aanvraag. Maart kan. Wil je twee foto's van de plek sturen? Dan maak ik een prijs voor 12 meter.",
       "sendBtn": "Lezen en versturen",
       "sent": "Verstuurd, nadat jij het las",
-      "pick": "Kies een taal"
-    }
+      "pick": "Kies een taal",
+      "setup": "inrichten, excl. btw",
+      "month": "per maand, excl. btw",
+      "note": "Inclusief twee uur werk per maand. De AI-software betaal je zelf, rechtstreeks aan de leverancier."
+    },
+    "priceTitle": "Vooraf weten wat het kost.",
+    "priceText": "Een project krijgt vooraf een vaste prijs. Liever een vast bedrag per maand? Dan is er een abonnement, inclusief onderhoud en back-ups.",
+    "scanMax": "Maximaal vier scans per maand"
   }
 }

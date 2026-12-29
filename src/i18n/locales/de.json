@@ -138,7 +138,7 @@
     ],
     "whatsapp": "WhatsApp senden",
     "formTitle": "Kostenlosen Scan anfragen",
-    "formSub": "Innerhalb von fünf Werktagen bekommst du eine Seite: drei Verbesserungen für deine Website und eine Aufgabe, die KI übernehmen kann. Danach ein Gespräch von 20 Minuten, wenn du möchtest.",
+    "formSub": "Innerhalb von fünf Werktagen bekommst du eine Seite: drei Verbesserungen für deine Website und eine Aufgabe, die KI übernehmen kann. Danach ein Gespräch von 20 Minuten, wenn du möchtest. Höchstens vier Scans pro Monat.",
     "onLocation": "Ich komme zu dir vor Ort",
     "follow": "Folge meiner Arbeit und meinen Geschichten:"
   },
@@ -219,8 +219,8 @@
   },
   "seo": {
     "home": {
-      "title": "Manon Keeman | Full Stack Entwicklerin",
-      "description": "Portfolio von Manon Keeman — Full Stack Entwicklerin, Systemdenkerin, Designerin & Geschichtenerzählerin. React, Spring Boot, UX-Design. Verfügbar für Projekte."
+      "title": "Website erstellen lassen und KI für die Arbeit dahinter | ManonIT",
+      "description": "Ich baue deine Website und nehme dir die Arbeit dahinter ab. Für Vermietung, Unterkünfte und andere Unternehmen. Jetzt den kostenlosen Scan anfragen."
     },
     "about": {
       "title": "Über mich | Manon Keeman | Full Stack Entwicklerin",
@@ -307,8 +307,8 @@
       "description": "Antworten zu Kosten, Laufzeit, Domain, Texten, Hosting, Auffindbarkeit und Mehrsprachigkeit bei ManonIT."
     },
     "how": {
-      "title": "Ablauf | 8 Schritte vom ersten Gespräch zur Website | ManonIT",
-      "description": "So funktioniert es: 8 Schritte vom ersten Gespräch zur Website, mit kostenloser Skizze, zwei Korrekturrunden und 24 Monaten Wartung."
+      "title": "Ablauf | 7 Schritte vom Scan zur Website | ManonIT",
+      "description": "So funktioniert es: 7 Schritte vom kostenlosen Scan zur Website, mit Festpreis vorab, zwei Korrekturrunden und Wartung."
     },
     "portfolioPage": {
       "title": "Portfolio | Websites und Apps von ManonIT",
@@ -567,7 +567,7 @@
     "perMonth": "pro Monat, zzgl. MwSt.",
     "setup": "einmalige Startgebühr, zzgl. MwSt.",
     "total": "Gesamt über 24 Monate: {{total}} zzgl. MwSt.",
-    "cta": "30 Minuten Kennenlerngespräch planen",
+    "cta": "Kostenlosen Scan anfragen",
     "noOtherTitle": "Hosting und Domain.",
     "noOther": "Die Hosting-Kosten (etwa 8 bis 15 € pro Monat) und die Domain (etwa 12 bis 15 € pro Jahr) zahlt der Kunde selbst, direkt beim Anbieter. Das gilt für ein Abo und für ein Projekt. Beim Abo sind Wartung, Backups und Sicherheitsupdates im Monatspreis enthalten.",
     "plans": {
@@ -611,8 +611,8 @@
       "Eine kleine Änderung ist ein Text oder Bild ersetzen, höchstens 15 Minuten. Nicht ansparbar. Größere Arbeiten bekommen vorab einen Festpreis.",
       "Ihre Domain läuft immer auf Ihren Namen."
     ],
-    "sketchTitle": "Erst sehen, dann entscheiden",
-    "sketch": "Nach dem Kennenlerngespräch erstelle ich kostenlos eine Skizze Ihrer Startseite: wie Ihre Website aussehen könnte. Sie sehen, was Sie bekommen, bevor Sie etwas entscheiden, und binden sich an nichts.",
+    "sketchTitle": "Erst ein Scan, dann ein Plan.",
+    "sketch": "Ich schaue mir die Website und die wiederkehrende Arbeit an. Innerhalb von fünf Werktagen gibt es drei Verbesserungen und eine Aufgabe, die KI übernehmen kann. Danach ein Gespräch von 20 Minuten, falls gewünscht. Ich mache höchstens vier Scans pro Monat.",
     "more": "Brauchen Sie mehr, etwa eine Web-App mit Login und Datenbank (wie CasaCrew), einen Webshop oder eine komplett maßgeschneiderte Lösung? Siehe die Projektpreise unten."
   },
   "faq": {
@@ -782,15 +782,10 @@
   "faqPage": {
     "intro": "Antworten zu Kosten, Laufzeit, Technik und Zusammenarbeit. Frage nicht dabei? Gern Kontakt aufnehmen."
   },
-  "homePricing": {
-    "title": "Eine Website ab {{price}} pro Monat",
-    "text": "Ein Abo mit Start, Wachstum oder Marke wählen oder ein Projekt zum Festpreis bauen lassen. Beim Abo sind Wartung, Backups und Sicherheit inklusive. Hosting und Domain zahlt der Kunde selbst.",
-    "cta": "Preise ansehen"
-  },
   "howPage": {
     "eyebrow": "Ablauf",
     "title": "Von der ersten Idee zur Website, die funktioniert",
-    "intro": "Ich kümmere mich um Design, Texte und Technik. Nötig sind nur eine Idee und ein Gespräch.",
+    "intro": "Ich kümmere mich um Design, Texte und Technik. Es beginnt mit einem kostenlosen Scan.",
     "who": {
       "me": "Ich",
       "together": "Gemeinsam",
@@ -800,12 +795,12 @@
     "expand": "Alle öffnen",
     "collapse": "Alle schließen",
     "endTitle": "Bereit für den Start?",
-    "endText": "Schritt 1 kostet nichts: ein Gespräch von 30 Minuten, unverbindlich.",
+    "endText": "Schritt 1 kostet nichts: ein kostenloser Scan, unverbindlich.",
     "steps": [
       {
-        "title": "Kennenlernen",
-        "text": "Ein kostenloses Gespräch von 30 Minuten. Ich höre zuerst zu, dann denke ich mit.",
-        "detail": "Telefon, WhatsApp oder Mail: was besser passt."
+        "title": "Kostenloser Scan",
+        "text": "Ich schaue mir die Website und die wiederkehrende Arbeit an. Innerhalb von fünf Werktagen gibt es drei Verbesserungen und eine Aufgabe, die KI übernehmen kann.",
+        "detail": "Danach ein Gespräch von 20 Minuten, falls gewünscht. Ich mache höchstens vier Scans pro Monat."
       },
       {
         "title": "Basis liefern",
@@ -818,13 +813,8 @@
         "detail": "So passt das Design zum Menschen dahinter, nicht zu einer Vorlage."
       },
       {
-        "title": "Kostenlose Skizze",
-        "text": "Ein erster Entwurf der Startseite, unverbindlich. Erst sehen, dann wählen.",
-        "detail": "Passt er nicht, endet es hier, ohne Kosten."
-      },
-      {
         "title": "Zusage",
-        "text": "Gefällt die Skizze, folgt ein Angebot mit Festpreis oder festem Monatsbetrag.",
+        "text": "Es folgt ein Angebot mit Festpreis oder festem Monatsbetrag. Nach der Zusage lege ich los.",
         "detail": "Beim Abonnement: einmalige Einrichtung (295 €, 495 € oder 795 €), danach der Monatsbetrag."
       },
       {
@@ -845,12 +835,12 @@
     ],
     "facts": [
       {
-        "v": "30'",
-        "l": "kostenloses Kennenlernen"
+        "v": "€0",
+        "l": "kostenloser Scan"
       },
       {
-        "v": "0 €",
-        "l": "Skizze der Startseite"
+        "v": "4",
+        "l": "Scans pro Monat, höchstens"
       },
       {
         "v": "2×",
@@ -1024,18 +1014,16 @@
     }
   },
   "home": {
-    "line1": "Die meisten Websites werden gelesen.",
-    "line2": "Meine werden erlebt.",
-    "sub": "Design, Code und Texte aus einer Hand. Und KI, die dir die langweilige Arbeit abnimmt, wenn du das möchtest.",
+    "line1": "Ich baue deine Website",
+    "line2": "und nehme dir die Arbeit dahinter ab.",
+    "sub": "Für Vermietung, Unterkünfte und andere Unternehmen. Design, Code und Texte aus einer Hand, mit KI für die Arbeit, die immer wiederkommt.",
     "workA": "Ein Blick auf",
     "workB": "aktuelle Projekte.",
     "workSub": "Projekt wählen und sehen, was drinsteckt.",
     "allWork": "Alle Projekte ansehen",
     "reviewsTitle": "Echte Kunden, eigene Worte.",
-    "stepsTitle": "Erst sehen, dann wählen.",
+    "stepsTitle": "Erst ein Scan, dann ein Plan.",
     "allSteps": "Alle Schritte ansehen",
-    "priceA": "Ein fester Monatsbetrag,",
-    "priceB": "eine Ansprechpartnerin.",
     "barLabel": "Auf dieser Seite",
     "quotes": {
       "saskia": "Professionell, entschlossen und mitdenkend! Eine echte Erfrischung.",
@@ -1049,9 +1037,9 @@
         "Innerhalb von fünf Werktagen"
       ],
       [
-        "Kostenlose Skizze",
-        "Ein erster Entwurf der Startseite, unverbindlich. Erst sehen, dann entscheiden.",
-        "Kostet nichts"
+        "Angebot",
+        "Ein Plan mit Festpreis, damit du vorher weißt, woran du bist.",
+        "Erst danach entscheidest du"
       ],
       [
         "Bauen",
@@ -1093,7 +1081,13 @@
       "draftText": "Danke für deine Anfrage. März geht. Kannst du zwei Fotos von der Stelle schicken? Dann berechne ich einen Preis für 12 Meter.",
       "sendBtn": "Lesen und senden",
       "sent": "Gesendet, nachdem du es gelesen hast",
-      "pick": "Wähle eine Sprache"
-    }
+      "pick": "Wähle eine Sprache",
+      "setup": "Einrichtung, zzgl. MwSt.",
+      "month": "pro Monat, zzgl. MwSt.",
+      "note": "Zwei Stunden Arbeit pro Monat inklusive. Die KI-Software bezahlst du selbst, direkt beim Anbieter."
+    },
+    "priceTitle": "Vorher wissen, was es kostet.",
+    "priceText": "Jedes Projekt bekommt vorab einen Festpreis. Lieber ein fester Betrag pro Monat? Dafür gibt es ein Abo, inklusive Wartung und Backups.",
+    "scanMax": "Höchstens vier Scans pro Monat"
   }
 }

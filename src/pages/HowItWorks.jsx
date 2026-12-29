@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { FiCalendar, FiChevronDown, FiMessageCircle, FiImage, FiSearch, FiEdit3, FiCheckCircle, FiTool, FiGlobe, FiHeart } from "react-icons/fi";
+import { FiCalendar, FiChevronDown, FiImage, FiSearch, FiEdit3, FiCheckCircle, FiTool, FiGlobe, FiHeart } from "react-icons/fi";
 import { useLangPrefix } from "../assets/Components/useLangPrefix.js";
 import Seo from "../assets/Components/Seo.jsx";
 import JsonLd from "../assets/Components/JsonLd.jsx";
 
 // Wie doet wat per stap: me = ManonIT, together = samen, client = de klant
-const WHO = ["together", "client", "me", "me", "together", "me", "me", "together"];
-const ICONS = [FiMessageCircle, FiImage, FiSearch, FiEdit3, FiCheckCircle, FiTool, FiGlobe, FiHeart];
+const WHO = ["me", "client", "me", "together", "me", "me", "together"];
+const ICONS = [FiSearch, FiImage, FiEdit3, FiCheckCircle, FiTool, FiGlobe, FiHeart];
 
 export default function HowItWorks() {
     const { t } = useTranslation();

@@ -83,6 +83,7 @@ function Translate({ t, lang }) {
 
 export default function AiDemos({ ctaHref }) {
     const { t, i18n } = useTranslation();
+    const euro = (n) => new Intl.NumberFormat(i18n.language || "nl", { style: "currency", currency: "EUR", maximumFractionDigits: 0 }).format(n);
     const [tab, setTab] = useState(0);
     const items = t("home.ai.items", { returnObjects: true });
     const Demo = [Chat, Mail, Translate][tab];
@@ -105,6 +106,11 @@ export default function AiDemos({ ctaHref }) {
                             );
                         })}
                     </div>
+                    <p className="hm-ai-price">
+                        <strong>{t("pricing.from")} {euro(950)}</strong> {t("home.ai.setup")}<br />
+                        <strong>{euro(149)}</strong> {t("home.ai.month")}
+                        <small>{t("home.ai.note")}</small>
+                    </p>
                     <a href={ctaHref} className="hm-next">{t("home.ai.cta")}</a>
                 </div>
                 <div className="hm-ai-stage">

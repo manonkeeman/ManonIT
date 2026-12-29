@@ -138,7 +138,7 @@
     ],
     "whatsapp": "Invia un WhatsApp",
     "formTitle": "Richiedi l'analisi gratuita",
-    "formSub": "Entro cinque giorni lavorativi ricevi una pagina: tre miglioramenti per il tuo sito e un compito che l'IA può svolgere. Poi una chiamata di 20 minuti, se vuoi.",
+    "formSub": "Entro cinque giorni lavorativi ricevi una pagina: tre miglioramenti per il tuo sito e un compito che l'IA può svolgere. Poi una chiamata di 20 minuti, se vuoi. Al massimo quattro analisi al mese.",
     "onLocation": "Vengo da te, sul posto",
     "follow": "Segui il mio lavoro e le mie storie:"
   },
@@ -219,8 +219,8 @@
   },
   "seo": {
     "home": {
-      "title": "Manon Keeman | Sviluppatrice Full Stack",
-      "description": "Portfolio di Manon Keeman — Sviluppatrice Full Stack, Pensatrice Sistemica, Designer & Narratrice. React, Spring Boot, design UX. Disponibile per progetti."
+      "title": "Siti web e IA per il lavoro che c'è dietro | ManonIT",
+      "description": "Creo il tuo sito e ti tolgo il lavoro che c'è dietro. Per affitti, strutture ricettive e altre attività. Richiedi l'analisi gratuita."
     },
     "about": {
       "title": "Chi sono | Manon Keeman | Sviluppatrice Full Stack",
@@ -307,8 +307,8 @@
       "description": "Risposte su costi, durata, dominio, testi, hosting, visibilità e multilinguismo con ManonIT."
     },
     "how": {
-      "title": "Metodo | 8 passi dal primo colloquio al sito online | ManonIT",
-      "description": "Come funziona: 8 passi dal primo colloquio a un sito online, con bozza gratuita, due giri di revisioni e 24 mesi di manutenzione."
+      "title": "Metodo | 7 passi dall'analisi al sito online | ManonIT",
+      "description": "Come funziona: 7 passi dall'analisi gratuita al sito online, con prezzo fisso in anticipo, due giri di revisioni e manutenzione."
     },
     "portfolioPage": {
       "title": "Portfolio | Siti web e app di ManonIT",
@@ -567,7 +567,7 @@
     "perMonth": "al mese, IVA esclusa",
     "setup": "avvio una tantum, IVA esclusa",
     "total": "Totale in 24 mesi: {{total}} IVA esclusa",
-    "cta": "Prenota un colloquio di 30 minuti",
+    "cta": "Richiedi l'analisi gratuita",
     "noOtherTitle": "Hosting e dominio.",
     "noOther": "I costi di hosting (circa 8 a 15 € al mese) e il dominio (circa 12 a 15 € all'anno) li paga il cliente, direttamente al fornitore. Vale per un abbonamento e per un progetto. Con l'abbonamento, manutenzione, backup e aggiornamenti di sicurezza sono inclusi nel prezzo mensile.",
     "plans": {
@@ -611,8 +611,8 @@
       "Una piccola modifica è sostituire un testo o un'immagine, al massimo 15 minuti. Non accumulabile. Un lavoro più grande riceve un prezzo fisso in anticipo.",
       "Il tuo dominio è sempre a tuo nome."
     ],
-    "sketchTitle": "Prima vedi, poi scegli",
-    "sketch": "Dopo il colloquio di conoscenza realizzo gratuitamente uno schizzo della tua home page: come potrebbe apparire il tuo sito. Vedi cosa ottieni prima di decidere, senza alcun impegno.",
+    "sketchTitle": "Prima un'analisi, poi un piano.",
+    "sketch": "Guardo il tuo sito e il lavoro che si ripete. Entro cinque giorni lavorativi ricevi tre miglioramenti e un compito che l'IA può svolgere. Poi una chiamata di 20 minuti, se vuoi. Faccio al massimo quattro analisi al mese.",
     "more": "Ti serve di più, come un'app web con login e database (come CasaCrew), un negozio online o una soluzione su misura? Guarda i prezzi per progetto qui sotto."
   },
   "faq": {
@@ -782,15 +782,10 @@
   "faqPage": {
     "intro": "Risposte su costi, durata, tecnica e collaborazione. Manca la tua domanda? Contattami pure."
   },
-  "homePricing": {
-    "title": "Un sito da {{price}} al mese",
-    "text": "Scegli un abbonamento con Avvio, Crescita o Marchio, oppure fai realizzare un progetto a prezzo fisso. Con l'abbonamento, manutenzione, backup e sicurezza sono inclusi. Hosting e dominio li paga il cliente.",
-    "cta": "Vedi le tariffe"
-  },
   "howPage": {
     "eyebrow": "Metodo",
     "title": "Dalla prima idea a un sito che funziona",
-    "intro": "Mi occupo di design, testi e tecnica. Servono solo un'idea e un colloquio.",
+    "intro": "Mi occupo di design, testi e tecnica. Si comincia con un'analisi gratuita.",
     "who": {
       "me": "Io",
       "together": "Insieme",
@@ -800,12 +795,12 @@
     "expand": "Apri tutto",
     "collapse": "Chiudi tutto",
     "endTitle": "Pronti a iniziare?",
-    "endText": "Il passo 1 non costa nulla: un colloquio di 30 minuti, senza impegno.",
+    "endText": "Il passo 1 non costa nulla: un'analisi gratuita, senza impegno.",
     "steps": [
       {
-        "title": "Conoscersi",
-        "text": "Un colloquio gratuito di 30 minuti. Prima ascolto, poi ragiono insieme.",
-        "detail": "Telefono, WhatsApp o e-mail: come preferite."
+        "title": "Analisi gratuita",
+        "text": "Guardo il tuo sito e il lavoro che si ripete. Entro cinque giorni lavorativi ricevi tre miglioramenti e un compito che l'IA può svolgere.",
+        "detail": "Poi una chiamata di 20 minuti, se vuoi. Faccio al massimo quattro analisi al mese."
       },
       {
         "title": "Fornire le basi",
@@ -818,13 +813,8 @@
         "detail": "Così il design si adatta a chi c'è dietro, non a un modello."
       },
       {
-        "title": "Bozza gratuita",
-        "text": "Una prima bozza della homepage, senza impegno. Prima vedere, poi scegliere.",
-        "detail": "Se non convince, finisce qui, senza costi."
-      },
-      {
         "title": "Accordo",
-        "text": "Se la bozza piace, segue una proposta con prezzo fisso o canone mensile fisso.",
+        "text": "Ricevi una proposta con prezzo fisso o canone mensile fisso. Se sei d'accordo, comincio.",
         "detail": "Con abbonamento: avvio una tantum (295 €, 495 € o 795 €), poi il canone mensile."
       },
       {
@@ -845,12 +835,12 @@
     ],
     "facts": [
       {
-        "v": "30'",
-        "l": "incontro conoscitivo gratuito"
+        "v": "€0",
+        "l": "analisi gratuita"
       },
       {
-        "v": "0 €",
-        "l": "bozza della homepage"
+        "v": "4",
+        "l": "analisi al mese, al massimo"
       },
       {
         "v": "2×",
@@ -1024,18 +1014,16 @@
     }
   },
   "home": {
-    "line1": "La maggior parte dei siti si legge.",
-    "line2": "I miei si vivono.",
-    "sub": "Design, codice e testi da una sola persona. E un'IA che si occupa del lavoro noioso, se lo desideri.",
+    "line1": "Creo il tuo sito",
+    "line2": "e ti tolgo il lavoro che c'è dietro.",
+    "sub": "Per affitti, strutture ricettive e altre attività. Design, codice e testi da una sola persona, con l'IA per il lavoro che si ripete.",
     "workA": "Uno sguardo ai",
     "workB": "lavori recenti.",
     "workSub": "Scegli un progetto e guarda cosa contiene.",
     "allWork": "Vedi tutti i lavori",
     "reviewsTitle": "Clienti veri, parole loro.",
-    "stepsTitle": "Prima vedere, poi scegliere.",
+    "stepsTitle": "Prima un'analisi, poi un piano.",
     "allSteps": "Vedi tutti i passaggi",
-    "priceA": "Un importo mensile fisso,",
-    "priceB": "un'unica persona di riferimento.",
     "barLabel": "In questa pagina",
     "quotes": {
       "saskia": "Professionale, decisa e collaborativa! Una ventata d'aria fresca.",
@@ -1049,9 +1037,9 @@
         "Entro cinque giorni lavorativi"
       ],
       [
-        "Bozza gratuita",
-        "Una prima versione della homepage, senza impegno. Prima vedi, poi scegli.",
-        "Non costa nulla"
+        "Proposta",
+        "Un piano a prezzo fisso, così sai in anticipo cosa aspettarti.",
+        "Solo dopo decidi"
       ],
       [
         "Costruzione",
@@ -1093,7 +1081,13 @@
       "draftText": "Grazie per la richiesta. A marzo è possibile. Puoi mandare due foto del posto? Così calcolo un prezzo per 12 metri.",
       "sendBtn": "Leggi e invia",
       "sent": "Inviata, dopo la tua lettura",
-      "pick": "Scegli una lingua"
-    }
+      "pick": "Scegli una lingua",
+      "setup": "configurazione, IVA esclusa",
+      "month": "al mese, IVA esclusa",
+      "note": "Include due ore di lavoro al mese. Il software di IA lo paghi tu, direttamente al fornitore."
+    },
+    "priceTitle": "Sapere prima quanto costa.",
+    "priceText": "Ogni progetto riceve in anticipo un prezzo fisso. Preferisci un importo fisso al mese? C'è un abbonamento, con manutenzione e backup inclusi.",
+    "scanMax": "Al massimo quattro analisi al mese"
   }
 }

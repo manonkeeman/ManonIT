@@ -21,9 +21,9 @@ export default function Pricing() {
     const euro = (n) => new Intl.NumberFormat(i18n.language || "nl", { style: "currency", currency: "EUR", maximumFractionDigits: 0 }).format(n);
 
     const packages = [
-        { key: "basic",  price: "€1.200" },
-        { key: "cms",    price: "€2.450", featured: true },
         { key: "custom", price: "€4.250" },
+        { key: "cms",    price: "€2.450", featured: true },
+        { key: "basic",  price: "€1.200" },
     ];
 
     const plans = [
@@ -31,17 +31,17 @@ export default function Pricing() {
         { key: "growth", price: "€240", featured: true },
     ];
 
-    const [mode, setMode] = useState("sub");
+    const [mode, setMode] = useState("proj");
     useEffect(() => {
         const h = window.location.hash;
-        if (h === "#onderhoud" || h === "#tarieven") setMode("proj");
+        if (h === "#abonnement") setMode("sub");
     }, []);
     const pick = (m) => {
         setMode(m);
         requestAnimationFrame(() => document.getElementById("cmp-panels")?.scrollIntoView({ behavior: "smooth", block: "start" }));
     };
     const labels = t("pricingCompare.labels", { returnObjects: true });
-    const cmp = ["sub", "proj"].map((k) => ({
+    const cmp = ["proj", "sub"].map((k) => ({
         k,
         values: t(`pricingCompare.${k}.values`, { returnObjects: true }),
     }));
@@ -132,8 +132,8 @@ export default function Pricing() {
 
             <div id="cmp-panels" className="cmp-tabs-wrap">
                 <div className="cmp-tabs" role="tablist">
-                    <button type="button" role="tab" aria-selected={mode === "sub"} className={mode === "sub" ? "on" : ""} onClick={() => setMode("sub")}>{t("pricingCompare.tabSub")}</button>
                     <button type="button" role="tab" aria-selected={mode === "proj"} className={mode === "proj" ? "on" : ""} onClick={() => setMode("proj")}>{t("pricingCompare.tabProj")}</button>
+                    <button type="button" role="tab" aria-selected={mode === "sub"} className={mode === "sub" ? "on" : ""} onClick={() => setMode("sub")}>{t("pricingCompare.tabSub")}</button>
                 </div>
             </div>
 

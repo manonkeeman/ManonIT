@@ -138,7 +138,7 @@
     ],
     "whatsapp": "Send a WhatsApp",
     "formTitle": "Request the free scan",
-    "formSub": "Within five working days you get one page: three improvements for your site and one job AI can take over. Followed by a 20-minute call, if you like.",
+    "formSub": "Within five working days you get one page: three improvements for your site and one job AI can take over. Followed by a 20-minute call, if you like. Four scans a month at most.",
     "onLocation": "I come to you, on location",
     "follow": "Follow my work and stories:"
   },
@@ -280,8 +280,8 @@
   },
   "seo": {
     "home": {
-      "title": "Website design from €39 a month | Web design & SEO | ManonIT",
-      "description": "Get a website built by one designer and developer. From €39 a month or as a project from €1,200. Fast, findable on Google and in AI."
+      "title": "Website design and AI for the work behind it | ManonIT",
+      "description": "I build your website and take the work behind it off your hands. For rentals, places to stay and other businesses. Request the free scan."
     },
     "about": {
       "title": "About me | Manon Keeman | Full Stack Developer",
@@ -368,8 +368,8 @@
       "description": "Answers about costs, term, domain, copy, hosting, findability and multilingual sites at ManonIT."
     },
     "how": {
-      "title": "Process | 8 steps from first call to live website | ManonIT",
-      "description": "How it works: 8 steps from first conversation to a live website, with a free homepage sketch, two rounds of revisions and 24 months of maintenance."
+      "title": "Process | 7 steps from scan to live website | ManonIT",
+      "description": "How it works: 7 steps from a free scan to a live website, with a fixed price up front, two rounds of revisions and maintenance."
     },
     "portfolioPage": {
       "title": "Portfolio | Websites and apps by ManonIT",
@@ -567,7 +567,7 @@
     "perMonth": "per month, excl. VAT",
     "setup": "one-time setup, excl. VAT",
     "total": "Total over 24 months: {{total}} excl. VAT",
-    "cta": "Book a 30-minute intro call",
+    "cta": "Request the free scan",
     "noOtherTitle": "Hosting and domain.",
     "noOther": "The client pays the hosting costs (about €8 to 15 a month) and the domain (about €12 to 15 a year) directly to the provider. This applies to a subscription and to a project. With a subscription, maintenance, backups and security updates are included in the monthly price.",
     "plans": {
@@ -611,8 +611,8 @@
       "A small change means replacing text or an image, 15 minutes at most. It cannot be saved up. Bigger work gets a fixed price in advance.",
       "Your domain is always in your name."
     ],
-    "sketchTitle": "See first, then choose",
-    "sketch": "After the intro call I make a free sketch of your homepage: how your site could look. You see what you get before you decide anything, and you're not committed to anything.",
+    "sketchTitle": "First a scan, then a plan.",
+    "sketch": "I look at your site and the work that keeps coming back. Within five working days you get three improvements and one job AI can take over. Followed by a 20-minute call, if you like. I do four scans a month at most.",
     "more": "Need more, such as a web app with login and database (like CasaCrew), a web shop or fully custom work? See the project prices below."
   },
   "faq": {
@@ -782,15 +782,10 @@
   "faqPage": {
     "intro": "Answers about costs, term, technology and working together. Question not listed? Feel free to get in touch."
   },
-  "homePricing": {
-    "title": "A website from {{price}} a month",
-    "text": "Choose a subscription with Start, Growth or Brand, or have a fixed-price project built. With a subscription, maintenance, back-ups and security are included. The client pays hosting and domain.",
-    "cta": "View pricing"
-  },
   "howPage": {
     "eyebrow": "Process",
     "title": "From first idea to a website that works",
-    "intro": "I take care of design, copy and technology. All that's needed is an idea and a conversation.",
+    "intro": "I take care of design, copy and technology. It starts with a free scan.",
     "who": {
       "me": "Me",
       "together": "Together",
@@ -800,12 +795,12 @@
     "expand": "Open all",
     "collapse": "Close all",
     "endTitle": "Ready to start?",
-    "endText": "Step 1 costs nothing: a 30-minute conversation, no strings attached.",
+    "endText": "Step 1 costs nothing: a free scan, no strings attached.",
     "steps": [
       {
-        "title": "Getting to know each other",
-        "text": "A free 30-minute conversation. I listen first, then I think along.",
-        "detail": "By phone, WhatsApp or email: whichever suits best."
+        "title": "Free scan",
+        "text": "I look at your site and the work that keeps coming back. Within five working days you get three improvements and one job AI can take over.",
+        "detail": "Followed by a 20-minute call, if you like. I do four scans a month at most."
       },
       {
         "title": "Supply the basics",
@@ -818,13 +813,8 @@
         "detail": "That way the design fits the maker, not a template."
       },
       {
-        "title": "Free sketch",
-        "text": "A first draft of the homepage, no obligation. See first, then choose.",
-        "detail": "If it doesn't fit, it ends here at no cost."
-      },
-      {
         "title": "Approval",
-        "text": "If the sketch fits, a proposal follows with a fixed price or a fixed monthly fee.",
+        "text": "You receive a proposal with a fixed price or a fixed monthly fee. If you agree, I start.",
         "detail": "With a subscription: one-off setup (€295, €495 or €795), then the monthly fee."
       },
       {
@@ -845,12 +835,12 @@
     ],
     "facts": [
       {
-        "v": "30'",
-        "l": "free introduction"
+        "v": "€0",
+        "l": "free scan"
       },
       {
-        "v": "€0",
-        "l": "homepage sketch"
+        "v": "4",
+        "l": "scans a month at most"
       },
       {
         "v": "2×",
@@ -1024,18 +1014,16 @@
     }
   },
   "home": {
-    "line1": "Most websites are read.",
-    "line2": "Mine are experienced.",
-    "sub": "Design, code and copy from one person. And AI that takes over the boring work, if you want it.",
+    "line1": "I build your website",
+    "line2": "and take the work behind it off your hands.",
+    "sub": "For rentals, places to stay and other businesses. Design, code and copy from one person, with AI for the work that keeps coming back.",
     "workA": "Take a look at",
     "workB": "recent work.",
     "workSub": "Pick a project and see what went into it.",
     "allWork": "View all work",
     "reviewsTitle": "Real clients, their own words.",
-    "stepsTitle": "See first, then choose.",
+    "stepsTitle": "First a scan, then a plan.",
     "allSteps": "View all steps",
-    "priceA": "One fixed monthly fee,",
-    "priceB": "one point of contact.",
     "barLabel": "On this page",
     "quotes": {
       "saskia": "Professional, decisive and collaborative! A breath of fresh air.",
@@ -1049,9 +1037,9 @@
         "Within five working days"
       ],
       [
-        "Free sketch",
-        "A first version of the homepage, no obligation. See first, then choose.",
-        "Costs nothing"
+        "Proposal",
+        "A plan with a fixed price, so you know where you stand in advance.",
+        "Only then do you decide"
       ],
       [
         "Build",
@@ -1093,7 +1081,13 @@
       "draftText": "Thank you for your enquiry. March is possible. Could you send two photos of the spot? Then I'll price the 12 metres.",
       "sendBtn": "Read and send",
       "sent": "Sent, after you read it",
-      "pick": "Pick a language"
-    }
+      "pick": "Pick a language",
+      "setup": "setup, excl. VAT",
+      "month": "per month, excl. VAT",
+      "note": "Includes two hours of work a month. You pay for the AI software yourself, directly to the supplier."
+    },
+    "priceTitle": "Know the cost in advance.",
+    "priceText": "Every project gets a fixed price up front. Prefer a fixed amount per month? There is a subscription, including maintenance and back-ups.",
+    "scanMax": "Four scans a month at most"
   }
 }

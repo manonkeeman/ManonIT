@@ -138,7 +138,7 @@
     ],
     "whatsapp": "Enviar un WhatsApp",
     "formTitle": "Pide el análisis gratuito",
-    "formSub": "En cinco días laborables recibes una página: tres mejoras para tu web y una tarea que la IA puede asumir. Después, una charla de 20 minutos, si quieres.",
+    "formSub": "En cinco días laborables recibes una página: tres mejoras para tu web y una tarea que la IA puede asumir. Después, una charla de 20 minutos, si quieres. Cuatro análisis al mes como máximo.",
     "onLocation": "Voy a verte en persona",
     "follow": "Sigue mi trabajo y mis historias:"
   },
@@ -219,8 +219,8 @@
   },
   "seo": {
     "home": {
-      "title": "Manon Keeman | Desarrolladora Full Stack",
-      "description": "Portfolio de Manon Keeman — Desarrolladora Full Stack, Pensadora Sistémica, Diseñadora & Narradora. React, Spring Boot, diseño UX. Disponible para proyectos."
+      "title": "Diseño web e IA para el trabajo que hay detrás | ManonIT",
+      "description": "Creo tu web y te quito el trabajo que hay detrás. Para alquileres, alojamientos y otros negocios. Pide el análisis gratuito."
     },
     "about": {
       "title": "Sobre mí | Manon Keeman | Desarrolladora Full Stack",
@@ -307,8 +307,8 @@
       "description": "Respuestas sobre costes, duración, dominio, textos, alojamiento, visibilidad y multilingüismo en ManonIT."
     },
     "how": {
-      "title": "Proceso | 8 pasos de la idea a la web en línea | ManonIT",
-      "description": "Así funciona: 8 pasos de la primera conversación a un sitio en línea, con boceto gratuito, dos rondas de revisiones y 24 meses de mantenimiento."
+      "title": "Proceso | 7 pasos del análisis a la web en línea | ManonIT",
+      "description": "Así funciona: 7 pasos del análisis gratuito a la web en línea, con precio fijo por adelantado, dos rondas de revisiones y mantenimiento."
     },
     "portfolioPage": {
       "title": "Portafolio | Sitios web y apps de ManonIT",
@@ -567,7 +567,7 @@
     "perMonth": "al mes, sin IVA",
     "setup": "puesta en marcha única, sin IVA",
     "total": "Total en 24 meses: {{total}} sin IVA",
-    "cta": "Reserva una llamada de 30 minutos",
+    "cta": "Pedir el análisis gratuito",
     "noOtherTitle": "Alojamiento y dominio.",
     "noOther": "Los costes de alojamiento (unos 8 a 15 € al mes) y el dominio (unos 12 a 15 € al año) los paga el cliente, directamente al proveedor. Vale para una suscripción y para un proyecto. Con suscripción, mantenimiento, copias de seguridad y actualizaciones de seguridad están incluidos en el precio mensual.",
     "plans": {
@@ -611,8 +611,8 @@
       "Un cambio pequeño es sustituir un texto o una imagen, 15 minutos como máximo. No se acumula. Un trabajo mayor recibe un precio fijo de antemano.",
       "Tu dominio siempre está a tu nombre."
     ],
-    "sketchTitle": "Primero ver, luego elegir",
-    "sketch": "Tras la llamada de presentación hago gratis un boceto de tu página de inicio: cómo podría verse tu web. Ves lo que obtienes antes de decidir nada, y sin ningún compromiso.",
+    "sketchTitle": "Primero un análisis, luego un plan.",
+    "sketch": "Miro tu web y el trabajo que se repite. En cinco días laborables recibes tres mejoras y una tarea que la IA puede asumir. Después, una charla de 20 minutos, si quieres. Hago cuatro análisis al mes como máximo.",
     "more": "¿Necesitas más, como una aplicación web con inicio de sesión y base de datos (como CasaCrew), una tienda online o un desarrollo a medida? Mira los precios por proyecto más abajo."
   },
   "faq": {
@@ -782,15 +782,10 @@
   "faqPage": {
     "intro": "Respuestas sobre costes, duración, técnica y colaboración. ¿Falta tu pregunta? No dudes en ponerte en contacto."
   },
-  "homePricing": {
-    "title": "Una web desde {{price}} al mes",
-    "text": "Elige una suscripción con Inicio, Crecimiento o Marca, o encarga un proyecto a precio cerrado. Con suscripción, mantenimiento, copias de seguridad y seguridad incluidos. El alojamiento y el dominio los paga el cliente.",
-    "cta": "Ver tarifas"
-  },
   "howPage": {
     "eyebrow": "Proceso",
     "title": "De la primera idea a una web que funciona",
-    "intro": "Me ocupo del diseño, los textos y la técnica. Solo hace falta una idea y una conversación.",
+    "intro": "Me ocupo del diseño, los textos y la técnica. Todo empieza con un análisis gratuito.",
     "who": {
       "me": "Yo",
       "together": "Juntos",
@@ -800,12 +795,12 @@
     "expand": "Abrir todo",
     "collapse": "Cerrar todo",
     "endTitle": "¿Listo para empezar?",
-    "endText": "El paso 1 no cuesta nada: una conversación de 30 minutos, sin compromiso.",
+    "endText": "El paso 1 no cuesta nada: un análisis gratuito, sin compromiso.",
     "steps": [
       {
-        "title": "Conocernos",
-        "text": "Una conversación gratuita de 30 minutos. Primero escucho, luego pienso con vosotros.",
-        "detail": "Teléfono, WhatsApp o correo: lo que más convenga."
+        "title": "Análisis gratuito",
+        "text": "Miro tu web y el trabajo que se repite. En cinco días laborables recibes tres mejoras y una tarea que la IA puede asumir.",
+        "detail": "Después, una charla de 20 minutos, si quieres. Hago cuatro análisis al mes como máximo."
       },
       {
         "title": "Aportar lo básico",
@@ -818,13 +813,8 @@
         "detail": "Así el diseño encaja con quien lo creó, no con una plantilla."
       },
       {
-        "title": "Boceto gratuito",
-        "text": "Un primer borrador de la página de inicio, sin compromiso. Primero ver, luego elegir.",
-        "detail": "Si no encaja, termina aquí, sin coste."
-      },
-      {
         "title": "Acuerdo",
-        "text": "Si el boceto gusta, sigue una propuesta con precio fijo o cuota mensual fija.",
+        "text": "Recibes una propuesta con precio fijo o cuota mensual fija. Si estás de acuerdo, empiezo.",
         "detail": "Con suscripción: puesta en marcha única (295 €, 495 € u 795 €) y después la cuota mensual."
       },
       {
@@ -845,12 +835,12 @@
     ],
     "facts": [
       {
-        "v": "30'",
-        "l": "charla inicial gratuita"
+        "v": "€0",
+        "l": "análisis gratuito"
       },
       {
-        "v": "0 €",
-        "l": "boceto de la página de inicio"
+        "v": "4",
+        "l": "análisis al mes como máximo"
       },
       {
         "v": "2×",
@@ -1024,18 +1014,16 @@
     }
   },
   "home": {
-    "line1": "La mayoría de las webs se leen.",
-    "line2": "Las mías se viven.",
-    "sub": "Diseño, código y textos de una sola persona. Y una IA que se encarga del trabajo aburrido, si quieres.",
+    "line1": "Creo tu web",
+    "line2": "y te quito el trabajo que hay detrás.",
+    "sub": "Para alquileres, alojamientos y otros negocios. Diseño, código y textos de una sola persona, con IA para el trabajo que se repite.",
     "workA": "Un vistazo a mi",
     "workB": "trabajo reciente.",
     "workSub": "Elige un proyecto y mira qué incluye.",
     "allWork": "Ver todo el trabajo",
     "reviewsTitle": "Clientes reales, sus propias palabras.",
-    "stepsTitle": "Primero ver, luego elegir.",
+    "stepsTitle": "Primero un análisis, luego un plan.",
     "allSteps": "Ver todos los pasos",
-    "priceA": "Una cuota mensual fija,",
-    "priceB": "una sola persona de contacto.",
     "barLabel": "En esta página",
     "quotes": {
       "saskia": "¡Profesional, decidida y colaboradora! Un soplo de aire fresco.",
@@ -1049,9 +1037,9 @@
         "En cinco días laborables"
       ],
       [
-        "Boceto gratuito",
-        "Una primera versión de la página de inicio, sin compromiso. Primero ver, luego elegir.",
-        "No cuesta nada"
+        "Propuesta",
+        "Un plan con precio fijo, para que sepas de antemano a qué atenerte.",
+        "Solo después decides"
       ],
       [
         "Construcción",
@@ -1093,7 +1081,13 @@
       "draftText": "Gracias por tu solicitud. En marzo es posible. ¿Puedes enviar dos fotos del lugar? Así calculo un precio para 12 metros.",
       "sendBtn": "Leer y enviar",
       "sent": "Enviado, después de que lo leyeras",
-      "pick": "Elige un idioma"
-    }
+      "pick": "Elige un idioma",
+      "setup": "puesta en marcha, sin IVA",
+      "month": "al mes, sin IVA",
+      "note": "Incluye dos horas de trabajo al mes. El software de IA lo pagas tú, directamente al proveedor."
+    },
+    "priceTitle": "Saber el precio de antemano.",
+    "priceText": "Cada proyecto recibe un precio fijo por adelantado. ¿Prefieres un importe fijo al mes? Hay una suscripción, con mantenimiento y copias de seguridad.",
+    "scanMax": "Cuatro análisis al mes como máximo"
   }
 }
