@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiMessageCircle, FiMail, FiGlobe, FiCheck } from "react-icons/fi";
 
+import { AI_PRICES } from "./aiPrices.js";
+
 // Voorbeelden met vaste teksten: er draait geen AI en er wordt niets verstuurd.
 const ICONS = [FiMessageCircle, FiMail, FiGlobe];
 
@@ -107,9 +109,10 @@ export default function AiDemos({ ctaHref }) {
                         })}
                     </div>
                     <p className="hm-ai-price">
-                        <strong>{t("pricing.from")} {euro(950)}</strong> {t("home.ai.setup")}<br />
-                        <strong>{euro(149)}</strong> {t("home.ai.month")}
+                        <strong>{t("pricing.from")} {euro(AI_PRICES.setup)}</strong> {t("home.ai.setup")}<br />
+                        <strong>{euro(AI_PRICES.only)}</strong> {t("home.ai.month")}
                         <small>{t("home.ai.note")}</small>
+                        <small>{t("home.ai.withCare", { price: euro(AI_PRICES.care) })}</small>
                     </p>
                     <a href={ctaHref} className="hm-next">{t("home.ai.cta")}</a>
                 </div>

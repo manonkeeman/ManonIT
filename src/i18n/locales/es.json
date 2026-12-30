@@ -549,6 +549,7 @@
           "Cambios en textos, fotos y páginas",
           "Actualizaciones y seguridad al día",
           "Copias de seguridad de tu web",
+          "Gestión de dominio y hosting, a tu nombre",
           "Monitorización: sé cuándo tu web se cae",
           "Revisión mensual de velocidad y SEO",
           "Respuesta en 1 día laborable"
@@ -559,6 +560,7 @@
         "hours": "4 horas de trabajo al mes incluidas",
         "items": [
           "Todo lo del Mantenimiento Básico",
+          "Lista de mejoras del asistente de IA, revisada por mí y resuelta dentro de tus horas",
           "SEO: mejorar palabras clave, contenido y páginas",
           "GEO: presente en ChatGPT, Claude, Perplexity y los resúmenes IA de Google",
           "Informe mensual de visitas y resultados",
@@ -567,7 +569,35 @@
         ]
       }
     },
-    "terms": "Mínimo 3 meses, después cancelable mes a mes."
+    "terms": "Mínimo 3 meses, después cancelable mes a mes.",
+    "hostTitle": "Dominio y hosting.",
+    "host": "Ambos están a tu nombre. Yo gestiono los ajustes y la conexión segura, y vigilo la renovación. Los costes los pagas directamente al proveedor: dominio aprox. 12 a 15 € al año, hosting aprox. 8 a 15 € al mes.",
+    "ai": {
+      "title": "IA que te quita trabajo",
+      "intro": "Un asistente en tu web, una respuesta lista para cada solicitud o ayuda para traducir. Empiezas con una sola tarea. Si la IA no te aporta nada, te lo digo ya en el análisis.",
+      "setup": "Puesta en marcha desde {{price}}, pago único, sin IVA",
+      "cta": "Solicitar el análisis gratuito",
+      "plans": {
+        "care": {
+          "name": "IA junto a tu mantenimiento",
+          "hours": "1 hora de trabajo al mes incluida",
+          "items": [
+            "Para clientes con Mantenimiento Básico o Crecimiento",
+            "Reviso las respuestas y las mantengo al día",
+            "El software de IA lo pagas tú, al proveedor"
+          ]
+        },
+        "only": {
+          "name": "Solo IA",
+          "hours": "2 horas de trabajo al mes incluidas",
+          "items": [
+            "También si otra persona gestiona tu web",
+            "Reviso las respuestas y las mantengo al día",
+            "El software de IA lo pagas tú, al proveedor"
+          ]
+        }
+      }
+    }
   },
   "subscription": {
     "label": "Suscripción",
@@ -711,6 +741,10 @@
           {
             "q": "¿El dominio está a mi nombre?",
             "a": "Sí. Tu dominio siempre está a tu nombre."
+          },
+          {
+            "q": "¿ManonIT gestiona también el dominio y el hosting?",
+            "a": "Sí, está incluido en los dos planes de mantenimiento. El dominio y el hosting están a nombre del cliente en un proveedor profesional. ManonIT gestiona los ajustes, vigila la renovación y no tiene servidores propios."
           },
           {
             "q": "¿Puedo usar mi dominio actual?",
@@ -1094,7 +1128,8 @@
       "pick": "Elige un idioma",
       "setup": "puesta en marcha, sin IVA",
       "month": "al mes, sin IVA",
-      "note": "Incluye dos horas de trabajo al mes. El software de IA lo pagas tú, directamente al proveedor."
+      "note": "Incluye dos horas de trabajo al mes. El software de IA lo pagas tú, directamente al proveedor.",
+      "withCare": "¿Ya tienes mantenimiento conmigo? Entonces cuesta {{price}} al mes, con una hora de trabajo."
     },
     "priceTitle": "Saber el precio de antemano.",
     "priceText": "Cada proyecto recibe un precio fijo por adelantado. ¿Prefieres un importe fijo al mes? Hay una suscripción, con mantenimiento y copias de seguridad.",
@@ -1131,15 +1166,15 @@
       ]
     },
     "better": {
-      "title": "Después de la entrega, tu web sigue mejorando.",
-      "sub": "Con un plan de mantenimiento reviso cada mes qué se puede mejorar.",
+      "title": "La IA busca qué mejorar. Yo lo reviso todo.",
+      "sub": "Un asistente de IA repasa tu web cada mes. Nada se publica sin que yo lo haya revisado.",
       "items": [
         [
-          "Yo mido",
-          "Velocidad, seguridad y visibilidad, cada mes."
+          "La IA busca",
+          "Páginas lentas, títulos flojos, enlaces rotos y actualizaciones pendientes van a una sola lista."
         ],
         [
-          "Yo mejoro",
+          "Yo reviso y resuelvo",
           "Resuelvo los puntos pequeños dentro de tus horas de mantenimiento."
         ],
         [
@@ -1155,7 +1190,9 @@
         "Actualizaciones y copia de seguridad hechas",
         "Formulario probado",
         "Nueva pregunta añadida a las FAQ"
-      ]
+      ],
+      "by": "Revisado por Manon",
+      "incl": "Incluido en tu mantenimiento, sin coste extra."
     },
     "proof": {
       "title": "Medido, no prometido.",
@@ -1180,6 +1217,81 @@
         ]
       ],
       "note": "Medido en diciembre de 2026 en villavredestein.com y thebigthree.nl, con Google PageSpeed, Lighthouse y UptimeRobot. SEO y velocidad son puntuaciones de 0 a 100."
+    },
+    "desk": {
+      "title": "Más que una web: tú llevas el control.",
+      "sub": "Cambias lo que quieras y ves lo que pasa. De la parte técnica me ocupo yo.",
+      "items": [
+        [
+          "Cámbialo tú",
+          "Textos, fotos y blog, sin código. Con cada web con CMS."
+        ],
+        [
+          "Solicitudes directas a tu correo",
+          "Cada formulario te llega al momento. También es posible un área de clientes propia, a medida."
+        ],
+        [
+          "Un informe cada mes",
+          "Visitas, clics desde Google y lo que he hecho. Con Mantenimiento y Crecimiento."
+        ],
+        [
+          "Dominio y hosting resueltos",
+          "Todo está a tu nombre. Yo vigilo los ajustes y la renovación."
+        ]
+      ],
+      "link": "¿Cuánto cuesta el mantenimiento?",
+      "field": "Título de tu página de inicio",
+      "value": "Bienvenidos a nuestro taller",
+      "hint": "Pruébalo: escribe tu propio título.",
+      "inbox": "Nuevas solicitudes",
+      "mails": [
+        [
+          "Cita para el viernes",
+          "Nuevo"
+        ],
+        [
+          "Pregunta sobre un presupuesto",
+          "Nuevo"
+        ],
+        [
+          "¿Abrís el sábado?",
+          "Respondido"
+        ]
+      ],
+      "report": "Informe mensual",
+      "rows": [
+        [
+          "Visitas",
+          "412"
+        ],
+        [
+          "Clics desde Google",
+          "138"
+        ],
+        [
+          "Puntos mejorados",
+          "5"
+        ]
+      ],
+      "domain": "tuempresa.es",
+      "checks": [
+        [
+          "Titular",
+          "Tú"
+        ],
+        [
+          "Renovación",
+          "Revisada"
+        ],
+        [
+          "Conexión segura",
+          "Activa"
+        ],
+        [
+          "Copia de seguridad",
+          "Hecha"
+        ]
+      ]
     }
   },
   "flip": {

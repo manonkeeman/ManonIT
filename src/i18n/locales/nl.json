@@ -549,6 +549,7 @@
           "Aanpassingen aan teksten, foto's en pagina's",
           "Updates en beveiliging bijhouden",
           "Back-ups van de website",
+          "Domein- en hostingbeheer, op jouw naam",
           "Monitoring: ik zie het zodra de site offline gaat",
           "Maandelijkse check van snelheid en SEO",
           "Reactie binnen 1 werkdag"
@@ -559,6 +560,7 @@
         "hours": "4 uur werk per maand inbegrepen",
         "items": [
           "Alles uit Onderhoud Basis",
+          "Verbeterlijst van de AI-assistent, door mij nagekeken en opgelost binnen je uren",
           "SEO: zoekwoorden, content en pagina's verbeteren",
           "GEO: zichtbaar in ChatGPT, Claude, Perplexity en Google AI-overzichten",
           "Maandelijks rapport met bezoekers en resultaten",
@@ -567,7 +569,35 @@
         ]
       }
     },
-    "terms": "Minimaal 3 maanden, daarna maandelijks opzegbaar."
+    "terms": "Minimaal 3 maanden, daarna maandelijks opzegbaar.",
+    "hostTitle": "Domein en hosting.",
+    "host": "Beide staan op jouw naam. Ik beheer de instellingen, de beveiligde verbinding en houd de verlenging in de gaten. De kosten betaal je rechtstreeks aan de aanbieder: het domein circa €12 tot 15 per jaar, hosting circa €8 tot 15 per maand.",
+    "ai": {
+      "title": "AI die werk overneemt",
+      "intro": "Een assistent op je site, een antwoord dat klaarstaat bij een aanvraag of hulp bij vertalen. Je begint met één klus. Levert AI je niets op, dan zeg ik dat al bij de scan.",
+      "setup": "Inrichten vanaf {{price}} eenmalig, excl. btw",
+      "cta": "Vraag de gratis scan aan",
+      "plans": {
+        "care": {
+          "name": "AI naast je onderhoud",
+          "hours": "1 uur werk per maand inbegrepen",
+          "items": [
+            "Voor klanten met Onderhoud Basis of Groei",
+            "Ik controleer de antwoorden en werk ze bij",
+            "De AI-software betaal je zelf, aan de leverancier"
+          ]
+        },
+        "only": {
+          "name": "Alleen AI",
+          "hours": "2 uur werk per maand inbegrepen",
+          "items": [
+            "Ook als iemand anders je site beheert",
+            "Ik controleer de antwoorden en werk ze bij",
+            "De AI-software betaal je zelf, aan de leverancier"
+          ]
+        }
+      }
+    }
   },
   "subscription": {
     "label": "Abonnement",
@@ -711,6 +741,10 @@
           {
             "q": "Staat het domein op mijn naam?",
             "a": "Ja. Het domein staat altijd op naam van de klant."
+          },
+          {
+            "q": "Beheert ManonIT ook domein en hosting?",
+            "a": "Ja, dat zit in beide onderhoudsabonnementen. Domein en hosting staan op naam van de klant bij een professionele aanbieder. ManonIT beheert de instellingen en houdt de verlenging in de gaten, en heeft geen eigen servers."
           },
           {
             "q": "Kan ik mijn bestaande domein gebruiken?",
@@ -1094,7 +1128,8 @@
       "pick": "Kies een taal",
       "setup": "inrichten, excl. btw",
       "month": "per maand, excl. btw",
-      "note": "Inclusief twee uur werk per maand. De AI-software betaal je zelf, rechtstreeks aan de leverancier."
+      "note": "Inclusief twee uur werk per maand. De AI-software betaal je zelf, rechtstreeks aan de leverancier.",
+      "withCare": "Heb je al onderhoud bij mij? Dan kost het {{price}} per maand, met één uur werk."
     },
     "priceTitle": "Vooraf weten wat het kost.",
     "priceText": "Een project krijgt vooraf een vaste prijs. Liever een vast bedrag per maand? Dan is er een abonnement, inclusief onderhoud en back-ups.",
@@ -1130,16 +1165,16 @@
       ]
     },
     "better": {
-      "title": "Na de oplevering wordt je site steeds beter.",
-      "sub": "Met een onderhoudsabonnement kijk ik elke maand wat er beter kan.",
+      "title": "AI zoekt wat beter kan. Ik kijk alles na.",
+      "sub": "Een AI-assistent loopt elke maand je site na. Er gaat niets live zonder dat ik het heb gecontroleerd.",
       "items": [
         [
-          "Ik meet",
-          "Snelheid, beveiliging en vindbaarheid, elke maand opnieuw."
+          "AI zoekt",
+          "Trage pagina's, zwakke titels, kapotte links en open updates komen op één lijst."
         ],
         [
-          "Ik verbeter",
-          "Kleine punten los ik op binnen je onderhoudsuren."
+          "Ik controleer en los op",
+          "Kleine punten pak ik aan binnen je onderhoudsuren."
         ],
         [
           "Jij beslist",
@@ -1154,7 +1189,9 @@
         "Updates en back-up gedaan",
         "Formulier getest",
         "Nieuwe vraag toegevoegd aan de FAQ"
-      ]
+      ],
+      "by": "Nagekeken door Manon",
+      "incl": "Zit in je onderhoud, zonder extra kosten."
     },
     "proof": {
       "title": "Gemeten, niet beloofd.",
@@ -1179,6 +1216,81 @@
         ]
       ],
       "note": "Gemeten in december 2026 op villavredestein.com en thebigthree.nl, met Google PageSpeed, Lighthouse en UptimeRobot. SEO en snelheid zijn scores van 0 tot 100."
+    },
+    "desk": {
+      "title": "Meer dan een website: jij houdt de regie.",
+      "sub": "Je past zelf aan wat je wilt en ziet wat er gebeurt. De techniek houd ik bij.",
+      "items": [
+        [
+          "Zelf aanpassen",
+          "Teksten, foto's en blog wijzig je zelf, zonder code. Bij elke website met CMS."
+        ],
+        [
+          "Aanvragen direct in je mail",
+          "Elk formulier komt meteen bij je binnen. Een eigen klantomgeving kan ook, als maatwerk."
+        ],
+        [
+          "Elke maand een rapport",
+          "Bezoekers, klikken uit Google en wat ik heb gedaan. Bij Onderhoud & Groei."
+        ],
+        [
+          "Domein en hosting geregeld",
+          "Alles staat op jouw naam. Ik houd de instellingen en de verlenging in de gaten."
+        ]
+      ],
+      "link": "Wat kost onderhoud?",
+      "field": "Titel op je homepage",
+      "value": "Welkom in onze werkplaats",
+      "hint": "Probeer het: typ je eigen titel.",
+      "inbox": "Nieuwe aanvragen",
+      "mails": [
+        [
+          "Afspraak maken op vrijdag",
+          "Nieuw"
+        ],
+        [
+          "Vraag over een offerte",
+          "Nieuw"
+        ],
+        [
+          "Zijn jullie zaterdag open?",
+          "Beantwoord"
+        ]
+      ],
+      "report": "Maandrapport",
+      "rows": [
+        [
+          "Bezoekers",
+          "412"
+        ],
+        [
+          "Klikken uit Google",
+          "138"
+        ],
+        [
+          "Verbeterpunten opgelost",
+          "5"
+        ]
+      ],
+      "domain": "jouwbedrijf.nl",
+      "checks": [
+        [
+          "Eigenaar",
+          "Jij"
+        ],
+        [
+          "Verlenging",
+          "Gecontroleerd"
+        ],
+        [
+          "Beveiligde verbinding",
+          "Actief"
+        ],
+        [
+          "Back-up",
+          "Gemaakt"
+        ]
+      ]
     }
   },
   "flip": {

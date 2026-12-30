@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { FiCheck, FiShield, FiCalendar, FiArrowRight, FiFileText } from "react-icons/fi";
+import { FiCheck, FiShield, FiCalendar, FiArrowRight, FiFileText, FiCpu } from "react-icons/fi";
 import { useLangPrefix } from "../assets/Components/useLangPrefix.js";
 import FlipCard from "../assets/Components/FlipCard.jsx";
 import Seo from "../assets/Components/Seo.jsx";
 import JsonLd from "../assets/Components/JsonLd.jsx";
+import { AI_PRICES } from "./aiPrices.js";
 import ServiceStyles from "./ServiceStyles.jsx";
 
 // Abonnement: bedragen zijn cijfers, de teksten komen uit de vertaalbestanden.
@@ -262,6 +263,7 @@ export default function Pricing() {
                             <p className="eyebrow">{t("care.label")}</p>
                             <h3 className="care-title">{t("care.title")}</h3>
                             <p className="care-text">{t("care.intro")}</p>
+                            <p className="care-text care-host"><strong>{t("care.hostTitle")}</strong> {t("care.host")}</p>
                             <p className="care-terms">{t("care.terms")}</p>
                         </div>
                         <div className="care-plans">
@@ -289,6 +291,38 @@ export default function Pricing() {
                                     </article>
                                 );
                             })}
+                        </div>
+                    </div>
+
+                    {/* AI als extra, met of zonder onderhoud */}
+                    <div className="care" id="ai">
+                        <div className="care-intro">
+                            <span className="care-icon"><FiCpu aria-hidden="true"/></span>
+                            <h3 className="care-title">{t("care.ai.title")}</h3>
+                            <p className="care-text">{t("care.ai.intro")}</p>
+                            <p className="care-terms">{t("care.ai.setup", { price: euro(AI_PRICES.setup) })}</p>
+                            <p className="care-terms">{t("care.terms")}</p>
+                        </div>
+                        <div className="care-plans">
+                            {["care", "only"].map((k) => (
+                                <article key={k} className="care-plan">
+                                    <h4 className="care-plan-name">{t(`care.ai.plans.${k}.name`)}</h4>
+                                    <p className="price-amount">
+                                        <strong>{euro(AI_PRICES[k])}</strong>
+                                        <span className="price-vat">{t("care.perMonth")}</span>
+                                    </p>
+                                    <p className="care-hours">{t(`care.ai.plans.${k}.hours`)}</p>
+                                    <ul className="price-list">
+                                        {t(`care.ai.plans.${k}.items`, { returnObjects: true }).map((it) => (
+                                            <li key={it}><FiCheck aria-hidden="true"/>{it}</li>
+                                        ))}
+                                    </ul>
+                                    <a href={`${prefix}/#contact`} className="btn sub-btn">
+                                        <span>{t("care.ai.cta")}</span>
+                                        <FiArrowRight className="sub-btn-arrow" aria-hidden="true"/>
+                                    </a>
+                                </article>
+                            ))}
                         </div>
                     </div>
 

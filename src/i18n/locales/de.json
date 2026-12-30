@@ -549,6 +549,7 @@
           "Änderungen an Texten, Fotos und Seiten",
           "Updates und Sicherheit aktuell halten",
           "Backups deiner Website",
+          "Domain- und Hostingverwaltung, auf deinen Namen",
           "Monitoring: Ich merke, wenn deine Website offline ist",
           "Monatlicher Check von Geschwindigkeit und SEO",
           "Antwort innerhalb von 1 Werktag"
@@ -559,6 +560,7 @@
         "hours": "4 Stunden Arbeit pro Monat inklusive",
         "items": [
           "Alles aus Wartung Basis",
+          "Verbesserungsliste vom KI-Assistenten, von mir geprüft und in deinen Stunden erledigt",
           "SEO: Keywords, Inhalte und Seiten verbessern",
           "GEO: sichtbar in ChatGPT, Claude, Perplexity und Google-KI-Übersichten",
           "Monatlicher Bericht mit Besuchern und Ergebnissen",
@@ -567,7 +569,35 @@
         ]
       }
     },
-    "terms": "Mindestens 3 Monate, danach monatlich kündbar."
+    "terms": "Mindestens 3 Monate, danach monatlich kündbar.",
+    "hostTitle": "Domain und Hosting.",
+    "host": "Beides läuft auf deinen Namen. Ich verwalte die Einstellungen und die sichere Verbindung und behalte die Verlängerung im Blick. Die Kosten zahlst du direkt an den Anbieter: Domain ca. €12 bis 15 pro Jahr, Hosting ca. €8 bis 15 pro Monat.",
+    "ai": {
+      "title": "KI, die dir Arbeit abnimmt",
+      "intro": "Ein Assistent auf deiner Website, eine vorbereitete Antwort auf jede Anfrage oder Hilfe beim Übersetzen. Du beginnst mit einer Aufgabe. Bringt KI dir nichts, sage ich das schon beim Scan.",
+      "setup": "Einrichtung ab {{price}} einmalig, zzgl. MwSt.",
+      "cta": "Kostenlosen Scan anfragen",
+      "plans": {
+        "care": {
+          "name": "KI neben deiner Wartung",
+          "hours": "1 Stunde Arbeit pro Monat inklusive",
+          "items": [
+            "Für Kunden mit Wartung Basis oder Wachstum",
+            "Ich prüfe die Antworten und halte sie aktuell",
+            "Die KI-Software zahlst du selbst, an den Anbieter"
+          ]
+        },
+        "only": {
+          "name": "Nur KI",
+          "hours": "2 Stunden Arbeit pro Monat inklusive",
+          "items": [
+            "Auch wenn jemand anders deine Website betreut",
+            "Ich prüfe die Antworten und halte sie aktuell",
+            "Die KI-Software zahlst du selbst, an den Anbieter"
+          ]
+        }
+      }
+    }
   },
   "subscription": {
     "label": "Abo",
@@ -711,6 +741,10 @@
           {
             "q": "Läuft die Domain auf meinen Namen?",
             "a": "Ja. Ihre Domain läuft immer auf Ihren Namen."
+          },
+          {
+            "q": "Verwaltet ManonIT auch Domain und Hosting?",
+            "a": "Ja, das ist in beiden Wartungsabos enthalten. Domain und Hosting laufen auf den Namen des Kunden bei einem professionellen Anbieter. ManonIT verwaltet die Einstellungen, behält die Verlängerung im Blick und betreibt keine eigenen Server."
           },
           {
             "q": "Kann ich meine bestehende Domain verwenden?",
@@ -1094,7 +1128,8 @@
       "pick": "Wähle eine Sprache",
       "setup": "Einrichtung, zzgl. MwSt.",
       "month": "pro Monat, zzgl. MwSt.",
-      "note": "Zwei Stunden Arbeit pro Monat inklusive. Die KI-Software bezahlst du selbst, direkt beim Anbieter."
+      "note": "Zwei Stunden Arbeit pro Monat inklusive. Die KI-Software bezahlst du selbst, direkt beim Anbieter.",
+      "withCare": "Hast du schon Wartung bei mir? Dann kostet es {{price}} pro Monat, mit einer Stunde Arbeit."
     },
     "priceTitle": "Vorher wissen, was es kostet.",
     "priceText": "Jedes Projekt bekommt vorab einen Festpreis. Lieber ein fester Betrag pro Monat? Dafür gibt es ein Abo, inklusive Wartung und Backups.",
@@ -1130,16 +1165,16 @@
       ]
     },
     "better": {
-      "title": "Nach dem Start wird deine Website immer besser.",
-      "sub": "Mit einem Wartungsabo schaue ich jeden Monat, was besser geht.",
+      "title": "KI findet, was besser geht. Ich prüfe alles.",
+      "sub": "Ein KI-Assistent geht jeden Monat deine Website durch. Nichts geht online, bevor ich es geprüft habe.",
       "items": [
         [
-          "Ich messe",
-          "Tempo, Sicherheit und Sichtbarkeit, jeden Monat neu."
+          "KI sucht",
+          "Langsame Seiten, schwache Titel, defekte Links und offene Updates kommen auf eine Liste."
         ],
         [
-          "Ich verbessere",
-          "Kleine Punkte löse ich innerhalb deiner Wartungsstunden."
+          "Ich prüfe und löse",
+          "Kleine Punkte erledige ich innerhalb deiner Wartungsstunden."
         ],
         [
           "Du entscheidest",
@@ -1154,7 +1189,9 @@
         "Updates und Backup erledigt",
         "Formular getestet",
         "Neue Frage in der FAQ ergänzt"
-      ]
+      ],
+      "by": "Geprüft von Manon",
+      "incl": "In deiner Wartung enthalten, ohne Aufpreis."
     },
     "proof": {
       "title": "Gemessen, nicht versprochen.",
@@ -1179,6 +1216,81 @@
         ]
       ],
       "note": "Gemessen im Dezember 2026 auf villavredestein.com und thebigthree.nl, mit Google PageSpeed, Lighthouse und UptimeRobot. SEO und Tempo sind Werte von 0 bis 100."
+    },
+    "desk": {
+      "title": "Mehr als eine Website: Du behältst die Kontrolle.",
+      "sub": "Du änderst, was du willst, und siehst, was passiert. Um die Technik kümmere ich mich.",
+      "items": [
+        [
+          "Selbst anpassen",
+          "Texte, Fotos und Blog änderst du selbst, ohne Code. Bei jeder Website mit CMS."
+        ],
+        [
+          "Anfragen direkt in deiner Mail",
+          "Jedes Formular kommt sofort bei dir an. Ein eigener Kundenbereich geht auch, als Maßarbeit."
+        ],
+        [
+          "Jeden Monat ein Bericht",
+          "Besucher, Klicks über Google und was ich gemacht habe. Bei Wartung & Wachstum."
+        ],
+        [
+          "Domain und Hosting geregelt",
+          "Alles läuft auf deinen Namen. Ich behalte Einstellungen und Verlängerung im Blick."
+        ]
+      ],
+      "link": "Was kostet die Wartung?",
+      "field": "Titel deiner Startseite",
+      "value": "Willkommen in unserer Werkstatt",
+      "hint": "Probier es aus: Tippe deinen eigenen Titel.",
+      "inbox": "Neue Anfragen",
+      "mails": [
+        [
+          "Termin am Freitag",
+          "Neu"
+        ],
+        [
+          "Frage zu einem Angebot",
+          "Neu"
+        ],
+        [
+          "Habt ihr samstags geöffnet?",
+          "Beantwortet"
+        ]
+      ],
+      "report": "Monatsbericht",
+      "rows": [
+        [
+          "Besucher",
+          "412"
+        ],
+        [
+          "Klicks über Google",
+          "138"
+        ],
+        [
+          "Punkte verbessert",
+          "5"
+        ]
+      ],
+      "domain": "deinefirma.de",
+      "checks": [
+        [
+          "Inhaber",
+          "Du"
+        ],
+        [
+          "Verlängerung",
+          "Geprüft"
+        ],
+        [
+          "Sichere Verbindung",
+          "Aktiv"
+        ],
+        [
+          "Backup",
+          "Erstellt"
+        ]
+      ]
     }
   },
   "flip": {

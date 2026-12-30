@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { FiMonitor, FiMail, FiUserCheck, FiSearch, FiCheck, FiStar } from "react-icons/fi";
+import { FiMonitor, FiMail, FiUserCheck, FiSearch, FiCheck, FiStar, FiEdit3, FiInbox, FiBarChart2, FiGlobe } from "react-icons/fi";
 import { Link } from "../assets/Components/LocaleLink.jsx";
 
 export function Stars({ n }) {
@@ -62,7 +62,67 @@ export function Orbit() {
     );
 }
 
-// Onderhoud in drie punten, met een lijst die zichzelf afvinkt
+// Vier dingen die een klant nu al krijgt. De gekozen kaart komt vooraan op de stapel. Alle cijfers zijn voorbeelden.
+const DESK = [FiEdit3, FiInbox, FiBarChart2, FiGlobe];
+const BARS = [34, 46, 41, 58, 66, 88];
+
+export function Desk() {
+    const { t } = useTranslation();
+    const [now, setNow] = useState(0);
+    const [title, setTitle] = useState(null);
+    const d = t("home.desk", { returnObjects: true });
+    const names = [d.items[0][0], d.inbox, d.report, d.domain];
+    const rows = (list) => <dl>{list.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>;
+    const cards = [
+        <div key="edit" className="hm-edit">
+            <label htmlFor="desk-title">{d.field}</label>
+            <input id="desk-title" type="text" maxLength={48} autoComplete="off" value={title ?? d.value} onChange={(e) => setTitle(e.target.value)} />
+            <small>{d.hint}</small>
+            <p className="hm-edit-view">{title ?? d.value}</p>
+        </div>,
+        rows(d.mails),
+        <div key="report">
+            <div className="hm-bars" aria-hidden="true">{BARS.map((h, i) => <i key={i} style={{ "--h": `${h}%`, "--i": i }} />)}</div>
+            {rows(d.rows)}
+        </div>,
+        rows(d.checks),
+    ];
+
+    return (
+        <section id="beheer" className="hm-section">
+            <div className="hm-in hm-desk">
+                <div className="hm-stack-stage" data-fly="-220 140 -420 -9">
+                    <div className="hm-stack">
+                        {cards.map((card, i) => {
+                            const Icon = DESK[i];
+                            const at = (i - now + 4) % 4;
+                            return (
+                                <div key={i} className="hm-sheet" style={{ "--at": at, zIndex: 4 - at }} inert={at > 0}>
+                                    <header><Icon aria-hidden="true" /> {names[i]} <em>{t("home.ai.example")}</em></header>
+                                    {card}
+                                </div>
+                            );
+                        })}
+                    </div>
+                </div>
+                <div>
+                    <h2>{d.title}</h2>
+                    <p className="hm-sub">{d.sub}</p>
+                    <div className="hm-options">
+                        {d.items.map(([name, text], i) => (
+                            <button key={name} type="button" aria-pressed={i === now} onClick={() => setNow(i)}>
+                                <span><strong>{name}</strong><small>{text}</small></span>
+                            </button>
+                        ))}
+                    </div>
+                    <Link to="/tarieven#onderhoud" className="hm-next">{d.link}</Link>
+                </div>
+            </div>
+        </section>
+    );
+}
+
+// De AI-assistent in het onderhoud: drie punten, met een lijst die zichzelf afvinkt
 export function Better() {
     const { t } = useTranslation();
     const box = useRef(null);
@@ -78,6 +138,7 @@ export function Better() {
                             <li key={title} data-fly={`${-80 - i * 40} 60 -200 ${-2 - i}`}><h3>{title}</h3><p>{text}</p></li>
                         ))}
                     </ol>
+                    <p className="hm-incl">{t("home.better.incl")}</p>
                     <Link to="/tarieven#onderhoud" className="hm-next">{t("home.better.link")}</Link>
                 </div>
                 <div data-fly="220 140 -420 10" data-depth="0.04">
@@ -88,6 +149,7 @@ export function Better() {
                                 <li key={x} style={{ "--i": i }}><i><FiCheck aria-hidden="true" /></i>{x}</li>
                             ))}
                         </ul>
+                        <p className="hm-by"><FiUserCheck aria-hidden="true" /> {t("home.better.by")}</p>
                     </div>
                 </div>
             </div>

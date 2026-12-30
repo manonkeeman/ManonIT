@@ -4,7 +4,7 @@ import { FiCode, FiPenTool, FiEdit3, FiSearch, FiCamera, FiShare2 } from "react-
 import { Link } from "../assets/Components/LocaleLink.jsx";
 import { useLangPrefix } from "../assets/Components/useLangPrefix.js";
 import AiDemos from "./AiDemos.jsx";
-import { Orbit, Better, Proof, Stars } from "./HomeExtras.jsx";
+import { Orbit, Desk, Better, Proof, Stars } from "./HomeExtras.jsx";
 import { useFlight } from "./useFlight.js";
 import "./Home.css";
 
@@ -181,6 +181,7 @@ export default function Home() {
             {/* AI ALS EXTRA */}
             <AiDemos ctaHref={`${prefix}/#contact`} />
 
+            <Desk />
             <Better />
             <Proof />
 

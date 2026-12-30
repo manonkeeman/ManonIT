@@ -549,6 +549,7 @@
           "Modifications des textes, photos et pages",
           "Mises à jour et sécurité suivies",
           "Sauvegardes de votre site",
+          "Gestion du domaine et de l'hébergement, à votre nom",
           "Surveillance : je sais quand votre site est hors ligne",
           "Contrôle mensuel de la vitesse et du SEO",
           "Réponse sous 1 jour ouvré"
@@ -559,6 +560,7 @@
         "hours": "4 heures de travail par mois incluses",
         "items": [
           "Tout ce qui est inclus dans Maintenance Base",
+          "Liste d'améliorations de l'assistant IA, vérifiée et traitée dans vos heures",
           "SEO : améliorer mots-clés, contenus et pages",
           "GEO: présent dans ChatGPT, Claude, Perplexity et les aperçus IA de Google",
           "Rapport mensuel des visiteurs et résultats",
@@ -567,7 +569,35 @@
         ]
       }
     },
-    "terms": "3 mois minimum, puis résiliable chaque mois."
+    "terms": "3 mois minimum, puis résiliable chaque mois.",
+    "hostTitle": "Domaine et hébergement.",
+    "host": "Les deux sont à votre nom. Je gère les réglages et la connexion sécurisée, et je surveille le renouvellement. Vous payez directement le fournisseur : environ 12 à 15 € par an pour le domaine, environ 8 à 15 € par mois pour l'hébergement.",
+    "ai": {
+      "title": "Une IA qui vous décharge",
+      "intro": "Un assistant sur votre site, une réponse déjà prête pour chaque demande ou une aide à la traduction. Vous commencez par une seule tâche. Si l'IA ne vous apporte rien, je vous le dis dès l'analyse.",
+      "setup": "Mise en place à partir de {{price}}, une seule fois, HT",
+      "cta": "Demander l'analyse gratuite",
+      "plans": {
+        "care": {
+          "name": "L'IA avec votre maintenance",
+          "hours": "1 heure de travail par mois incluse",
+          "items": [
+            "Pour les clients avec Maintenance Base ou Croissance",
+            "Je vérifie les réponses et les tiens à jour",
+            "Vous payez le logiciel d'IA vous-même, au fournisseur"
+          ]
+        },
+        "only": {
+          "name": "L'IA seule",
+          "hours": "2 heures de travail par mois incluses",
+          "items": [
+            "Même si quelqu'un d'autre gère votre site",
+            "Je vérifie les réponses et les tiens à jour",
+            "Vous payez le logiciel d'IA vous-même, au fournisseur"
+          ]
+        }
+      }
+    }
   },
   "subscription": {
     "label": "Abonnement",
@@ -711,6 +741,10 @@
           {
             "q": "Le domaine est-il à mon nom ?",
             "a": "Oui. Votre domaine est toujours à votre nom."
+          },
+          {
+            "q": "ManonIT gère-t-il aussi le domaine et l'hébergement ?",
+            "a": "Oui, c'est compris dans les deux abonnements de maintenance. Le domaine et l'hébergement sont au nom du client chez un fournisseur professionnel. ManonIT gère les réglages, surveille le renouvellement et n'a pas de serveurs propres."
           },
           {
             "q": "Puis-je utiliser mon domaine existant ?",
@@ -1094,7 +1128,8 @@
       "pick": "Choisissez une langue",
       "setup": "mise en place, hors TVA",
       "month": "par mois, hors TVA",
-      "note": "Deux heures de travail par mois incluses. Vous payez le logiciel d'IA vous-même, directement au fournisseur."
+      "note": "Deux heures de travail par mois incluses. Vous payez le logiciel d'IA vous-même, directement au fournisseur.",
+      "withCare": "Vous avez déjà une maintenance chez moi ? Alors c'est {{price}} par mois, avec une heure de travail."
     },
     "priceTitle": "Connaître le prix à l'avance.",
     "priceText": "Chaque projet reçoit un prix fixe à l'avance. Vous préférez un montant fixe par mois ? Il existe un abonnement, maintenance et sauvegardes comprises.",
@@ -1131,15 +1166,15 @@
       ]
     },
     "better": {
-      "title": "Après la mise en ligne, votre site continue de s'améliorer.",
-      "sub": "Avec un abonnement de maintenance, je regarde chaque mois ce qui peut être amélioré.",
+      "title": "L'IA cherche ce qui peut être amélioré. Je vérifie tout.",
+      "sub": "Un assistant IA passe votre site en revue chaque mois. Rien n'est mis en ligne sans ma vérification.",
       "items": [
         [
-          "Je mesure",
-          "Vitesse, sécurité et visibilité, chaque mois."
+          "L'IA cherche",
+          "Pages lentes, titres faibles, liens cassés et mises à jour en attente sont réunis dans une liste."
         ],
         [
-          "J'améliore",
+          "Je vérifie et je corrige",
           "Je règle les petits points dans vos heures de maintenance."
         ],
         [
@@ -1155,7 +1190,9 @@
         "Mises à jour et sauvegarde faites",
         "Formulaire testé",
         "Nouvelle question ajoutée à la FAQ"
-      ]
+      ],
+      "by": "Vérifié par Manon",
+      "incl": "Compris dans votre maintenance, sans supplément."
     },
     "proof": {
       "title": "Mesuré, pas promis.",
@@ -1180,6 +1217,81 @@
         ]
       ],
       "note": "Mesuré en décembre 2026 sur villavredestein.com et thebigthree.nl, avec Google PageSpeed, Lighthouse et UptimeRobot. SEO et vitesse sont des scores de 0 à 100."
+    },
+    "desk": {
+      "title": "Plus qu'un site web : vous gardez la main.",
+      "sub": "Vous modifiez ce que vous voulez et voyez ce qui se passe. Je m'occupe de la technique.",
+      "items": [
+        [
+          "Modifier vous-même",
+          "Textes, photos et blog, sans code. Avec chaque site avec CMS."
+        ],
+        [
+          "Les demandes dans votre boîte mail",
+          "Chaque formulaire vous parvient aussitôt. Un espace client est aussi possible, sur mesure."
+        ],
+        [
+          "Un rapport chaque mois",
+          "Visiteurs, clics depuis Google et ce que j'ai fait. Avec Maintenance & Croissance."
+        ],
+        [
+          "Domaine et hébergement suivis",
+          "Tout est à votre nom. Je surveille les réglages et le renouvellement."
+        ]
+      ],
+      "link": "Combien coûte la maintenance ?",
+      "field": "Titre de votre page d'accueil",
+      "value": "Bienvenue dans notre atelier",
+      "hint": "Essayez : tapez votre propre titre.",
+      "inbox": "Nouvelles demandes",
+      "mails": [
+        [
+          "Rendez-vous vendredi",
+          "Nouveau"
+        ],
+        [
+          "Question sur un devis",
+          "Nouveau"
+        ],
+        [
+          "Êtes-vous ouverts samedi ?",
+          "Répondu"
+        ]
+      ],
+      "report": "Rapport mensuel",
+      "rows": [
+        [
+          "Visiteurs",
+          "412"
+        ],
+        [
+          "Clics depuis Google",
+          "138"
+        ],
+        [
+          "Points améliorés",
+          "5"
+        ]
+      ],
+      "domain": "votreentreprise.fr",
+      "checks": [
+        [
+          "Propriétaire",
+          "Vous"
+        ],
+        [
+          "Renouvellement",
+          "Vérifié"
+        ],
+        [
+          "Connexion sécurisée",
+          "Active"
+        ],
+        [
+          "Sauvegarde",
+          "Faite"
+        ]
+      ]
     }
   },
   "flip": {

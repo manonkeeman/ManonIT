@@ -173,6 +173,8 @@ export default function ServiceStyles() {
                 }
                 .care-title { font-size: clamp(1.5rem, 2.4vw, 2rem); margin: 0 0 12px; }
                 .care-text { color: var(--muted); line-height: 1.65; margin: 0; }
+                .care-host { margin-top: 16px; }
+                .care-host strong { color: var(--text); font-weight: 500; }
                 .care-terms {
                     display: inline-block; margin: 16px 0 0;
                     font-size: .85rem; font-weight: 500; color: var(--text);
