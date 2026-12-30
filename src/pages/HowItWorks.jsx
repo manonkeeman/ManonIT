@@ -1,13 +1,14 @@
 import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { FiCalendar, FiChevronDown, FiMessageCircle, FiImage, FiSearch, FiEdit3, FiCheckCircle, FiTool, FiGlobe, FiHeart } from "react-icons/fi";
+import { FiCalendar, FiImage, FiSearch, FiEdit3, FiCheckCircle, FiTool, FiGlobe, FiHeart } from "react-icons/fi";
 import { useLangPrefix } from "../assets/Components/useLangPrefix.js";
+import FlipCard from "../assets/Components/FlipCard.jsx";
 import Seo from "../assets/Components/Seo.jsx";
 import JsonLd from "../assets/Components/JsonLd.jsx";
 
 // Wie doet wat per stap: me = ManonIT, together = samen, client = de klant
-const WHO = ["together", "client", "me", "me", "together", "me", "me", "together"];
-const ICONS = [FiMessageCircle, FiImage, FiSearch, FiEdit3, FiCheckCircle, FiTool, FiGlobe, FiHeart];
+const WHO = ["me", "client", "me", "together", "me", "me", "together"];
+const ICONS = [FiSearch, FiImage, FiEdit3, FiCheckCircle, FiTool, FiGlobe, FiHeart];
 
 export default function HowItWorks() {
     const { t } = useTranslation();
@@ -17,7 +18,7 @@ export default function HowItWorks() {
     const rawFacts = t("howPage.facts", { returnObjects: true });
     const facts = Array.isArray(rawFacts) ? rawFacts : [];
 
-    const [open, setOpen] = useState(0);
+    const [open, setOpen] = useState(-2);
     const [seen, setSeen] = useState(() => new Set());
     const [active, setActive] = useState(0);
     const [progress, setProgress] = useState(0);
@@ -105,7 +106,7 @@ export default function HowItWorks() {
             <section className="section section-alt wk-section">
                 <div className="container">
                     <div className="wk-toolbar">
-                        <button type="button" className="wk-toggle" onClick={() => setOpen(allOpen ? 0 : -1)}>
+                        <button type="button" className="wk-toggle" onClick={() => setOpen(allOpen ? -2 : -1)}>
                             {allOpen ? t("howPage.collapse") : t("howPage.expand")}
                         </button>
                     </div>
@@ -123,27 +124,25 @@ export default function HowItWorks() {
                                     <span className="wk-node" aria-hidden="true">
                                         <Icon />
                                     </span>
-                                    <div className="wk-card">
-                                        <span className="wk-big" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
-                                        <button
-                                            type="button"
-                                            className="wk-card-btn"
-                                            aria-expanded={isOpen}
-                                            aria-controls={`wk-detail-${i}`}
-                                            onClick={() => setOpen(isOpen && !allOpen ? -2 : i)}
-                                        >
-                                            <span className="wk-top">
+                                    <FlipCard
+                                        as="div"
+                                        className="wk-card"
+                                        flipped={isOpen}
+                                        onFlip={(on) => setOpen(on ? i : -2)}
+                                        front={<>
+                                            <span className="wk-big" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+                                            <p className="wk-top">
                                                 <span className="wk-nr">{t("howPage.step")} {i + 1}</span>
                                                 <span className={`wk-who wk-who--${WHO[i]}`}>{t(`howPage.who.${WHO[i]}`)}</span>
-                                            </span>
-                                            <span className="wk-title">{s.title}</span>
-                                            <span className="wk-text">{s.text}</span>
-                                            <FiChevronDown className="wk-chev" aria-hidden="true" />
-                                        </button>
-                                        <div id={`wk-detail-${i}`} className={`wk-detail ${isOpen ? "open" : ""}`}>
-                                            <p>{s.detail}</p>
-                                        </div>
-                                    </div>
+                                            </p>
+                                            <h2 className="wk-title">{s.title}</h2>
+                                            <p className="wk-text">{s.text}</p>
+                                        </>}
+                                        back={<>
+                                            <p className="wk-nr">{s.title}</p>
+                                            <p className="wk-detail">{s.detail}</p>
+                                        </>}
+                                    />
                                 </li>
                             );
                         })}
@@ -184,7 +183,7 @@ export default function HowItWorks() {
                     font-size: .74rem; font-weight: 700; letter-spacing: .02em;
                 }
                 .wk-who--me { background: color-mix(in srgb, var(--accent) 16%, var(--bg)); color: var(--accent-ink); }
-                .wk-who--together { background: rgba(255,200,80,.16); color: #FFD27A; }
+                .wk-who--together { background: var(--border); color: var(--text); }
                 .wk-who--client { background: #DDEBFF; color: #1d4b86; }
 
                 .wk-section { padding-top: 40px; }
@@ -203,7 +202,7 @@ export default function HowItWorks() {
                 }
                 .wk-line-fill {
                     display: block; width: 100%; height: 100%;
-                    background: linear-gradient(180deg, var(--accent), #ffb27a);
+                    background: linear-gradient(180deg, var(--accent), #8B4A2B);
                     transform-origin: top; transition: transform .15s linear;
                 }
 
@@ -225,53 +224,29 @@ export default function HowItWorks() {
                 .wk-step--r .wk-node { left: -29px; }
                 .wk-step.is-passed .wk-node { border-color: var(--accent); color: var(--accent-ink); }
                 .wk-step.is-active .wk-node {
-                    background: var(--accent); border-color: var(--accent); color: #fff;
+                    background: var(--accent); border-color: var(--accent); color: var(--on-accent);
                     transform: scale(1.1); box-shadow: 0 0 0 8px color-mix(in srgb, var(--accent) 18%, transparent);
                 }
 
-                .wk-card {
-                    position: relative; background: var(--card); border-radius: 22px; border: 1px solid var(--border);
-                    overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,.04);
-                    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
-                }
-                .wk-card::before {
-                    content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px;
-                    background: var(--border); transition: background .3s;
-                }
-                .wk-step.is-passed .wk-card::before { background: linear-gradient(180deg, var(--accent), #ffb27a); }
-                .wk-card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(0,0,0,.09); }
-                .wk-step.is-active .wk-card { border-color: color-mix(in srgb, var(--accent) 50%, var(--border)); }
+                .wk-card .flip-side { padding: 24px 28px 14px; }
+                .wk-step.is-active .flip-front { border-color: color-mix(in srgb, var(--accent) 50%, var(--border)); }
                 .wk-big {
                     position: absolute; right: 20px; top: 6px; font-size: 4.6rem; font-weight: 800; line-height: 1;
                     color: color-mix(in srgb, var(--accent) 11%, var(--bg)); pointer-events: none; user-select: none;
                 }
-                .wk-card-btn {
-                    position: relative; display: block; width: 100%; text-align: left; background: none; border: 0;
-                    font: inherit; color: inherit; cursor: pointer; padding: 24px 54px 24px 28px;
-                }
-                .wk-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; flex-wrap: wrap; }
-                .wk-nr { font-size: .74rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--accent-ink); }
-                .wk-title { display: block; font-size: 1.3rem; font-weight: 700; line-height: 1.25; margin-bottom: 6px; }
-                .wk-text { display: block; color: var(--muted); line-height: 1.6; }
-                .wk-chev { position: absolute; right: 20px; bottom: 22px; font-size: 1.25rem; color: var(--muted); transition: transform .3s ease, color .2s; }
-                .wk-card-btn[aria-expanded="true"] .wk-chev { transform: rotate(180deg); color: var(--accent-ink); }
-                .wk-detail { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s ease; }
-                .wk-detail.open { grid-template-rows: 1fr; }
-                .wk-detail > p {
-                    overflow: hidden; margin: 0 28px; padding: 0; line-height: 1.6; font-weight: 600;
-                    color: var(--accent-ink); border-top: 1px dashed transparent;
-                }
-                .wk-detail.open > p { padding: 14px 0 22px; border-top-color: var(--border); }
+                .wk-top { position: relative; display: flex; align-items: center; gap: 10px; margin: 0 0 10px; flex-wrap: wrap; }
+                .wk-nr { font-size: .9rem; font-weight: 500; color: var(--accent-ink); }
+                .wk-title { font-size: 1.3rem; line-height: 1.25; margin: 0 0 6px; }
+                .wk-text { color: var(--muted); line-height: 1.6; margin: 0 0 10px; }
+                .wk-detail { margin: 6px 0 12px; font-size: 1.05rem; line-height: 1.6; }
 
                 .wk-end {
-                    max-width: 780px; margin: 10px auto 0; text-align: center; color: #fff;
-                    background: linear-gradient(135deg, var(--accent-ink), var(--accent));
-                    border-radius: 26px; padding: 44px 24px; box-shadow: 0 22px 50px color-mix(in srgb, var(--accent) 35%, transparent);
+                    max-width: 780px; margin: 10px auto 0; text-align: center; color: #FBF6EE;
+                    background: var(--dark);
+                    border-radius: 26px; padding: 44px 24px;
                 }
-                .wk-end h2 { margin: 0 0 8px; color: #fff; }
+                .wk-end h2 { margin: 0 0 8px; color: inherit; }
                 .wk-end p { margin: 0 0 22px; color: rgba(255,255,255,.9); }
-                .wk-end .btn-primary { background: #fff; color: var(--accent-ink); box-shadow: none; }
-                .wk-end .btn-primary:hover { background: #fff3ea; }
 
                 @media (max-width: 860px) {
                     .wk-facts { grid-template-columns: repeat(2, 1fr); }
@@ -285,12 +260,11 @@ export default function HowItWorks() {
                     .wk-line { left: 19px; }
                     .wk-node { width: 42px; height: 42px; font-size: 1.05rem; }
                     .wk-step, .wk-step--r { padding-left: 58px; }
-                    .wk-card-btn { padding: 20px 46px 20px 22px; }
+                    .wk-card .flip-side { padding: 20px 22px 10px; }
                     .wk-big { font-size: 3.4rem; }
-                    .wk-detail > p { margin: 0 22px; }
                 }
                 @media (prefers-reduced-motion: reduce) {
-                    .wk-step, .wk-card, .wk-node, .wk-line-fill, .wk-detail, .wk-chev, .wk-facts li { transition: none; }
+                    .wk-step, .wk-node, .wk-line-fill, .wk-facts li { transition: none; }
                     .wk-step { opacity: 1; transform: none !important; }
                 }
             `}</style>

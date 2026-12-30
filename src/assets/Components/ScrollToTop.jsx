@@ -81,7 +81,7 @@ export default function ScrollToTop() {
           transform: translateY(0);
         }
         .scroll-to-top:hover {
-          background: var(--highlight);
+          background: var(--text);
           color: var(--bg);
         }
       `}</style>

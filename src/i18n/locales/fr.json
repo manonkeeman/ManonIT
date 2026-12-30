@@ -30,7 +30,7 @@
       }
     },
     "services": "Services",
-    "cta": "Échange gratuit",
+    "cta": "Scan gratuit",
     "pricing": "Tarifs",
     "faq": "FAQ",
     "how": "Méthode",
@@ -49,7 +49,7 @@
     "journal": "Journal",
     "available": "Disponible pour de nouvelles missions",
     "ctaWork": "Voir mes projets",
-    "ctaContact": "Planifier un appel gratuit",
+    "ctaContact": "Demander le scan gratuit",
     "points": [
       "Design, développement et textes par la même personne",
       "Rapide, adapté au mobile et visible",
@@ -118,25 +118,27 @@
     "form": {
       "name": "Nom",
       "email": "E-mail",
-      "message": "Message",
+      "message": "Quel travail refaites-vous chaque semaine ?",
       "namePlaceholder": "Votre nom",
       "emailPlaceholder": "votre@email.fr",
-      "messagePlaceholder": "Dites-moi sur quoi vous travaillez...",
-      "send": "Envoyer",
+      "messagePlaceholder": "Par exemple : répondre toujours aux mêmes questions",
+      "send": "Demander le scan",
       "sending": "Envoi...",
-      "success": "Merci ! Je vous contacterai bientôt.",
-      "error": "Une erreur s'est produite. Veuillez réessayer."
+      "success": "Merci ! Vous recevrez votre scan sous cinq jours ouvrés.",
+      "error": "Une erreur s'est produite. Veuillez réessayer.",
+      "website": "Site web (si vous en avez un)",
+      "websitePlaceholder": "votresite.fr"
     },
     "title": "Faisons connaissance",
     "personRole": "Développeuse web & designer · ManonIT",
     "points": [
       "Design, rédaction et technique réunis chez une seule professionnelle",
       "Vingt ans d'expérience comme designer, complétés par l'écriture et la programmation",
-      "Un entretien de 30 minutes sans engagement, suivi d'une proposition aux coûts fixés d'avance"
+      "D'abord un scan gratuit, puis une proposition aux coûts fixés d'avance"
     ],
     "whatsapp": "Envoyer un WhatsApp",
-    "formTitle": "Envoyer un message",
-    "formSub": "Dites-moi brièvement ce dont vous avez besoin. Je réponds sous un jour ouvré.",
+    "formTitle": "Demander le scan gratuit",
+    "formSub": "Sous cinq jours ouvrés, vous recevez une page : trois améliorations pour votre site et une tâche que l'IA peut reprendre. Puis un échange de 20 minutes, si vous le souhaitez. Quatre scans par mois au maximum.",
     "onLocation": "Je me déplace chez vous",
     "follow": "Suivez mon travail et mes histoires :"
   },
@@ -152,7 +154,7 @@
   "footer": {
     "rights": "Tous droits réservés | Code & Contenu - Manon Keeman",
     "ctaTitle": "Prêt pour un site qui fonctionne ?",
-    "ctaSub": "Réservez un échange gratuit de 30 minutes. Sans engagement.",
+    "ctaSub": "Sous cinq jours ouvrés : trois améliorations pour votre site et une tâche que l'IA peut reprendre.",
     "navHeading": "Navigation",
     "tagline": "Je résous des problèmes techniques et je construis le site web qui va avec."
   },
@@ -169,7 +171,12 @@
     },
     "projects": {
       "frontend": {
-        "desc": "Webdesign pour la Villa Vredestein, une villa historique à Driebergen : histoire, séjours et contact, en six langues."
+        "desc": "Webdesign pour la Villa Vredestein, une villa historique à Driebergen : histoire, séjours et contact, en six langues.",
+        "result": {
+          "value": "+51 %",
+          "label": "d'affichages dans Google",
+          "source": "De 249 à 377 affichages : du 1er au 26 décembre 2026, par rapport aux mêmes jours de novembre. Source : Google Search Console."
+        }
       },
       "acupuncture": {
         "desc": "Site WordPress au design épuré avec des informations claires pour les clients."
@@ -178,7 +185,12 @@
         "desc": "Application pour loueurs de chambres : paiements, contrats, planning ménage et règles de la maison au même endroit."
       },
       "bigthree": {
-        "desc": "Concept de site web pour un garage spécialisé dans les voitures américaines. Thème sombre avec caractère américain."
+        "desc": "Site web pour un garage de voitures américaines à Nunspeet, nommé d'après GM, Ford et Chrysler. Avec CMS, SEO et trois langues, dans un thème sombre et robuste.",
+        "result": {
+          "value": "+17 %",
+          "label": "de clics depuis Google",
+          "source": "De 109 à 127 clics : du 1er au 25 décembre 2026, par rapport aux mêmes jours de novembre. Source : Google Search Console."
+        }
       },
       "marieboddaert": {
         "desc": "Site d'écrivaine en HTML/CSS avec typographie littéraire et webdesign sur-mesure. En ligne sur Netlify, optimisé SEO et doté d'un CMS pour que Marie gère son propre contenu."
@@ -217,8 +229,8 @@
   },
   "seo": {
     "home": {
-      "title": "Manon Keeman | Développeuse Full Stack",
-      "description": "Portfolio de Manon Keeman — Développeuse Full Stack, Penseuse Systémique, Designer & Conteuse. React, Spring Boot, UX design. Disponible pour des missions."
+      "title": "Création de site web et IA pour le travail derrière | ManonIT",
+      "description": "Je crée votre site et je vous décharge du travail qui va avec. Pour les locations, les hébergements et les autres entreprises. Demandez le scan gratuit."
     },
     "about": {
       "title": "À propos | Manon Keeman | Développeuse Full Stack",
@@ -305,8 +317,8 @@
       "description": "Réponses sur les coûts, la durée, le domaine, les textes, l'hébergement, la visibilité et le multilinguisme chez ManonIT."
     },
     "how": {
-      "title": "Méthode | 8 étapes du premier échange au site en ligne | ManonIT",
-      "description": "Comment ça marche : 8 étapes du premier échange au site en ligne, avec esquisse gratuite, deux séries de révisions et 24 mois de maintenance."
+      "title": "Méthode | 7 étapes du scan au site en ligne | ManonIT",
+      "description": "Comment ça marche : 7 étapes du scan gratuit au site en ligne, avec un prix fixe à l'avance, deux séries de révisions et la maintenance."
     },
     "portfolioPage": {
       "title": "Portfolio | Sites web et applications par ManonIT",
@@ -537,6 +549,7 @@
           "Modifications des textes, photos et pages",
           "Mises à jour et sécurité suivies",
           "Sauvegardes de votre site",
+          "Gestion du domaine et de l'hébergement, à votre nom",
           "Surveillance : je sais quand votre site est hors ligne",
           "Contrôle mensuel de la vitesse et du SEO",
           "Réponse sous 1 jour ouvré"
@@ -547,6 +560,7 @@
         "hours": "4 heures de travail par mois incluses",
         "items": [
           "Tout ce qui est inclus dans Maintenance Base",
+          "Liste d'améliorations de l'assistant IA, vérifiée et traitée dans vos heures",
           "SEO : améliorer mots-clés, contenus et pages",
           "GEO: présent dans ChatGPT, Claude, Perplexity et les aperçus IA de Google",
           "Rapport mensuel des visiteurs et résultats",
@@ -555,7 +569,35 @@
         ]
       }
     },
-    "terms": "3 mois minimum, puis résiliable chaque mois."
+    "terms": "3 mois minimum, puis résiliable chaque mois.",
+    "hostTitle": "Domaine et hébergement.",
+    "host": "Les deux sont à votre nom. Je gère les réglages et la connexion sécurisée, et je surveille le renouvellement. Vous payez directement le fournisseur : environ 12 à 15 € par an pour le domaine, environ 8 à 15 € par mois pour l'hébergement.",
+    "ai": {
+      "title": "Une IA qui vous décharge",
+      "intro": "Un assistant sur votre site, une réponse déjà prête pour chaque demande ou une aide à la traduction. Vous commencez par une seule tâche. Si l'IA ne vous apporte rien, je vous le dis dès l'analyse.",
+      "setup": "Mise en place à partir de {{price}}, une seule fois, HT",
+      "cta": "Demander l'analyse gratuite",
+      "plans": {
+        "care": {
+          "name": "L'IA avec votre maintenance",
+          "hours": "1 heure de travail par mois incluse",
+          "items": [
+            "Pour les clients avec Maintenance Base ou Croissance",
+            "Je vérifie les réponses et les tiens à jour",
+            "Vous payez le logiciel d'IA vous-même, au fournisseur"
+          ]
+        },
+        "only": {
+          "name": "L'IA seule",
+          "hours": "2 heures de travail par mois incluses",
+          "items": [
+            "Même si quelqu'un d'autre gère votre site",
+            "Je vérifie les réponses et les tiens à jour",
+            "Vous payez le logiciel d'IA vous-même, au fournisseur"
+          ]
+        }
+      }
+    }
   },
   "subscription": {
     "label": "Abonnement",
@@ -565,7 +607,7 @@
     "perMonth": "par mois, hors TVA",
     "setup": "mise en route unique, hors TVA",
     "total": "Total sur 24 mois : {{total}} hors TVA",
-    "cta": "Planifier un échange de 30 minutes",
+    "cta": "Demander le scan gratuit",
     "noOtherTitle": "Hébergement et domaine.",
     "noOther": "Les frais d'hébergement (environ 8 à 15 € par mois) et le domaine (environ 12 à 15 € par an) sont à la charge du client, directement auprès du prestataire. Cela vaut pour un abonnement comme pour un projet. Avec un abonnement, maintenance, sauvegardes et mises à jour de sécurité sont inclus dans le prix mensuel.",
     "plans": {
@@ -609,8 +651,8 @@
       "Une petite modification, c'est remplacer un texte ou une image, 15 minutes maximum. Non cumulable. Un travail plus important reçoit un prix fixe à l'avance.",
       "Votre domaine est toujours à votre nom."
     ],
-    "sketchTitle": "Voir d'abord, choisir ensuite",
-    "sketch": "Après l'échange de présentation, je réalise gratuitement une esquisse de votre page d'accueil : à quoi pourrait ressembler votre site. Vous voyez ce que vous obtenez avant de décider, sans aucun engagement.",
+    "sketchTitle": "D'abord un scan, ensuite un plan.",
+    "sketch": "Je regarde votre site et le travail qui revient sans cesse. Sous cinq jours ouvrés, vous recevez trois améliorations et une tâche que l'IA peut reprendre. Puis un échange de 20 minutes, si vous le souhaitez. Je fais quatre scans par mois au maximum.",
     "more": "Besoin de plus, comme une application web avec connexion et base de données (comme CasaCrew), une boutique en ligne ou du sur-mesure ? Consultez les prix par projet ci-dessous."
   },
   "faq": {
@@ -701,6 +743,10 @@
             "a": "Oui. Votre domaine est toujours à votre nom."
           },
           {
+            "q": "ManonIT gère-t-il aussi le domaine et l'hébergement ?",
+            "a": "Oui, c'est compris dans les deux abonnements de maintenance. Le domaine et l'hébergement sont au nom du client chez un fournisseur professionnel. ManonIT gère les réglages, surveille le renouvellement et n'a pas de serveurs propres."
+          },
+          {
             "q": "Puis-je utiliser mon domaine existant ?",
             "a": "Oui. Le domaine est transféré avec un code de transfert (code d'autorisation) fourni par le prestataire actuel et reste au nom du client."
           },
@@ -780,30 +826,25 @@
   "faqPage": {
     "intro": "Réponses sur les coûts, la durée, la technique et la collaboration. Une question manque ? N'hésitez pas à me contacter."
   },
-  "homePricing": {
-    "title": "Un site web à partir de {{price}} par mois",
-    "text": "Choisir un abonnement avec Départ, Croissance ou Marque, ou faire réaliser un projet à prix fixe. Avec un abonnement, maintenance, sauvegardes et sécurité sont inclus. L'hébergement et le domaine sont à la charge du client.",
-    "cta": "Voir les tarifs"
-  },
   "howPage": {
     "eyebrow": "Méthode",
     "title": "De la première idée à un site qui fonctionne",
-    "intro": "Je m'occupe du design, des textes et de la technique. Il suffit d'une idée et d'une conversation.",
+    "intro": "Je m'occupe du design, des textes et de la technique. Tout commence par un scan gratuit.",
     "who": {
       "me": "Moi",
       "together": "Ensemble",
       "client": "Client"
     },
     "step": "Étape",
-    "expand": "Tout ouvrir",
-    "collapse": "Tout fermer",
+    "expand": "Tout retourner",
+    "collapse": "Tout remettre",
     "endTitle": "Prêt à commencer ?",
-    "endText": "L'étape 1 ne coûte rien : un échange de 30 minutes, sans engagement.",
+    "endText": "L'étape 1 ne coûte rien : un scan gratuit, sans engagement.",
     "steps": [
       {
-        "title": "Faire connaissance",
-        "text": "Un échange gratuit de 30 minutes. J'écoute d'abord, puis je réfléchis avec vous.",
-        "detail": "Téléphone, WhatsApp ou e-mail : au choix."
+        "title": "Scan gratuit",
+        "text": "Je regarde votre site et le travail qui revient sans cesse. Sous cinq jours ouvrés, vous recevez trois améliorations et une tâche que l'IA peut reprendre.",
+        "detail": "Puis un échange de 20 minutes, si vous le souhaitez. Je fais quatre scans par mois au maximum."
       },
       {
         "title": "Fournir les bases",
@@ -816,13 +857,8 @@
         "detail": "Ainsi le design correspond au créateur, pas à un modèle."
       },
       {
-        "title": "Esquisse gratuite",
-        "text": "Une première ébauche de la page d'accueil, sans engagement. D'abord voir, ensuite choisir.",
-        "detail": "Si cela ne convient pas, tout s'arrête ici, sans frais."
-      },
-      {
         "title": "Accord",
-        "text": "Si l'esquisse convient, une proposition suit, à prix fixe ou à mensualité fixe.",
+        "text": "Vous recevez une proposition à prix fixe ou à mensualité fixe. Si vous êtes d'accord, je commence.",
         "detail": "Avec un abonnement : mise en route unique (295 €, 495 € ou 795 €), puis la mensualité."
       },
       {
@@ -843,12 +879,12 @@
     ],
     "facts": [
       {
-        "v": "30'",
-        "l": "échange de découverte gratuit"
+        "v": "€0",
+        "l": "scan gratuit"
       },
       {
-        "v": "0 €",
-        "l": "esquisse de la page d'accueil"
+        "v": "4",
+        "l": "scans par mois au maximum"
       },
       {
         "v": "2×",
@@ -1020,5 +1056,304 @@
       "text": "A published house biography about Villa Vredestein: the history of one house and the people who lived there, written and designed by me.",
       "alt": "Cover of the book 147 Hoofdstraat"
     }
+  },
+  "home": {
+    "line1": "Je crée votre site",
+    "line2": "et je vous décharge du travail qui va avec.",
+    "sub": "Pour les locations, les hébergements et les autres entreprises. Design, code et textes par une seule personne, avec l'IA pour le travail qui revient sans cesse.",
+    "workA": "Découvrez mes",
+    "workB": "projets récents.",
+    "workSub": "Choisissez un projet et voyez ce qu'il contient.",
+    "allWork": "Voir tous les projets",
+    "reviewsTitle": "De vrais clients, leurs propres mots.",
+    "stepsTitle": "D'abord un scan, ensuite un plan.",
+    "allSteps": "Voir toutes les étapes",
+    "barLabel": "Sur cette page",
+    "quotes": {
+      "saskia": "Professionnelle, déterminée et collaborative ! Un vrai bol d'air frais.",
+      "villa": "D'un coup je n'avais plus besoin de maudire mon tableur Excel.",
+      "marie": "Manon, merci d'avoir écouté, d'avoir construit…"
+    },
+    "steps": [
+      [
+        "Scan gratuit",
+        "Je regarde votre site et le travail qui revient sans cesse. Vous recevez trois améliorations et une tâche que l'IA peut reprendre.",
+        "Sous cinq jours ouvrés"
+      ],
+      [
+        "Proposition",
+        "Un plan à prix fixe, pour savoir d'avance à quoi vous en tenir.",
+        "Vous décidez seulement après"
+      ],
+      [
+        "Construction",
+        "La page d'accueil d'abord, le reste ensuite. Vous suivez l'avancement.",
+        "Deux tours de révision inclus"
+      ]
+    ],
+    "ai": {
+      "nav": "IA",
+      "a": "Une IA qui fait",
+      "b": "le travail ennuyeux.",
+      "sub": "Un extra avec votre site, si cela vous est utile. Choisissez un exemple et essayez.",
+      "example": "Exemple",
+      "cta": "Quelle tâche l'IA peut-elle reprendre pour vous ?",
+      "items": [
+        [
+          "Assistant sur votre site",
+          "Répond aux visiteurs à partir de vos propres textes."
+        ],
+        [
+          "Aide aux demandes",
+          "Prépare une réponse. Vous la relisez et l'envoyez."
+        ],
+        [
+          "Aide à la traduction",
+          "Traduit votre site en plusieurs langues. Je vérifie le résultat."
+        ]
+      ],
+      "bot": "Bonjour, je suis un assistant IA. Que souhaitez-vous savoir ?",
+      "q1": "Êtes-vous ouverts le lundi ?",
+      "a1": "Non, nous sommes fermés le lundi. Vous êtes les bienvenus dès mardi à 9 h.",
+      "q2": "Puis-je venir à dix ?",
+      "a2": "C'est possible. Je transmets votre question à un collègue, qui confirmera par e-mail.",
+      "ask": "Choisissez une question",
+      "mail": "Nouvelle demande",
+      "mailText": "Bonjour, je cherche quelqu'un pour une clôture d'environ 12 mètres. Est-ce possible en mars ?",
+      "draftBtn": "Préparer une réponse",
+      "draft": "Brouillon",
+      "draftText": "Merci pour votre demande. Mars est possible. Pouvez-vous envoyer deux photos de l'endroit ? Je calculerai alors un prix pour 12 mètres.",
+      "sendBtn": "Lire et envoyer",
+      "sent": "Envoyé, après votre lecture",
+      "pick": "Choisissez une langue",
+      "setup": "mise en place, hors TVA",
+      "month": "par mois, hors TVA",
+      "note": "Deux heures de travail par mois incluses. Vous payez le logiciel d'IA vous-même, directement au fournisseur.",
+      "withCare": "Vous avez déjà une maintenance chez moi ? Alors c'est {{price}} par mois, avec une heure de travail."
+    },
+    "priceTitle": "Connaître le prix à l'avance.",
+    "scanMax": "Quatre scans par mois au maximum",
+    "googleCount_one": "{{count}} avis sur Google",
+    "googleCount_other": "{{count}} avis sur Google",
+    "googleCount_many": "{{count}} avis sur Google",
+    "viaGoogle": "via Google",
+    "orbit": {
+      "you": "Vous",
+      "title": "Vous faites votre métier, le reste suit.",
+      "sub": "Quatre choses qui vous prennent du temps. Choisissez-en une et voyez ce que je reprends.",
+      "items": [
+        [
+          "Site web",
+          "Un site qui reste à jour",
+          "Je garde votre site rapide, sûr et à jour. Vous n'avez pas à y penser."
+        ],
+        [
+          "E-mail",
+          "Une réponse déjà prête",
+          "L'IA prépare un brouillon pour chaque nouvelle demande. Vous relisez et envoyez."
+        ],
+        [
+          "Suivi",
+          "Aucun client oublié",
+          "Pour chaque demande, vous voyez l'étape suivante : devis, appel ou rappel."
+        ],
+        [
+          "Visibilité",
+          "Trouvé sans publicité",
+          "De bons textes et une bonne technique, pour être trouvé dans Google et les moteurs d'IA."
+        ]
+      ]
+    },
+    "better": {
+      "title": "L'IA cherche ce qui peut être amélioré. Je vérifie tout.",
+      "sub": "Un assistant IA passe votre site en revue chaque mois. Rien n'est mis en ligne sans ma vérification.",
+      "items": [
+        [
+          "L'IA cherche",
+          "Pages lentes, titres faibles, liens cassés et mises à jour en attente sont réunis dans une liste."
+        ],
+        [
+          "Je vérifie et je corrige",
+          "Je règle les petits points dans vos heures de maintenance."
+        ],
+        [
+          "Vous décidez",
+          "Les changements plus importants attendent votre accord."
+        ]
+      ],
+      "link": "Voir la maintenance",
+      "listTitle": "Liste d'améliorations",
+      "list": [
+        "Photos allégées",
+        "Titre de l'accueil affiné",
+        "Mises à jour et sauvegarde faites",
+        "Formulaire testé",
+        "Nouvelle question ajoutée à la FAQ"
+      ],
+      "by": "Vérifié par Manon",
+      "incl": "Compris dans votre maintenance, sans supplément."
+    },
+    "proof": {
+      "title": "Mesuré, pas promis.",
+      "before": "Avant",
+      "after": "Après",
+      "items": [
+        [
+          "Temps d'attente sur mobile",
+          "Villa Vredestein, après une seule maintenance."
+        ],
+        [
+          "Technique pour Google",
+          "Un score SEO de 100, sur les deux sites."
+        ],
+        [
+          "Vitesse",
+          "Score sur ordinateur, sur les deux sites."
+        ],
+        [
+          "En ligne",
+          "Le score le plus bas des deux sites en décembre. L'autre a atteint 100 %."
+        ]
+      ],
+      "note": "Mesuré en décembre 2026 sur villavredestein.com et thebigthree.nl, avec Google PageSpeed, Lighthouse et UptimeRobot. SEO et vitesse sont des scores de 0 à 100."
+    },
+    "desk": {
+      "title": "Plus qu'un site web : vous gardez la main.",
+      "sub": "Vous modifiez ce que vous voulez et voyez ce qui se passe. Je m'occupe de la technique.",
+      "items": [
+        [
+          "Modifier vous-même",
+          "Textes, photos et blog, sans code. Avec chaque site avec CMS."
+        ],
+        [
+          "Les demandes dans votre boîte mail",
+          "Chaque formulaire vous parvient aussitôt. Un espace client est aussi possible, sur mesure."
+        ],
+        [
+          "Un rapport chaque mois",
+          "Visiteurs, clics depuis Google et ce que j'ai fait. Avec Maintenance & Croissance."
+        ],
+        [
+          "Domaine et hébergement suivis",
+          "Tout est à votre nom. Je surveille les réglages et le renouvellement."
+        ]
+      ],
+      "link": "Combien coûte la maintenance ?",
+      "field": "Titre de votre page d'accueil",
+      "value": "Bienvenue dans notre atelier",
+      "hint": "Essayez : tapez votre propre titre.",
+      "inbox": "Nouvelles demandes",
+      "mails": [
+        [
+          "Rendez-vous vendredi",
+          "Nouveau"
+        ],
+        [
+          "Question sur un devis",
+          "Nouveau"
+        ],
+        [
+          "Êtes-vous ouverts samedi ?",
+          "Répondu"
+        ]
+      ],
+      "report": "Rapport mensuel",
+      "rows": [
+        [
+          "Visiteurs",
+          "412"
+        ],
+        [
+          "Clics depuis Google",
+          "138"
+        ],
+        [
+          "Points améliorés",
+          "5"
+        ]
+      ],
+      "domain": "votreentreprise.fr",
+      "checks": [
+        [
+          "Propriétaire",
+          "Vous"
+        ],
+        [
+          "Renouvellement",
+          "Vérifié"
+        ],
+        [
+          "Connexion sécurisée",
+          "Active"
+        ],
+        [
+          "Sauvegarde",
+          "Faite"
+        ]
+      ]
+    },
+    "show": {
+      "pause": "Mettre l'image en pause",
+      "play": "Lancer l'image",
+      "measured": "Mesuré en décembre 2026",
+      "scores": [
+        "Vitesse",
+        "SEO",
+        "Accessibilité",
+        "En ligne"
+      ],
+      "specs": {
+        "bigthree": [
+          [
+            "3 langues",
+            "néerlandais, anglais et allemand"
+          ],
+          [
+            "Autonome",
+            "le garage met lui-même ses voitures en ligne"
+          ],
+          [
+            "+17 %",
+            "de clics depuis Google en un mois"
+          ]
+        ],
+        "backend": [
+          [
+            "Paiements",
+            "avec rappel automatique"
+          ],
+          [
+            "Contrats",
+            "numériques, par locataire"
+          ],
+          [
+            "Accès propre",
+            "pour locataire et bailleur"
+          ],
+          [
+            "Ménage",
+            "un planning par logement"
+          ]
+        ],
+        "frontend": [
+          [
+            "6 langues",
+            "chacune avec sa propre adresse"
+          ],
+          [
+            "−59 %",
+            "d'attente sur mobile"
+          ],
+          [
+            "+51 %",
+            "d'affichages dans Google en un mois"
+          ]
+        ]
+      }
+    }
+  },
+  "flip": {
+    "more": "Retourner",
+    "back": "Revenir"
   }
 }

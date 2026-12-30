@@ -30,7 +30,7 @@
       }
     },
     "services": "Servizi",
-    "cta": "Colloquio gratuito",
+    "cta": "Analisi gratuita",
     "pricing": "Tariffe",
     "faq": "FAQ",
     "how": "Metodo",
@@ -49,7 +49,7 @@
     "journal": "Diario",
     "available": "Disponibile per nuovi progetti",
     "ctaWork": "Guarda i miei lavori",
-    "ctaContact": "Prenota una chiamata gratuita",
+    "ctaContact": "Richiedi l'analisi gratuita",
     "points": [
       "Design, sviluppo e testi dalla stessa persona",
       "Veloce, mobile-friendly e trovabile",
@@ -118,25 +118,27 @@
     "form": {
       "name": "Nome",
       "email": "E-mail",
-      "message": "Messaggio",
+      "message": "Quale lavoro ripeti ogni settimana?",
       "namePlaceholder": "Il tuo nome",
       "emailPlaceholder": "tua@email.it",
-      "messagePlaceholder": "Dimmi a cosa stai lavorando...",
-      "send": "Invia",
+      "messagePlaceholder": "Per esempio: rispondere sempre alle stesse domande",
+      "send": "Richiedi l'analisi",
       "sending": "Invio...",
-      "success": "Grazie! Ti contatterò presto.",
-      "error": "Qualcosa è andato storto. Riprova."
+      "success": "Grazie! Riceverai l'analisi entro cinque giorni lavorativi.",
+      "error": "Qualcosa è andato storto. Riprova.",
+      "website": "Sito web (se ne hai uno)",
+      "websitePlaceholder": "iltuosito.it"
     },
     "title": "Conosciamoci",
     "personRole": "Web developer & designer · ManonIT",
     "points": [
       "Design, testi e tecnica in una sola professionista",
       "Vent'anni di esperienza come designer, con scrittura e programmazione",
-      "Un colloquio di 30 minuti senza impegno, seguito da una proposta con costi stabiliti in anticipo"
+      "Prima un'analisi gratuita, poi una proposta con costi stabiliti in anticipo"
     ],
     "whatsapp": "Invia un WhatsApp",
-    "formTitle": "Invia un messaggio",
-    "formSub": "Raccontami brevemente di cosa hai bisogno. Rispondo entro un giorno lavorativo.",
+    "formTitle": "Richiedi l'analisi gratuita",
+    "formSub": "Entro cinque giorni lavorativi ricevi una pagina: tre miglioramenti per il tuo sito e un compito che l'IA può svolgere. Poi una chiamata di 20 minuti, se vuoi. Al massimo quattro analisi al mese.",
     "onLocation": "Vengo da te, sul posto",
     "follow": "Segui il mio lavoro e le mie storie:"
   },
@@ -152,7 +154,7 @@
   "footer": {
     "rights": "Tutti i diritti riservati | Codice & Contenuto - Manon Keeman",
     "ctaTitle": "Pronto per un sito che funziona?",
-    "ctaSub": "Prenota un colloquio gratuito di 30 minuti. Senza impegno.",
+    "ctaSub": "Entro cinque giorni lavorativi: tre miglioramenti per il tuo sito e un compito che l'IA può svolgere.",
     "navHeading": "Navigazione",
     "tagline": "Risolvo problemi tecnici e costruisco il sito web che serve."
   },
@@ -169,7 +171,12 @@
     },
     "projects": {
       "frontend": {
-        "desc": "Web design per Villa Vredestein, una villa storica a Driebergen: storia, soggiorni e contatti, in sei lingue."
+        "desc": "Web design per Villa Vredestein, una villa storica a Driebergen: storia, soggiorni e contatti, in sei lingue.",
+        "result": {
+          "value": "+51%",
+          "label": "di visualizzazioni su Google",
+          "source": "Da 249 a 377 impressioni: dal 1° al 26 dicembre 2026, rispetto agli stessi giorni di novembre. Fonte: Google Search Console."
+        }
       },
       "acupuncture": {
         "desc": "Sito WordPress dall'estetica sobria con informazioni chiare per i clienti."
@@ -178,7 +185,12 @@
         "desc": "Dashboard per proprietari che affittano camere a studenti: pagamenti, contratti, piano pulizie e regole della casa in un unico posto."
       },
       "bigthree": {
-        "desc": "Concept di sito web per un'officina di auto americane. Tema scuro con carattere americano."
+        "desc": "Sito web per un'officina di auto americane a Nunspeet, che prende il nome da GM, Ford e Chrysler. Con CMS, SEO e in tre lingue, con un tema scuro e deciso.",
+        "result": {
+          "value": "+17%",
+          "label": "di clic da Google",
+          "source": "Da 109 a 127 clic: dal 1° al 25 dicembre 2026, rispetto agli stessi giorni di novembre. Fonte: Google Search Console."
+        }
       },
       "marieboddaert": {
         "desc": "Sito di scrittrice in HTML/CSS con tipografia letteraria e webdesign personalizzato. Live su Netlify, ottimizzato SEO e dotato di CMS perché Marie gestisca i propri contenuti."
@@ -217,8 +229,8 @@
   },
   "seo": {
     "home": {
-      "title": "Manon Keeman | Sviluppatrice Full Stack",
-      "description": "Portfolio di Manon Keeman — Sviluppatrice Full Stack, Pensatrice Sistemica, Designer & Narratrice. React, Spring Boot, design UX. Disponibile per progetti."
+      "title": "Siti web e IA per il lavoro che c'è dietro | ManonIT",
+      "description": "Creo il tuo sito e ti tolgo il lavoro che c'è dietro. Per affitti, strutture ricettive e altre attività. Richiedi l'analisi gratuita."
     },
     "about": {
       "title": "Chi sono | Manon Keeman | Sviluppatrice Full Stack",
@@ -305,8 +317,8 @@
       "description": "Risposte su costi, durata, dominio, testi, hosting, visibilità e multilinguismo con ManonIT."
     },
     "how": {
-      "title": "Metodo | 8 passi dal primo colloquio al sito online | ManonIT",
-      "description": "Come funziona: 8 passi dal primo colloquio a un sito online, con bozza gratuita, due giri di revisioni e 24 mesi di manutenzione."
+      "title": "Metodo | 7 passi dall'analisi al sito online | ManonIT",
+      "description": "Come funziona: 7 passi dall'analisi gratuita al sito online, con prezzo fisso in anticipo, due giri di revisioni e manutenzione."
     },
     "portfolioPage": {
       "title": "Portfolio | Siti web e app di ManonIT",
@@ -537,6 +549,7 @@
           "Modifiche a testi, foto e pagine",
           "Aggiornamenti e sicurezza sempre in ordine",
           "Backup del tuo sito",
+          "Gestione di dominio e hosting, a tuo nome",
           "Monitoraggio: so quando il tuo sito va offline",
           "Controllo mensile di velocità e SEO",
           "Risposta entro 1 giorno lavorativo"
@@ -547,6 +560,7 @@
         "hours": "4 ore di lavoro al mese incluse",
         "items": [
           "Tutto di Manutenzione Base",
+          "Lista dei miglioramenti dell'assistente IA, controllata da me e risolta entro le tue ore",
           "SEO: migliorare parole chiave, contenuti e pagine",
           "GEO: presente in ChatGPT, Claude, Perplexity e nelle panoramiche IA di Google",
           "Report mensile con visitatori e risultati",
@@ -555,7 +569,35 @@
         ]
       }
     },
-    "terms": "Minimo 3 mesi, poi disdicibile ogni mese."
+    "terms": "Minimo 3 mesi, poi disdicibile ogni mese.",
+    "hostTitle": "Dominio e hosting.",
+    "host": "Entrambi sono a tuo nome. Io gestisco le impostazioni e la connessione sicura e tengo d'occhio il rinnovo. I costi li paghi direttamente al fornitore: dominio circa €12 a 15 l'anno, hosting circa €8 a 15 al mese.",
+    "ai": {
+      "title": "Un'IA che ti toglie lavoro",
+      "intro": "Un assistente sul tuo sito, una risposta già pronta per ogni richiesta o un aiuto con le traduzioni. Inizi con un solo compito. Se l'IA non ti serve, te lo dico già all'analisi.",
+      "setup": "Configurazione da {{price}} una tantum, IVA esclusa",
+      "cta": "Richiedi l'analisi gratuita",
+      "plans": {
+        "care": {
+          "name": "IA insieme alla manutenzione",
+          "hours": "1 ora di lavoro al mese inclusa",
+          "items": [
+            "Per clienti con Manutenzione Base o Crescita",
+            "Controllo le risposte e le tengo aggiornate",
+            "Il software di IA lo paghi tu, al fornitore"
+          ]
+        },
+        "only": {
+          "name": "Solo IA",
+          "hours": "2 ore di lavoro al mese incluse",
+          "items": [
+            "Anche se il sito lo gestisce qualcun altro",
+            "Controllo le risposte e le tengo aggiornate",
+            "Il software di IA lo paghi tu, al fornitore"
+          ]
+        }
+      }
+    }
   },
   "subscription": {
     "label": "Abbonamento",
@@ -565,7 +607,7 @@
     "perMonth": "al mese, IVA esclusa",
     "setup": "avvio una tantum, IVA esclusa",
     "total": "Totale in 24 mesi: {{total}} IVA esclusa",
-    "cta": "Prenota un colloquio di 30 minuti",
+    "cta": "Richiedi l'analisi gratuita",
     "noOtherTitle": "Hosting e dominio.",
     "noOther": "I costi di hosting (circa 8 a 15 € al mese) e il dominio (circa 12 a 15 € all'anno) li paga il cliente, direttamente al fornitore. Vale per un abbonamento e per un progetto. Con l'abbonamento, manutenzione, backup e aggiornamenti di sicurezza sono inclusi nel prezzo mensile.",
     "plans": {
@@ -609,8 +651,8 @@
       "Una piccola modifica è sostituire un testo o un'immagine, al massimo 15 minuti. Non accumulabile. Un lavoro più grande riceve un prezzo fisso in anticipo.",
       "Il tuo dominio è sempre a tuo nome."
     ],
-    "sketchTitle": "Prima vedi, poi scegli",
-    "sketch": "Dopo il colloquio di conoscenza realizzo gratuitamente uno schizzo della tua home page: come potrebbe apparire il tuo sito. Vedi cosa ottieni prima di decidere, senza alcun impegno.",
+    "sketchTitle": "Prima un'analisi, poi un piano.",
+    "sketch": "Guardo il tuo sito e il lavoro che si ripete. Entro cinque giorni lavorativi ricevi tre miglioramenti e un compito che l'IA può svolgere. Poi una chiamata di 20 minuti, se vuoi. Faccio al massimo quattro analisi al mese.",
     "more": "Ti serve di più, come un'app web con login e database (come CasaCrew), un negozio online o una soluzione su misura? Guarda i prezzi per progetto qui sotto."
   },
   "faq": {
@@ -701,6 +743,10 @@
             "a": "Sì. Il tuo dominio è sempre a tuo nome."
           },
           {
+            "q": "ManonIT gestisce anche dominio e hosting?",
+            "a": "Sì, è incluso in entrambi gli abbonamenti di manutenzione. Dominio e hosting sono a nome del cliente presso un fornitore professionale. ManonIT gestisce le impostazioni, tiene d'occhio il rinnovo e non ha server propri."
+          },
+          {
             "q": "Posso usare il mio dominio esistente?",
             "a": "Sì. Il dominio viene trasferito con un codice di trasferimento (codice di autorizzazione) del fornitore attuale e resta intestato al cliente."
           },
@@ -780,30 +826,25 @@
   "faqPage": {
     "intro": "Risposte su costi, durata, tecnica e collaborazione. Manca la tua domanda? Contattami pure."
   },
-  "homePricing": {
-    "title": "Un sito da {{price}} al mese",
-    "text": "Scegli un abbonamento con Avvio, Crescita o Marchio, oppure fai realizzare un progetto a prezzo fisso. Con l'abbonamento, manutenzione, backup e sicurezza sono inclusi. Hosting e dominio li paga il cliente.",
-    "cta": "Vedi le tariffe"
-  },
   "howPage": {
     "eyebrow": "Metodo",
     "title": "Dalla prima idea a un sito che funziona",
-    "intro": "Mi occupo di design, testi e tecnica. Servono solo un'idea e un colloquio.",
+    "intro": "Mi occupo di design, testi e tecnica. Si comincia con un'analisi gratuita.",
     "who": {
       "me": "Io",
       "together": "Insieme",
       "client": "Cliente"
     },
     "step": "Passo",
-    "expand": "Apri tutto",
-    "collapse": "Chiudi tutto",
+    "expand": "Gira tutte",
+    "collapse": "Rimetti tutte",
     "endTitle": "Pronti a iniziare?",
-    "endText": "Il passo 1 non costa nulla: un colloquio di 30 minuti, senza impegno.",
+    "endText": "Il passo 1 non costa nulla: un'analisi gratuita, senza impegno.",
     "steps": [
       {
-        "title": "Conoscersi",
-        "text": "Un colloquio gratuito di 30 minuti. Prima ascolto, poi ragiono insieme.",
-        "detail": "Telefono, WhatsApp o e-mail: come preferite."
+        "title": "Analisi gratuita",
+        "text": "Guardo il tuo sito e il lavoro che si ripete. Entro cinque giorni lavorativi ricevi tre miglioramenti e un compito che l'IA può svolgere.",
+        "detail": "Poi una chiamata di 20 minuti, se vuoi. Faccio al massimo quattro analisi al mese."
       },
       {
         "title": "Fornire le basi",
@@ -816,13 +857,8 @@
         "detail": "Così il design si adatta a chi c'è dietro, non a un modello."
       },
       {
-        "title": "Bozza gratuita",
-        "text": "Una prima bozza della homepage, senza impegno. Prima vedere, poi scegliere.",
-        "detail": "Se non convince, finisce qui, senza costi."
-      },
-      {
         "title": "Accordo",
-        "text": "Se la bozza piace, segue una proposta con prezzo fisso o canone mensile fisso.",
+        "text": "Ricevi una proposta con prezzo fisso o canone mensile fisso. Se sei d'accordo, comincio.",
         "detail": "Con abbonamento: avvio una tantum (295 €, 495 € o 795 €), poi il canone mensile."
       },
       {
@@ -843,12 +879,12 @@
     ],
     "facts": [
       {
-        "v": "30'",
-        "l": "incontro conoscitivo gratuito"
+        "v": "€0",
+        "l": "analisi gratuita"
       },
       {
-        "v": "0 €",
-        "l": "bozza della homepage"
+        "v": "4",
+        "l": "analisi al mese, al massimo"
       },
       {
         "v": "2×",
@@ -1020,5 +1056,304 @@
       "text": "A published house biography about Villa Vredestein: the history of one house and the people who lived there, written and designed by me.",
       "alt": "Cover of the book 147 Hoofdstraat"
     }
+  },
+  "home": {
+    "line1": "Creo il tuo sito",
+    "line2": "e ti tolgo il lavoro che c'è dietro.",
+    "sub": "Per affitti, strutture ricettive e altre attività. Design, codice e testi da una sola persona, con l'IA per il lavoro che si ripete.",
+    "workA": "Uno sguardo ai",
+    "workB": "lavori recenti.",
+    "workSub": "Scegli un progetto e guarda cosa contiene.",
+    "allWork": "Vedi tutti i lavori",
+    "reviewsTitle": "Clienti veri, parole loro.",
+    "stepsTitle": "Prima un'analisi, poi un piano.",
+    "allSteps": "Vedi tutti i passaggi",
+    "barLabel": "In questa pagina",
+    "quotes": {
+      "saskia": "Professionale, decisa e collaborativa! Una ventata d'aria fresca.",
+      "villa": "All'improvviso non dovevo più imprecare contro un foglio Excel.",
+      "marie": "Manon, grazie per aver ascoltato, per aver costruito…"
+    },
+    "steps": [
+      [
+        "Analisi gratuita",
+        "Guardo il tuo sito e il lavoro che si ripete. Ricevi tre miglioramenti e un compito che l'IA può svolgere.",
+        "Entro cinque giorni lavorativi"
+      ],
+      [
+        "Proposta",
+        "Un piano a prezzo fisso, così sai in anticipo cosa aspettarti.",
+        "Solo dopo decidi"
+      ],
+      [
+        "Costruzione",
+        "Prima la homepage, poi il resto. Segui i progressi lungo il percorso.",
+        "Due giri di revisione inclusi"
+      ]
+    ],
+    "ai": {
+      "nav": "IA",
+      "a": "Un'IA che fa il",
+      "b": "lavoro noioso.",
+      "sub": "Un extra per il tuo sito, se ti è utile. Scegli un esempio e provalo.",
+      "example": "Esempio",
+      "cta": "Quale compito può toglierti l'IA?",
+      "items": [
+        [
+          "Assistente sul tuo sito",
+          "Risponde ai visitatori partendo dai tuoi testi."
+        ],
+        [
+          "Aiuto con le richieste",
+          "Prepara una risposta. Tu la leggi e la invii."
+        ],
+        [
+          "Aiuto per le traduzioni",
+          "Traduce il tuo sito in altre lingue. Io controllo il risultato."
+        ]
+      ],
+      "bot": "Ciao, sono un assistente IA. Cosa vuoi sapere?",
+      "q1": "Siete aperti il lunedì?",
+      "a1": "No, il lunedì siamo chiusi. Ti aspettiamo da martedì alle 9.00.",
+      "q2": "Posso venire con dieci persone?",
+      "a2": "Sì, è possibile. Passo la domanda a un collega, che confermerà via e-mail.",
+      "ask": "Scegli una domanda",
+      "mail": "Nuova richiesta",
+      "mailText": "Ciao, cerco qualcuno per una recinzione di circa 12 metri. È possibile a marzo?",
+      "draftBtn": "Prepara una risposta",
+      "draft": "Bozza",
+      "draftText": "Grazie per la richiesta. A marzo è possibile. Puoi mandare due foto del posto? Così calcolo un prezzo per 12 metri.",
+      "sendBtn": "Leggi e invia",
+      "sent": "Inviata, dopo la tua lettura",
+      "pick": "Scegli una lingua",
+      "setup": "configurazione, IVA esclusa",
+      "month": "al mese, IVA esclusa",
+      "note": "Include due ore di lavoro al mese. Il software di IA lo paghi tu, direttamente al fornitore.",
+      "withCare": "Hai già la manutenzione con me? Allora costa {{price}} al mese, con un'ora di lavoro."
+    },
+    "priceTitle": "Sapere prima quanto costa.",
+    "scanMax": "Al massimo quattro analisi al mese",
+    "googleCount_one": "{{count}} recensione su Google",
+    "googleCount_other": "{{count}} recensioni su Google",
+    "googleCount_many": "{{count}} recensioni su Google",
+    "viaGoogle": "via Google",
+    "orbit": {
+      "you": "Tu",
+      "title": "Tu fai il tuo lavoro, il resto gira con te.",
+      "sub": "Quattro cose che ora ti portano via tempo. Scegline una e guarda cosa prendo in carico.",
+      "items": [
+        [
+          "Sito",
+          "Un sito sempre aggiornato",
+          "Tengo il tuo sito veloce, sicuro e aggiornato. Non devi pensarci tu."
+        ],
+        [
+          "Mail",
+          "Una risposta già pronta",
+          "L'IA prepara una bozza per ogni nuova richiesta. Tu la leggi e la invii."
+        ],
+        [
+          "Follow-up",
+          "Nessun cliente dimenticato",
+          "Per ogni richiesta vedi il passo successivo: preventivo, telefonata o promemoria."
+        ],
+        [
+          "Visibilità",
+          "Farsi trovare senza pubblicità",
+          "Buoni testi e buona tecnica, per farti trovare su Google e nelle ricerche con IA."
+        ]
+      ]
+    },
+    "better": {
+      "title": "L'IA cerca cosa migliorare. Io controllo tutto.",
+      "sub": "Un assistente IA esamina il tuo sito ogni mese. Niente va online senza il mio controllo.",
+      "items": [
+        [
+          "L'IA cerca",
+          "Pagine lente, titoli deboli, link rotti e aggiornamenti in sospeso finiscono in un'unica lista."
+        ],
+        [
+          "Io controllo e risolvo",
+          "Risolvo i piccoli punti entro le tue ore di manutenzione."
+        ],
+        [
+          "Tu decidi",
+          "Le modifiche più grandi partono solo con il tuo consenso."
+        ]
+      ],
+      "link": "Vedi la manutenzione",
+      "listTitle": "Lista dei miglioramenti",
+      "list": [
+        "Foto alleggerite",
+        "Titolo della homepage affinato",
+        "Aggiornamenti e backup fatti",
+        "Modulo testato",
+        "Nuova domanda aggiunta alle FAQ"
+      ],
+      "by": "Controllato da Manon",
+      "incl": "Incluso nella manutenzione, senza costi extra."
+    },
+    "proof": {
+      "title": "Misurato, non promesso.",
+      "before": "Prima",
+      "after": "Dopo",
+      "items": [
+        [
+          "Tempo di attesa su mobile",
+          "Villa Vredestein, dopo un solo intervento di manutenzione."
+        ],
+        [
+          "Tecnica per Google",
+          "Punteggio SEO di 100, su entrambi i siti."
+        ],
+        [
+          "Velocità",
+          "Punteggio su desktop, su entrambi i siti."
+        ],
+        [
+          "Online",
+          "Il valore più basso dei due siti a dicembre. L'altro ha raggiunto il 100%."
+        ]
+      ],
+      "note": "Misurato a dicembre 2026 su villavredestein.com e thebigthree.nl, con Google PageSpeed, Lighthouse e UptimeRobot. SEO e velocità sono punteggi da 0 a 100."
+    },
+    "desk": {
+      "title": "Più di un sito: il controllo resta a te.",
+      "sub": "Modifichi ciò che vuoi e vedi cosa succede. Alla parte tecnica penso io.",
+      "items": [
+        [
+          "Modifichi da solo",
+          "Testi, foto e blog, senza codice. Con ogni sito con CMS."
+        ],
+        [
+          "Richieste direttamente nella tua mail",
+          "Ogni modulo ti arriva subito. È possibile anche un'area clienti, su misura."
+        ],
+        [
+          "Un report ogni mese",
+          "Visitatori, clic da Google e ciò che ho fatto. Con Manutenzione & Crescita."
+        ],
+        [
+          "Dominio e hosting sistemati",
+          "Tutto è a tuo nome. Io tengo d'occhio impostazioni e rinnovo."
+        ]
+      ],
+      "link": "Quanto costa la manutenzione?",
+      "field": "Titolo della tua homepage",
+      "value": "Benvenuti nella nostra officina",
+      "hint": "Prova: scrivi il tuo titolo.",
+      "inbox": "Nuove richieste",
+      "mails": [
+        [
+          "Appuntamento venerdì",
+          "Nuovo"
+        ],
+        [
+          "Domanda su un preventivo",
+          "Nuovo"
+        ],
+        [
+          "Siete aperti il sabato?",
+          "Risposto"
+        ]
+      ],
+      "report": "Report mensile",
+      "rows": [
+        [
+          "Visitatori",
+          "412"
+        ],
+        [
+          "Clic da Google",
+          "138"
+        ],
+        [
+          "Punti migliorati",
+          "5"
+        ]
+      ],
+      "domain": "tuaazienda.it",
+      "checks": [
+        [
+          "Titolare",
+          "Tu"
+        ],
+        [
+          "Rinnovo",
+          "Controllato"
+        ],
+        [
+          "Connessione sicura",
+          "Attiva"
+        ],
+        [
+          "Backup",
+          "Fatto"
+        ]
+      ]
+    },
+    "show": {
+      "pause": "Metti in pausa l'immagine",
+      "play": "Riproduci l'immagine",
+      "measured": "Misurato a dicembre 2026",
+      "scores": [
+        "Velocità",
+        "SEO",
+        "Accessibilità",
+        "Online"
+      ],
+      "specs": {
+        "bigthree": [
+          [
+            "3 lingue",
+            "olandese, inglese e tedesco"
+          ],
+          [
+            "In autonomia",
+            "l'officina pubblica da sola le auto"
+          ],
+          [
+            "+17%",
+            "di clic da Google in un mese"
+          ]
+        ],
+        "backend": [
+          [
+            "Pagamenti",
+            "con promemoria automatico"
+          ],
+          [
+            "Contratti",
+            "digitali, per inquilino"
+          ],
+          [
+            "Accesso proprio",
+            "per inquilino e proprietario"
+          ],
+          [
+            "Pulizie",
+            "un turno per ogni casa"
+          ]
+        ],
+        "frontend": [
+          [
+            "6 lingue",
+            "ognuna con il proprio indirizzo"
+          ],
+          [
+            "−59%",
+            "di attesa su mobile"
+          ],
+          [
+            "+51%",
+            "di visualizzazioni su Google in un mese"
+          ]
+        ]
+      }
+    }
+  },
+  "flip": {
+    "more": "Gira la carta",
+    "back": "Torna indietro"
   }
 }

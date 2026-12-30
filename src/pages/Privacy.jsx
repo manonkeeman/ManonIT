@@ -39,7 +39,7 @@ export default function Privacy() {
                     <h3>Contactformulier</h3>
                     <p>
                         Als je het contactformulier invult, verwerk ik jouw <strong>naam</strong>,{" "}
-                        <strong>e-mailadres</strong> en <strong>berichtinhoud</strong>. Deze gegevens
+                        <strong>e-mailadres</strong>, <strong>website</strong> (als je die invult) en <strong>berichtinhoud</strong>. Deze gegevens
                         worden ontvangen en opgeslagen via <strong>Netlify Forms</strong>. Ik gebruik ze
                         uitsluitend om jouw vraag of aanvraag te beantwoorden.
                     </p>

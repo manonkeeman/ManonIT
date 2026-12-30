@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { FiEdit3, FiFileText, FiLayers, FiBookOpen, FiExternalLink } from "react-icons/fi";
 import { useLangPrefix } from "../assets/Components/useLangPrefix.js";
+import FlipCard from "../assets/Components/FlipCard.jsx";
 import Seo from "../assets/Components/Seo.jsx";
 import JsonLd from "../assets/Components/JsonLd.jsx";
 import Breadcrumbs from "../assets/Components/Breadcrumbs.jsx";
@@ -137,12 +138,17 @@ export default function TekstenDocumentatie() {
                         {list.map((s, i) => {
                             const Icon = ICONS[i] || FiEdit3;
                             return (
-                                <li key={s.name} className={`dx-service${i === 0 ? " dx-service--lead" : ""}`}>
-                                    <span className="dx-num-big" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
-                                    <span className="dx-icon"><Icon aria-hidden="true" /></span>
-                                    <h3>{s.name}</h3>
-                                    <p>{s.desc}</p>
-                                </li>
+                                <FlipCard
+                                    as="li"
+                                    key={s.name}
+                                    className="dx-service"
+                                    front={<>
+                                        <span className="dx-num-big" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+                                        <span className="dx-icon"><Icon aria-hidden="true" /></span>
+                                        <h3>{s.name}</h3>
+                                    </>}
+                                    back={<p>{s.desc}</p>}
+                                />
                             );
                         })}
                     </ul>
@@ -281,14 +287,12 @@ export default function TekstenDocumentatie() {
                 .dx-h2--left{ margin-bottom:12px }
 
                 .dx-services{ list-style:none; margin:0; padding:0; display:grid; gap:20px; grid-template-columns:repeat(2,1fr) }
-                .dx-service{ position:relative; overflow:hidden; padding:clamp(24px,3vw,36px); min-height:230px; border:1px solid var(--border); border-radius:22px; background:var(--bg); transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease }
-                .dx-service:hover{ transform:translateY(-4px); box-shadow:0 24px 40px -24px rgba(0,0,0,.25); border-color:color-mix(in srgb, var(--accent) 45%, transparent) }
-                .dx-service--lead{ background:color-mix(in srgb, var(--accent) 7%, var(--bg)); border-color:color-mix(in srgb, var(--accent) 25%, transparent) }
+                .dx-service .flip-side{ position:relative; min-height:230px; padding:clamp(24px,3vw,36px) clamp(24px,3vw,36px) 14px }
                 .dx-num-big{ position:absolute; right:22px; top:14px; font-weight:600; font-size:clamp(3.5rem,7vw,5.5rem); line-height:1; color:currentColor; opacity:.07; pointer-events:none }
                 .dx-icon{ display:grid; place-items:center; width:52px; height:52px; margin-bottom:20px; border-radius:16px; background:color-mix(in srgb, var(--accent) 13%, transparent); color:var(--accent-ink) }
                 .dx-icon svg{ width:24px; height:24px }
                 .dx-service h3{ margin:0 0 10px; font-size:clamp(1.15rem,2vw,1.4rem) }
-                .dx-service p{ margin:0; max-width:44ch; line-height:1.65; color:var(--muted) }
+                .dx-service p{ margin:0 0 12px; max-width:44ch; font-size:1.05rem; line-height:1.65; color:var(--muted) }
 
                 .dx-story{ display:grid; grid-template-columns:minmax(0,340px) minmax(0,1fr); gap:clamp(28px,5vw,72px); align-items:start }
                 .dx-story-side{ position:sticky; top:calc(var(--nav-h) + 24px) }

@@ -1,20 +1,20 @@
-// Gedeelde stijlen voor Services (home), Pricing (/tarieven) en Faq (/faq)
+// Gedeelde stijlen voor Pricing (/tarieven) en Faq (/faq)
 export default function ServiceStyles() {
     return (
             <style>{`
                 .sub-btn{
                     width:100%; margin-top:auto; padding:14px 20px;
-                    background:linear-gradient(135deg, var(--accent-ink), #D9480F);
-                    color:#fff; border-color:transparent; text-align:left;
-                    box-shadow:0 10px 22px -10px rgba(185,58,9,.65);
+                    background:var(--accent);
+                    color:var(--on-accent); border-color:transparent; text-align:left;
+                    box-shadow:0 10px 22px -10px rgba(0,0,0,.4);
                     transition:transform .15s ease, box-shadow .2s ease, filter .2s ease;
                 }
                 .sub-btn span{ flex:1; line-height:1.25 }
                 .sub-btn svg{ flex-shrink:0; width:18px; height:18px }
                 .sub-btn-arrow{ transition:transform .2s ease }
                 .sub-btn:hover, .sub-btn:focus-visible{
-                    color:#fff; filter:brightness(1.08); transform:translateY(-2px);
-                    box-shadow:0 16px 28px -12px rgba(185,58,9,.75);
+                    color:var(--on-accent); filter:brightness(1.08); transform:translateY(-2px);
+                    box-shadow:0 16px 28px -12px rgba(0,0,0,.45);
                 }
                 .sub-btn:hover .sub-btn-arrow{ transform:translateX(4px) }
                 .svc-section {
@@ -120,7 +120,7 @@ export default function ServiceStyles() {
                 }
                 .price-badge {
                     position: absolute; top: -13px; left: 28px;
-                    background: var(--accent-ink); color: #fff;
+                    background: var(--accent); color: var(--on-accent);
                     font-size: .75rem; font-weight: 600;
                     padding: 5px 12px; border-radius: 980px;
                 }
@@ -173,6 +173,8 @@ export default function ServiceStyles() {
                 }
                 .care-title { font-size: clamp(1.5rem, 2.4vw, 2rem); margin: 0 0 12px; }
                 .care-text { color: var(--muted); line-height: 1.65; margin: 0; }
+                .care-host { margin-top: 16px; }
+                .care-host strong { color: var(--text); font-weight: 500; }
                 .care-terms {
                     display: inline-block; margin: 16px 0 0;
                     font-size: .85rem; font-weight: 500; color: var(--text);
@@ -226,13 +228,11 @@ export default function ServiceStyles() {
                 .faq-item p { color: var(--muted); line-height: 1.65; margin: 10px 0 0; font-size: .95rem; }
                 .cmp-section { padding-bottom: 8px; }
                 .cmp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; max-width: 980px; margin: 0 auto; }
-                .cmp-card {
-                    background: var(--card); border: 1px solid var(--border); border-radius: 24px; padding: 30px 28px;
-                    display: flex; flex-direction: column; box-shadow: 0 12px 32px rgba(0,0,0,.05);
-                }
-                .cmp-card--sub { border-color: color-mix(in srgb, var(--accent) 55%, var(--border)); box-shadow: 0 18px 44px color-mix(in srgb, var(--accent) 16%, transparent); }
+                .cmp-card .flip-side { padding: 30px 28px 16px; }
+                .cmp-card .sub-btn { margin: auto 0 8px; }
+                .cmp-card .flip-btn { margin-top: 0; }
                 .cmp-name { margin: 0; font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-ink); }
-                .cmp-tag { margin: 6px 0 18px; font-size: 1.7rem; font-weight: 800; line-height: 1.15; }
+                .cmp-tag { margin: 6px 0 18px; font-family: var(--font-display); font-size: clamp(1.7rem, 3vw, 2.4rem); font-weight: 500; line-height: 1.15; }
                 .cmp-rows { margin: 0 0 24px; display: grid; gap: 0; flex: 1; }
                 .cmp-row { display: grid; grid-template-columns: 9.5rem 1fr; gap: 12px; padding: 11px 0; border-top: 1px solid var(--border); }
                 .cmp-row dt { font-size: .85rem; color: var(--muted); }
@@ -240,7 +240,7 @@ export default function ServiceStyles() {
                 .cmp-tabs-wrap { display: flex; justify-content: center; padding: 28px 16px 8px; scroll-margin-top: 80px; }
                 .cmp-tabs { display: inline-flex; background: var(--bg-alt); border: 1px solid var(--border); border-radius: 999px; padding: 5px; gap: 4px; }
                 .cmp-tabs button { border: 0; background: none; font: inherit; font-weight: 700; font-size: .92rem; padding: 10px 20px; border-radius: 999px; cursor: pointer; color: var(--muted); transition: background .2s, color .2s; }
-                .cmp-tabs button.on { background: var(--accent-ink); color: #fff; }
+                .cmp-tabs button.on { background: var(--accent); color: var(--on-accent); }
                 .page-head .section-head.faq-head { margin-bottom: 72px; }
                 @media (max-width: 760px) {
                     .cmp-grid { grid-template-columns: 1fr; }

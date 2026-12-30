@@ -1,9 +1,11 @@
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { FiCheck, FiShield, FiCalendar, FiArrowRight, FiFileText } from "react-icons/fi";
+import { FiCheck, FiShield, FiCalendar, FiArrowRight, FiFileText, FiCpu } from "react-icons/fi";
 import { useLangPrefix } from "../assets/Components/useLangPrefix.js";
+import FlipCard from "../assets/Components/FlipCard.jsx";
 import Seo from "../assets/Components/Seo.jsx";
 import JsonLd from "../assets/Components/JsonLd.jsx";
+import { AI_PRICES } from "./aiPrices.js";
 import ServiceStyles from "./ServiceStyles.jsx";
 
 // Abonnement: bedragen zijn cijfers, de teksten komen uit de vertaalbestanden.
@@ -34,7 +36,7 @@ export default function Pricing() {
     const [mode, setMode] = useState("sub");
     useEffect(() => {
         const h = window.location.hash;
-        if (h === "#onderhoud" || h === "#tarieven") setMode("proj");
+        if (h === "#tarieven") setMode("proj");
     }, []);
     const pick = (m) => {
         setMode(m);
@@ -45,6 +47,18 @@ export default function Pricing() {
         k,
         values: t(`pricingCompare.${k}.values`, { returnObjects: true }),
     }));
+
+    // Eerste drie regels op de voorkant, de rest op de achterkant
+    const rows = (values, from, to) => (
+        <dl className="cmp-rows">
+            {Array.isArray(labels) && labels.slice(from, to).map((l, i) => (
+                <div key={l} className="cmp-row">
+                    <dt>{l}</dt>
+                    <dd>{Array.isArray(values) ? values[from + i] : ""}</dd>
+                </div>
+            ))}
+        </dl>
+    );
 
     const offerSchema = {
         "@context": "https://schema.org",
@@ -109,22 +123,20 @@ export default function Pricing() {
                     </div>
                     <div className="cmp-grid">
                         {cmp.map(({ k, values }) => (
-                            <article key={k} className={`cmp-card cmp-card--${k}`}>
-                                <p className="cmp-name">{t(`pricingCompare.${k}.name`)}</p>
-                                <p className="cmp-tag">{t(`pricingCompare.${k}.tag`)}</p>
-                                <dl className="cmp-rows">
-                                    {Array.isArray(labels) && labels.map((l, i) => (
-                                        <div key={l} className="cmp-row">
-                                            <dt>{l}</dt>
-                                            <dd>{Array.isArray(values) ? values[i] : ""}</dd>
-                                        </div>
-                                    ))}
-                                </dl>
-                                <button type="button" className="btn sub-btn" onClick={() => pick(k)}>
-                                    <span>{t(`pricingCompare.${k}.cta`)}</span>
-                                    <FiArrowRight className="sub-btn-arrow" aria-hidden="true"/>
-                                </button>
-                            </article>
+                            <FlipCard
+                                key={k}
+                                className="cmp-card"
+                                front={<>
+                                    <p className="cmp-name">{t(`pricingCompare.${k}.name`)}</p>
+                                    <p className="cmp-tag">{t(`pricingCompare.${k}.tag`)}</p>
+                                    {rows(values, 0, 3)}
+                                    <button type="button" className="btn sub-btn" onClick={() => pick(k)}>
+                                        <span>{t(`pricingCompare.${k}.cta`)}</span>
+                                        <FiArrowRight className="sub-btn-arrow" aria-hidden="true"/>
+                                    </button>
+                                </>}
+                                back={rows(values, 3)}
+                            />
                         ))}
                     </div>
                 </div>
@@ -244,6 +256,19 @@ export default function Pricing() {
                         })}
                     </div>
 
+                    <div className="price-extras">
+                        <p><strong>{t("pricing.alwaysTitle")}</strong> {t("pricing.always")}</p>
+                        <p><strong>{t("pricing.extrasTitle")}</strong> {t("pricing.extras")}</p>
+                    </div>
+                </div>
+            </section>
+
+
+            </div>
+
+            {/* Voor elke site, los van de keuze hierboven */}
+            <section className="section care-section">
+                <div className="container">
                     {/* Onderhoud: terugkerend abonnement */}
                     <div className="care" id="onderhoud">
                         <div className="care-intro">
@@ -251,6 +276,7 @@ export default function Pricing() {
                             <p className="eyebrow">{t("care.label")}</p>
                             <h3 className="care-title">{t("care.title")}</h3>
                             <p className="care-text">{t("care.intro")}</p>
+                            <p className="care-text care-host"><strong>{t("care.hostTitle")}</strong> {t("care.host")}</p>
                             <p className="care-terms">{t("care.terms")}</p>
                         </div>
                         <div className="care-plans">
@@ -281,15 +307,39 @@ export default function Pricing() {
                         </div>
                     </div>
 
-                    <div className="price-extras">
-                        <p><strong>{t("pricing.alwaysTitle")}</strong> {t("pricing.always")}</p>
-                        <p><strong>{t("pricing.extrasTitle")}</strong> {t("pricing.extras")}</p>
+                    {/* AI als extra, met of zonder onderhoud */}
+                    <div className="care" id="ai">
+                        <div className="care-intro">
+                            <span className="care-icon"><FiCpu aria-hidden="true"/></span>
+                            <h3 className="care-title">{t("care.ai.title")}</h3>
+                            <p className="care-text">{t("care.ai.intro")}</p>
+                            <p className="care-terms">{t("care.ai.setup", { price: euro(AI_PRICES.setup) })}</p>
+                            <p className="care-terms">{t("care.terms")}</p>
+                        </div>
+                        <div className="care-plans">
+                            {["care", "only"].map((k) => (
+                                <article key={k} className="care-plan">
+                                    <h4 className="care-plan-name">{t(`care.ai.plans.${k}.name`)}</h4>
+                                    <p className="price-amount">
+                                        <strong>{euro(AI_PRICES[k])}</strong>
+                                        <span className="price-vat">{t("care.perMonth")}</span>
+                                    </p>
+                                    <p className="care-hours">{t(`care.ai.plans.${k}.hours`)}</p>
+                                    <ul className="price-list">
+                                        {t(`care.ai.plans.${k}.items`, { returnObjects: true }).map((it) => (
+                                            <li key={it}><FiCheck aria-hidden="true"/>{it}</li>
+                                        ))}
+                                    </ul>
+                                    <a href={`${prefix}/#contact`} className="btn sub-btn">
+                                        <span>{t("care.ai.cta")}</span>
+                                        <FiArrowRight className="sub-btn-arrow" aria-hidden="true"/>
+                                    </a>
+                                </article>
+                            ))}
+                        </div>
                     </div>
                 </div>
             </section>
-
-
-            </div>
 
             <ServiceStyles />
         </>

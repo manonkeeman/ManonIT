@@ -30,7 +30,7 @@
       }
     },
     "services": "Leistungen",
-    "cta": "Kostenloses Gespräch",
+    "cta": "Kostenloser Scan",
     "pricing": "Preise",
     "faq": "FAQ",
     "how": "Ablauf",
@@ -49,7 +49,7 @@
     "journal": "Journal",
     "available": "Verfügbar für neue Projekte",
     "ctaWork": "Meine Arbeiten",
-    "ctaContact": "Kostenloses Gespräch buchen",
+    "ctaContact": "Kostenlosen Scan anfragen",
     "points": [
       "Design, Entwicklung und Texte von derselben Person",
       "Schnell, mobilfreundlich und auffindbar",
@@ -118,25 +118,27 @@
     "form": {
       "name": "Name",
       "email": "E-Mail",
-      "message": "Nachricht",
+      "message": "Welche Arbeit machst du jede Woche aufs Neue?",
       "namePlaceholder": "Dein Name",
       "emailPlaceholder": "deine@email.de",
-      "messagePlaceholder": "Erzähl mir, woran du arbeitest...",
-      "send": "Senden",
+      "messagePlaceholder": "Zum Beispiel: immer dieselben Fragen beantworten",
+      "send": "Scan anfragen",
       "sending": "Senden...",
-      "success": "Danke! Ich melde mich bald.",
-      "error": "Etwas ist schiefgelaufen. Bitte versuche es erneut."
+      "success": "Danke! Du bekommst den Scan innerhalb von fünf Werktagen.",
+      "error": "Etwas ist schiefgelaufen. Bitte versuche es erneut.",
+      "website": "Website (falls vorhanden)",
+      "websitePlaceholder": "deineseite.de"
     },
     "title": "Lernen wir uns kennen",
     "personRole": "Webentwicklerin & Designerin · ManonIT",
     "points": [
       "Design, Text und Technik aus einer Hand",
       "Zwanzig Jahre Erfahrung als Designerin, ergänzt durch Schreiben und Programmieren",
-      "Ein unverbindliches Kennenlerngespräch von 30 Minuten, danach ein Angebot mit vorab festgelegten Kosten"
+      "Erst ein kostenloser Scan, dann ein Angebot mit vorab festgelegten Kosten"
     ],
     "whatsapp": "WhatsApp senden",
-    "formTitle": "Nachricht senden",
-    "formSub": "Erzähl kurz, was du brauchst. Ich antworte innerhalb eines Werktags.",
+    "formTitle": "Kostenlosen Scan anfragen",
+    "formSub": "Innerhalb von fünf Werktagen bekommst du eine Seite: drei Verbesserungen für deine Website und eine Aufgabe, die KI übernehmen kann. Danach ein Gespräch von 20 Minuten, wenn du möchtest. Höchstens vier Scans pro Monat.",
     "onLocation": "Ich komme zu dir vor Ort",
     "follow": "Folge meiner Arbeit und meinen Geschichten:"
   },
@@ -152,7 +154,7 @@
   "footer": {
     "rights": "Alle Rechte vorbehalten | Code & Content - Manon Keeman",
     "ctaTitle": "Bereit für eine Website, die funktioniert?",
-    "ctaSub": "Buche ein kostenloses 30-Minuten-Gespräch. Unverbindlich.",
+    "ctaSub": "Innerhalb von fünf Werktagen: drei Verbesserungen für deine Website und eine Aufgabe, die KI übernehmen kann.",
     "navHeading": "Navigation",
     "tagline": "Ich löse technische Probleme und baue die passende Website dazu."
   },
@@ -169,7 +171,12 @@
     },
     "projects": {
       "frontend": {
-        "desc": "Webdesign für die Villa Vredestein, eine historische Villa in Driebergen: Geschichte, Aufenthalt und Kontakt, in sechs Sprachen."
+        "desc": "Webdesign für die Villa Vredestein, eine historische Villa in Driebergen: Geschichte, Aufenthalt und Kontakt, in sechs Sprachen.",
+        "result": {
+          "value": "+51 %",
+          "label": "häufiger in Google gezeigt",
+          "source": "Von 249 auf 377 Impressionen: 1. bis 26. Dezember 2026, verglichen mit denselben Tagen im November. Quelle: Google Search Console."
+        }
       },
       "acupuncture": {
         "desc": "WordPress-Website mit ruhiger Ästhetik und klaren Informationen für Klienten."
@@ -178,7 +185,12 @@
         "desc": "Dashboard für Vermieter von Studentenzimmern: Zahlungen, Verträge, Reinigungsplan und Hausordnung an einem Ort."
       },
       "bigthree": {
-        "desc": "Website-Konzept für eine Garage für amerikanische Autos. Dunkles Thema mit amerikanischem Charakter."
+        "desc": "Website für eine Werkstatt für amerikanische Autos in Nunspeet, benannt nach GM, Ford und Chrysler. Mit CMS, SEO und in drei Sprachen, in einem markanten dunklen Design.",
+        "result": {
+          "value": "+17 %",
+          "label": "mehr Klicks über Google",
+          "source": "Von 109 auf 127 Klicks: 1. bis 25. Dezember 2026, verglichen mit denselben Tagen im November. Quelle: Google Search Console."
+        }
       },
       "marieboddaert": {
         "desc": "Autorinnenwebsite in HTML/CSS mit literarischer Typografie und individuellem Webdesign. Live auf Netlify, SEO-optimiert und mit CMS damit Marie eigene Inhalte verwaltet."
@@ -217,8 +229,8 @@
   },
   "seo": {
     "home": {
-      "title": "Manon Keeman | Full Stack Entwicklerin",
-      "description": "Portfolio von Manon Keeman — Full Stack Entwicklerin, Systemdenkerin, Designerin & Geschichtenerzählerin. React, Spring Boot, UX-Design. Verfügbar für Projekte."
+      "title": "Website erstellen lassen und KI für die Arbeit dahinter | ManonIT",
+      "description": "Ich baue deine Website und nehme dir die Arbeit dahinter ab. Für Vermietung, Unterkünfte und andere Unternehmen. Jetzt den kostenlosen Scan anfragen."
     },
     "about": {
       "title": "Über mich | Manon Keeman | Full Stack Entwicklerin",
@@ -305,8 +317,8 @@
       "description": "Antworten zu Kosten, Laufzeit, Domain, Texten, Hosting, Auffindbarkeit und Mehrsprachigkeit bei ManonIT."
     },
     "how": {
-      "title": "Ablauf | 8 Schritte vom ersten Gespräch zur Website | ManonIT",
-      "description": "So funktioniert es: 8 Schritte vom ersten Gespräch zur Website, mit kostenloser Skizze, zwei Korrekturrunden und 24 Monaten Wartung."
+      "title": "Ablauf | 7 Schritte vom Scan zur Website | ManonIT",
+      "description": "So funktioniert es: 7 Schritte vom kostenlosen Scan zur Website, mit Festpreis vorab, zwei Korrekturrunden und Wartung."
     },
     "portfolioPage": {
       "title": "Portfolio | Websites und Apps von ManonIT",
@@ -537,6 +549,7 @@
           "Änderungen an Texten, Fotos und Seiten",
           "Updates und Sicherheit aktuell halten",
           "Backups deiner Website",
+          "Domain- und Hostingverwaltung, auf deinen Namen",
           "Monitoring: Ich merke, wenn deine Website offline ist",
           "Monatlicher Check von Geschwindigkeit und SEO",
           "Antwort innerhalb von 1 Werktag"
@@ -547,6 +560,7 @@
         "hours": "4 Stunden Arbeit pro Monat inklusive",
         "items": [
           "Alles aus Wartung Basis",
+          "Verbesserungsliste vom KI-Assistenten, von mir geprüft und in deinen Stunden erledigt",
           "SEO: Keywords, Inhalte und Seiten verbessern",
           "GEO: sichtbar in ChatGPT, Claude, Perplexity und Google-KI-Übersichten",
           "Monatlicher Bericht mit Besuchern und Ergebnissen",
@@ -555,7 +569,35 @@
         ]
       }
     },
-    "terms": "Mindestens 3 Monate, danach monatlich kündbar."
+    "terms": "Mindestens 3 Monate, danach monatlich kündbar.",
+    "hostTitle": "Domain und Hosting.",
+    "host": "Beides läuft auf deinen Namen. Ich verwalte die Einstellungen und die sichere Verbindung und behalte die Verlängerung im Blick. Die Kosten zahlst du direkt an den Anbieter: Domain ca. €12 bis 15 pro Jahr, Hosting ca. €8 bis 15 pro Monat.",
+    "ai": {
+      "title": "KI, die dir Arbeit abnimmt",
+      "intro": "Ein Assistent auf deiner Website, eine vorbereitete Antwort auf jede Anfrage oder Hilfe beim Übersetzen. Du beginnst mit einer Aufgabe. Bringt KI dir nichts, sage ich das schon beim Scan.",
+      "setup": "Einrichtung ab {{price}} einmalig, zzgl. MwSt.",
+      "cta": "Kostenlosen Scan anfragen",
+      "plans": {
+        "care": {
+          "name": "KI neben deiner Wartung",
+          "hours": "1 Stunde Arbeit pro Monat inklusive",
+          "items": [
+            "Für Kunden mit Wartung Basis oder Wachstum",
+            "Ich prüfe die Antworten und halte sie aktuell",
+            "Die KI-Software zahlst du selbst, an den Anbieter"
+          ]
+        },
+        "only": {
+          "name": "Nur KI",
+          "hours": "2 Stunden Arbeit pro Monat inklusive",
+          "items": [
+            "Auch wenn jemand anders deine Website betreut",
+            "Ich prüfe die Antworten und halte sie aktuell",
+            "Die KI-Software zahlst du selbst, an den Anbieter"
+          ]
+        }
+      }
+    }
   },
   "subscription": {
     "label": "Abo",
@@ -565,7 +607,7 @@
     "perMonth": "pro Monat, zzgl. MwSt.",
     "setup": "einmalige Startgebühr, zzgl. MwSt.",
     "total": "Gesamt über 24 Monate: {{total}} zzgl. MwSt.",
-    "cta": "30 Minuten Kennenlerngespräch planen",
+    "cta": "Kostenlosen Scan anfragen",
     "noOtherTitle": "Hosting und Domain.",
     "noOther": "Die Hosting-Kosten (etwa 8 bis 15 € pro Monat) und die Domain (etwa 12 bis 15 € pro Jahr) zahlt der Kunde selbst, direkt beim Anbieter. Das gilt für ein Abo und für ein Projekt. Beim Abo sind Wartung, Backups und Sicherheitsupdates im Monatspreis enthalten.",
     "plans": {
@@ -609,8 +651,8 @@
       "Eine kleine Änderung ist ein Text oder Bild ersetzen, höchstens 15 Minuten. Nicht ansparbar. Größere Arbeiten bekommen vorab einen Festpreis.",
       "Ihre Domain läuft immer auf Ihren Namen."
     ],
-    "sketchTitle": "Erst sehen, dann entscheiden",
-    "sketch": "Nach dem Kennenlerngespräch erstelle ich kostenlos eine Skizze Ihrer Startseite: wie Ihre Website aussehen könnte. Sie sehen, was Sie bekommen, bevor Sie etwas entscheiden, und binden sich an nichts.",
+    "sketchTitle": "Erst ein Scan, dann ein Plan.",
+    "sketch": "Ich schaue mir die Website und die wiederkehrende Arbeit an. Innerhalb von fünf Werktagen gibt es drei Verbesserungen und eine Aufgabe, die KI übernehmen kann. Danach ein Gespräch von 20 Minuten, falls gewünscht. Ich mache höchstens vier Scans pro Monat.",
     "more": "Brauchen Sie mehr, etwa eine Web-App mit Login und Datenbank (wie CasaCrew), einen Webshop oder eine komplett maßgeschneiderte Lösung? Siehe die Projektpreise unten."
   },
   "faq": {
@@ -701,6 +743,10 @@
             "a": "Ja. Ihre Domain läuft immer auf Ihren Namen."
           },
           {
+            "q": "Verwaltet ManonIT auch Domain und Hosting?",
+            "a": "Ja, das ist in beiden Wartungsabos enthalten. Domain und Hosting laufen auf den Namen des Kunden bei einem professionellen Anbieter. ManonIT verwaltet die Einstellungen, behält die Verlängerung im Blick und betreibt keine eigenen Server."
+          },
+          {
             "q": "Kann ich meine bestehende Domain verwenden?",
             "a": "Ja. Die Domain wird mit einem Transfercode (Auth-Code) des bisherigen Anbieters umgezogen und bleibt auf den Namen des Kunden registriert."
           },
@@ -780,30 +826,25 @@
   "faqPage": {
     "intro": "Antworten zu Kosten, Laufzeit, Technik und Zusammenarbeit. Frage nicht dabei? Gern Kontakt aufnehmen."
   },
-  "homePricing": {
-    "title": "Eine Website ab {{price}} pro Monat",
-    "text": "Ein Abo mit Start, Wachstum oder Marke wählen oder ein Projekt zum Festpreis bauen lassen. Beim Abo sind Wartung, Backups und Sicherheit inklusive. Hosting und Domain zahlt der Kunde selbst.",
-    "cta": "Preise ansehen"
-  },
   "howPage": {
     "eyebrow": "Ablauf",
     "title": "Von der ersten Idee zur Website, die funktioniert",
-    "intro": "Ich kümmere mich um Design, Texte und Technik. Nötig sind nur eine Idee und ein Gespräch.",
+    "intro": "Ich kümmere mich um Design, Texte und Technik. Es beginnt mit einem kostenlosen Scan.",
     "who": {
       "me": "Ich",
       "together": "Gemeinsam",
       "client": "Kunde"
     },
     "step": "Schritt",
-    "expand": "Alle öffnen",
-    "collapse": "Alle schließen",
+    "expand": "Alle umdrehen",
+    "collapse": "Alle zurückdrehen",
     "endTitle": "Bereit für den Start?",
-    "endText": "Schritt 1 kostet nichts: ein Gespräch von 30 Minuten, unverbindlich.",
+    "endText": "Schritt 1 kostet nichts: ein kostenloser Scan, unverbindlich.",
     "steps": [
       {
-        "title": "Kennenlernen",
-        "text": "Ein kostenloses Gespräch von 30 Minuten. Ich höre zuerst zu, dann denke ich mit.",
-        "detail": "Telefon, WhatsApp oder Mail: was besser passt."
+        "title": "Kostenloser Scan",
+        "text": "Ich schaue mir die Website und die wiederkehrende Arbeit an. Innerhalb von fünf Werktagen gibt es drei Verbesserungen und eine Aufgabe, die KI übernehmen kann.",
+        "detail": "Danach ein Gespräch von 20 Minuten, falls gewünscht. Ich mache höchstens vier Scans pro Monat."
       },
       {
         "title": "Basis liefern",
@@ -816,13 +857,8 @@
         "detail": "So passt das Design zum Menschen dahinter, nicht zu einer Vorlage."
       },
       {
-        "title": "Kostenlose Skizze",
-        "text": "Ein erster Entwurf der Startseite, unverbindlich. Erst sehen, dann wählen.",
-        "detail": "Passt er nicht, endet es hier, ohne Kosten."
-      },
-      {
         "title": "Zusage",
-        "text": "Gefällt die Skizze, folgt ein Angebot mit Festpreis oder festem Monatsbetrag.",
+        "text": "Es folgt ein Angebot mit Festpreis oder festem Monatsbetrag. Nach der Zusage lege ich los.",
         "detail": "Beim Abonnement: einmalige Einrichtung (295 €, 495 € oder 795 €), danach der Monatsbetrag."
       },
       {
@@ -843,12 +879,12 @@
     ],
     "facts": [
       {
-        "v": "30'",
-        "l": "kostenloses Kennenlernen"
+        "v": "€0",
+        "l": "kostenloser Scan"
       },
       {
-        "v": "0 €",
-        "l": "Skizze der Startseite"
+        "v": "4",
+        "l": "Scans pro Monat, höchstens"
       },
       {
         "v": "2×",
@@ -1020,5 +1056,303 @@
       "text": "A published house biography about Villa Vredestein: the history of one house and the people who lived there, written and designed by me.",
       "alt": "Cover of the book 147 Hoofdstraat"
     }
+  },
+  "home": {
+    "line1": "Ich baue deine Website",
+    "line2": "und nehme dir die Arbeit dahinter ab.",
+    "sub": "Für Vermietung, Unterkünfte und andere Unternehmen. Design, Code und Texte aus einer Hand, mit KI für die Arbeit, die immer wiederkommt.",
+    "workA": "Ein Blick auf",
+    "workB": "aktuelle Projekte.",
+    "workSub": "Projekt wählen und sehen, was drinsteckt.",
+    "allWork": "Alle Projekte ansehen",
+    "reviewsTitle": "Echte Kunden, eigene Worte.",
+    "stepsTitle": "Erst ein Scan, dann ein Plan.",
+    "allSteps": "Alle Schritte ansehen",
+    "barLabel": "Auf dieser Seite",
+    "quotes": {
+      "saskia": "Professionell, entschlossen und mitdenkend! Eine echte Erfrischung.",
+      "villa": "Plötzlich musste ich keine Excel-Tabelle mehr verfluchen.",
+      "marie": "Manon, danke fürs Zuhören, fürs Bauen…"
+    },
+    "steps": [
+      [
+        "Kostenloser Scan",
+        "Ich schaue mir deine Website und die wiederkehrende Arbeit an. Du bekommst drei Verbesserungen und eine Aufgabe, die KI übernehmen kann.",
+        "Innerhalb von fünf Werktagen"
+      ],
+      [
+        "Angebot",
+        "Ein Plan mit Festpreis, damit du vorher weißt, woran du bist.",
+        "Erst danach entscheidest du"
+      ],
+      [
+        "Bauen",
+        "Zuerst die Startseite, dann der Rest. Du schaust unterwegs mit.",
+        "Zwei Korrekturrunden inklusive"
+      ]
+    ],
+    "ai": {
+      "nav": "KI",
+      "a": "KI, die die",
+      "b": "langweilige Arbeit macht.",
+      "sub": "Ein Extra zu deiner Website, wenn es dir etwas bringt. Wähle ein Beispiel und probiere es aus.",
+      "example": "Beispiel",
+      "cta": "Welche Aufgabe kann KI dir abnehmen?",
+      "items": [
+        [
+          "Assistent auf deiner Website",
+          "Beantwortet Fragen aus deinen eigenen Texten."
+        ],
+        [
+          "Hilfe bei Anfragen",
+          "Bereitet eine Antwort vor. Du liest sie und verschickst sie."
+        ],
+        [
+          "Übersetzungshilfe",
+          "Übersetzt deine Website in weitere Sprachen. Ich prüfe das Ergebnis."
+        ]
+      ],
+      "bot": "Hallo, ich bin ein KI-Assistent. Was möchtest du wissen?",
+      "q1": "Habt ihr am Montag geöffnet?",
+      "a1": "Nein, montags haben wir geschlossen. Ab Dienstag um 9 Uhr bist du willkommen.",
+      "q2": "Kann ich mit zehn Leuten kommen?",
+      "a2": "Das geht. Ich gebe deine Frage weiter, du bekommst die Bestätigung per E-Mail.",
+      "ask": "Wähle eine Frage",
+      "mail": "Neue Anfrage",
+      "mailText": "Hallo, ich suche jemanden für einen Zaun von etwa 12 Metern. Geht das im März?",
+      "draftBtn": "Antwort vorbereiten",
+      "draft": "Entwurf",
+      "draftText": "Danke für deine Anfrage. März geht. Kannst du zwei Fotos von der Stelle schicken? Dann berechne ich einen Preis für 12 Meter.",
+      "sendBtn": "Lesen und senden",
+      "sent": "Gesendet, nachdem du es gelesen hast",
+      "pick": "Wähle eine Sprache",
+      "setup": "Einrichtung, zzgl. MwSt.",
+      "month": "pro Monat, zzgl. MwSt.",
+      "note": "Zwei Stunden Arbeit pro Monat inklusive. Die KI-Software bezahlst du selbst, direkt beim Anbieter.",
+      "withCare": "Hast du schon Wartung bei mir? Dann kostet es {{price}} pro Monat, mit einer Stunde Arbeit."
+    },
+    "priceTitle": "Vorher wissen, was es kostet.",
+    "scanMax": "Höchstens vier Scans pro Monat",
+    "googleCount_one": "{{count}} Bewertung auf Google",
+    "googleCount_other": "{{count}} Bewertungen auf Google",
+    "viaGoogle": "über Google",
+    "orbit": {
+      "you": "Du",
+      "title": "Du machst deine Arbeit, der Rest läuft mit.",
+      "sub": "Vier Dinge, die jetzt Zeit kosten. Wähle eins und sieh, was ich übernehme.",
+      "items": [
+        [
+          "Website",
+          "Eine Website, die aktuell bleibt",
+          "Ich halte deine Website schnell, sicher und aktuell. Du musst nicht daran denken."
+        ],
+        [
+          "Mail",
+          "Eine Antwort, die schon bereitliegt",
+          "KI schreibt einen Entwurf zu einer neuen Anfrage. Du liest ihn und schickst ihn ab."
+        ],
+        [
+          "Follow-up",
+          "Kein Kunde bleibt liegen",
+          "Zu jeder Anfrage siehst du den nächsten Schritt: Angebot, Anruf oder Erinnerung."
+        ],
+        [
+          "Sichtbarkeit",
+          "Gefunden ohne Werbung",
+          "Gute Texte und Technik, damit Kunden dich in Google und in KI-Suchen finden."
+        ]
+      ]
+    },
+    "better": {
+      "title": "KI findet, was besser geht. Ich prüfe alles.",
+      "sub": "Ein KI-Assistent geht jeden Monat deine Website durch. Nichts geht online, bevor ich es geprüft habe.",
+      "items": [
+        [
+          "KI sucht",
+          "Langsame Seiten, schwache Titel, defekte Links und offene Updates kommen auf eine Liste."
+        ],
+        [
+          "Ich prüfe und löse",
+          "Kleine Punkte erledige ich innerhalb deiner Wartungsstunden."
+        ],
+        [
+          "Du entscheidest",
+          "Größere Änderungen gibt es erst nach deiner Zusage."
+        ]
+      ],
+      "link": "Wartung ansehen",
+      "listTitle": "Verbesserungsliste",
+      "list": [
+        "Fotos verkleinert",
+        "Titel der Startseite geschärft",
+        "Updates und Backup erledigt",
+        "Formular getestet",
+        "Neue Frage in der FAQ ergänzt"
+      ],
+      "by": "Geprüft von Manon",
+      "incl": "In deiner Wartung enthalten, ohne Aufpreis."
+    },
+    "proof": {
+      "title": "Gemessen, nicht versprochen.",
+      "before": "Vorher",
+      "after": "Nachher",
+      "items": [
+        [
+          "Wartezeit auf dem Handy",
+          "Villa Vredestein, nach einer Wartungsrunde."
+        ],
+        [
+          "Technik für Google",
+          "SEO-Wert von 100, bei beiden Websites."
+        ],
+        [
+          "Tempo",
+          "Desktop-Wert, bei beiden Websites."
+        ],
+        [
+          "Online",
+          "Der niedrigere Wert der beiden Websites im Dezember. Die andere erreichte 100 %."
+        ]
+      ],
+      "note": "Gemessen im Dezember 2026 auf villavredestein.com und thebigthree.nl, mit Google PageSpeed, Lighthouse und UptimeRobot. SEO und Tempo sind Werte von 0 bis 100."
+    },
+    "desk": {
+      "title": "Mehr als eine Website: Du behältst die Kontrolle.",
+      "sub": "Du änderst, was du willst, und siehst, was passiert. Um die Technik kümmere ich mich.",
+      "items": [
+        [
+          "Selbst anpassen",
+          "Texte, Fotos und Blog änderst du selbst, ohne Code. Bei jeder Website mit CMS."
+        ],
+        [
+          "Anfragen direkt in deiner Mail",
+          "Jedes Formular kommt sofort bei dir an. Ein eigener Kundenbereich geht auch, als Maßarbeit."
+        ],
+        [
+          "Jeden Monat ein Bericht",
+          "Besucher, Klicks über Google und was ich gemacht habe. Bei Wartung & Wachstum."
+        ],
+        [
+          "Domain und Hosting geregelt",
+          "Alles läuft auf deinen Namen. Ich behalte Einstellungen und Verlängerung im Blick."
+        ]
+      ],
+      "link": "Was kostet die Wartung?",
+      "field": "Titel deiner Startseite",
+      "value": "Willkommen in unserer Werkstatt",
+      "hint": "Probier es aus: Tippe deinen eigenen Titel.",
+      "inbox": "Neue Anfragen",
+      "mails": [
+        [
+          "Termin am Freitag",
+          "Neu"
+        ],
+        [
+          "Frage zu einem Angebot",
+          "Neu"
+        ],
+        [
+          "Habt ihr samstags geöffnet?",
+          "Beantwortet"
+        ]
+      ],
+      "report": "Monatsbericht",
+      "rows": [
+        [
+          "Besucher",
+          "412"
+        ],
+        [
+          "Klicks über Google",
+          "138"
+        ],
+        [
+          "Punkte verbessert",
+          "5"
+        ]
+      ],
+      "domain": "deinefirma.de",
+      "checks": [
+        [
+          "Inhaber",
+          "Du"
+        ],
+        [
+          "Verlängerung",
+          "Geprüft"
+        ],
+        [
+          "Sichere Verbindung",
+          "Aktiv"
+        ],
+        [
+          "Backup",
+          "Erstellt"
+        ]
+      ]
+    },
+    "show": {
+      "pause": "Bild anhalten",
+      "play": "Bild abspielen",
+      "measured": "Gemessen im Dezember 2026",
+      "scores": [
+        "Tempo",
+        "SEO",
+        "Barrierefreiheit",
+        "Online"
+      ],
+      "specs": {
+        "bigthree": [
+          [
+            "3 Sprachen",
+            "Niederländisch, Englisch und Deutsch"
+          ],
+          [
+            "Selbst verwaltet",
+            "die Werkstatt stellt Autos selbst online"
+          ],
+          [
+            "+17 %",
+            "mehr Klicks über Google in einem Monat"
+          ]
+        ],
+        "backend": [
+          [
+            "Zahlungen",
+            "mit automatischer Erinnerung"
+          ],
+          [
+            "Verträge",
+            "digital, pro Mieter"
+          ],
+          [
+            "Eigener Login",
+            "für Mieter und Vermieter"
+          ],
+          [
+            "Reinigung",
+            "ein Plan pro Wohnung"
+          ]
+        ],
+        "frontend": [
+          [
+            "6 Sprachen",
+            "jede mit eigener Webadresse"
+          ],
+          [
+            "−59 %",
+            "Wartezeit auf dem Handy"
+          ],
+          [
+            "+51 %",
+            "häufiger in Google gezeigt in einem Monat"
+          ]
+        ]
+      }
+    }
+  },
+  "flip": {
+    "more": "Umdrehen",
+    "back": "Zurückdrehen"
   }
 }

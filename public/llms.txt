@@ -19,7 +19,8 @@
 - Onderhoud Basis: €120 per maand (2 uur werk, updates, back-ups, monitoring).
 - Onderhoud & Groei: €240 per maand (4 uur werk, plus SEO en GEO, maandrapport).
 - Abonnementen: minimaal 3 maanden, daarna maandelijks opzegbaar. Losse uren: €65.
-- Altijd eerst een offerte met vaste prijs. Gratis kennismaking van 30 minuten.
+- Altijd eerst een offerte met vaste prijs. Eerst een gratis scan: binnen vijf werkdagen drie verbeterpunten en één klus die AI kan overnemen (maximaal vier per maand).
+- AI als extra: vanaf €950 inrichten en €149 per maand, inclusief twee uur werk per maand. De AI-software betaalt de klant zelf.
 
 ## Website-abonnement (excl. btw)
 
@@ -29,7 +30,6 @@
 - Onderhoud, back-ups en beveiligingsupdates zitten in de maandprijs. Hosting (circa €8 tot 15 per maand) en het domein (circa €12 tot 15 per jaar) betaalt de klant zelf, rechtstreeks aan de aanbieder, zowel bij een abonnement als bij een project. Het domein staat altijd op naam van de klant.
 - Looptijd 24 maanden. Daarna is de website van de klant en is het abonnement maandelijks opzegbaar. Eerder stoppen kan tegen afkoop van het resterende bouwdeel (circa €20 tot 30 per resterende maand).
 - Een kleine wijziging is tekst of beeld vervangen, maximaal 15 minuten, niet opspaarbaar. Groter werk krijgt vooraf een vaste prijs.
-- Na het kennismakingsgesprek volgt een gratis schets van de homepage.
 
 ## Teksten & Documentatie
 
@@ -48,7 +48,7 @@ Pagina: https://manonit.com/teksten-documentatie (ook in het Engels: https://man
 
 - [Home en diensten](https://manonit.com/)
 - [Tarieven en abonnementen](https://manonit.com/tarieven)
-- [Hoe het werkt: 8 stappen van gesprek tot live](https://manonit.com/werkwijze)
+- [Hoe het werkt: 7 stappen van gratis scan tot live](https://manonit.com/werkwijze)
 - [Teksten & Documentatie: webteksten, artikelen, procesdocumentatie, boeken](https://manonit.com/teksten-documentatie)
 - [Veelgestelde vragen](https://manonit.com/faq)
 - [Over Manon Keeman](https://manonit.com/about)

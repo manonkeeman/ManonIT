@@ -45,11 +45,9 @@ export default function Contact() {
 
     return (
         <div className="contact-wrap">
-            <div className="section-head">
-                <p className="eyebrow">{t('contact.label')}</p>
-                <h2>{t('contact.title')}</h2>
-                <p>{t('contact.intro')}</p>
-            </div>
+            {/* Tagline: blijft in elke taal Engels (brand guide) */}
+            <h2 lang="en">You dream it, <span className="hm-accent">I Manon it.</span></h2>
+            <p className="contact-intro">{t('contact.title')}. {t('contact.intro')}</p>
 
             <div className="contact-grid">
 
@@ -136,6 +134,19 @@ export default function Contact() {
                                 </div>
 
                                 <div className="form-row">
+                                    <label className="form-label" htmlFor="cf-website">{t('contact.form.website')}</label>
+                                    <input
+                                        id="cf-website"
+                                        type="text"
+                                        inputMode="url"
+                                        name="website"
+                                        className="form-input"
+                                        placeholder={t('contact.form.websitePlaceholder')}
+                                        autoComplete="url"
+                                    />
+                                </div>
+
+                                <div className="form-row">
                                     <label className="form-label" htmlFor="cf-message">{t('contact.form.message')}</label>
                                     <textarea
                                         id="cf-message"
@@ -166,7 +177,6 @@ export default function Contact() {
             <style>{`
         .contact-wrap{
           max-width:1160px; margin:0 auto;
-          padding: clamp(56px, 8vw, 96px) 20px;
         }
         .contact-grid{
           display:grid; grid-template-columns: .9fr 1.1fr; gap:24px;
@@ -217,7 +227,7 @@ export default function Contact() {
           border:1px solid var(--border);
           transition: background .2s ease, color .2s ease, border-color .2s ease;
         }
-        .contact-social-row a:hover{ background:var(--text); color:#fff !important; border-color:var(--text); }
+        .contact-social-row a:hover{ background:var(--text); color:var(--bg) !important; border-color:var(--text); }
 
         /* Formulierkaart */
         .contact-card{
@@ -232,10 +242,11 @@ export default function Contact() {
         .form-row{ display:flex; flex-direction:column; gap:6px; }
         .form-label{ font-size:.88rem; font-weight:600; color:var(--text); }
         .form-input{
-          background: var(--bg-alt);
-          border: 1px solid transparent;
+          background: #FBF6EE;
+          border: 1px solid #E8E0D0;
           border-radius: 12px;
-          color: var(--text);
+          color: #2A1010;
+          color-scheme: light;
           font-family: inherit;
           font-size: 1rem;
           padding: 12px 14px;
@@ -246,11 +257,10 @@ export default function Contact() {
           box-sizing: border-box;
         }
         .form-input:focus{
-          background: var(--card);
           border-color: var(--accent);
-          box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent);
+          box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 45%, transparent);
         }
-        .form-input::placeholder{ color: color-mix(in srgb, var(--text) 35%, transparent); }
+        .form-input::placeholder{ color: #8B4A2B; }
         .form-textarea{ min-height: 140px; }
         .form-submit{ width:100%; margin-top:4px; }
         .form-submit:disabled{ opacity:.65; cursor:not-allowed; }
@@ -260,15 +270,13 @@ export default function Contact() {
           border: 1px solid #1FA34A; color: var(--text);
           margin: 0;
         }
-        .form-error{ color: #B42318; font-size: .9rem; margin: 0; }
+        .form-error{ color: var(--accent-ink); font-size: .9rem; margin: 0; }
 
         @media (max-width: 920px){
           .contact-grid{ grid-template-columns:1fr; }
           .contact-card{ order:-1; }
         }
-        @media (max-width: 480px){
-          .contact-wrap{ padding: 48px 16px; }
-        }
+        .contact-intro{ margin:0 0 36px; color:var(--muted); font-size:1.1rem }
       `}</style>
         </div>
     );

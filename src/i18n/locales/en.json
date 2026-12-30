@@ -30,7 +30,7 @@
       }
     },
     "services": "Services",
-    "cta": "Free intro call",
+    "cta": "Free scan",
     "pricing": "Pricing",
     "faq": "FAQ",
     "how": "Process",
@@ -49,7 +49,7 @@
     "journal": "Journal",
     "available": "Available for new projects",
     "ctaWork": "View my work",
-    "ctaContact": "Book a free call",
+    "ctaContact": "Request the free scan",
     "points": [
       "Design, build and copy by the same person",
       "Fast, mobile-friendly and findable",
@@ -118,25 +118,27 @@
     "form": {
       "name": "Name",
       "email": "Email",
-      "message": "Message",
+      "message": "What work do you repeat every week?",
       "namePlaceholder": "Your name",
       "emailPlaceholder": "your@email.com",
-      "messagePlaceholder": "Tell me what you're working on...",
-      "send": "Send",
+      "messagePlaceholder": "For example: answering the same questions again and again",
+      "send": "Request the scan",
       "sending": "Sending...",
-      "success": "Thanks! I'll be in touch soon.",
-      "error": "Something went wrong. Please try again."
+      "success": "Thanks! You'll get your scan within five working days.",
+      "error": "Something went wrong. Please try again.",
+      "website": "Website (if you have one)",
+      "websitePlaceholder": "yoursite.com"
     },
     "title": "Let's get acquainted",
     "personRole": "Web developer & designer · ManonIT",
     "points": [
       "Design, copy and technology from one professional",
       "Twenty years of experience as a designer, plus writing and programming",
-      "A 30-minute introduction, without obligation, followed by a proposal with the costs fixed in advance"
+      "A free scan first, then a proposal with the costs fixed in advance"
     ],
     "whatsapp": "Send a WhatsApp",
-    "formTitle": "Send a message",
-    "formSub": "Briefly tell me what you need. I'll reply within one business day.",
+    "formTitle": "Request the free scan",
+    "formSub": "Within five working days you get one page: three improvements for your site and one job AI can take over. Followed by a 20-minute call, if you like. Four scans a month at most.",
     "onLocation": "I come to you, on location",
     "follow": "Follow my work and stories:"
   },
@@ -214,7 +216,7 @@
     "rights": "All rights reserved | Code & Content - Manon Keeman",
     "tagline": "I solve technical problems and build the website that goes with it.",
     "ctaTitle": "Ready for a website that works?",
-    "ctaSub": "Book a free 30-minute intro call. No obligation.",
+    "ctaSub": "Within five working days: three improvements for your site and one job AI can take over.",
     "navHeading": "Navigation"
   },
   "portfolio": {
@@ -230,7 +232,12 @@
     },
     "projects": {
       "frontend": {
-        "desc": "Web design for Villa Vredestein, a historic villa in Driebergen: history, stays and contact, in six languages."
+        "desc": "Web design for Villa Vredestein, a historic villa in Driebergen: history, stays and contact, in six languages.",
+        "result": {
+          "value": "+51%",
+          "label": "more often shown in Google",
+          "source": "From 249 to 377 impressions: 1 to 26 December 2026, compared with the same days in November. Source: Google Search Console."
+        }
       },
       "acupuncture": {
         "desc": "WordPress website with a calm aesthetic and clear information for clients."
@@ -242,7 +249,12 @@
         "desc": "Writer's website in HTML/CSS with literary typography and custom webdesign. Live on Netlify, SEO-optimised and equipped with a CMS so Marie manages her own content."
       },
       "bigthree": {
-        "desc": "Website for an American car garage in Nunspeet, named after GM, Ford and Chrysler. With a CMS, SEO and three languages, in a bold dark theme."
+        "desc": "Website for an American car garage in Nunspeet, named after GM, Ford and Chrysler. With a CMS, SEO and three languages, in a bold dark theme.",
+        "result": {
+          "value": "+17%",
+          "label": "more clicks from Google",
+          "source": "From 109 to 127 clicks: 1 to 25 December 2026, compared with the same days in November. Source: Google Search Console."
+        }
       },
       "casareille": {
         "desc": "A website on the smallest possible budget for renting out Casa Reille, a holiday home near Atri in Abruzzo, Italy. With the house, the surroundings, its own olive oil and the yearly olive picking holiday."
@@ -278,8 +290,8 @@
   },
   "seo": {
     "home": {
-      "title": "Website design from €39 a month | Web design & SEO | ManonIT",
-      "description": "Get a website built by one designer and developer. From €39 a month or as a project from €1,200. Fast, findable on Google and in AI."
+      "title": "Website design and AI for the work behind it | ManonIT",
+      "description": "I build your website and take the work behind it off your hands. For rentals, places to stay and other businesses. Request the free scan."
     },
     "about": {
       "title": "About me | Manon Keeman | Full Stack Developer",
@@ -366,8 +378,8 @@
       "description": "Answers about costs, term, domain, copy, hosting, findability and multilingual sites at ManonIT."
     },
     "how": {
-      "title": "Process | 8 steps from first call to live website | ManonIT",
-      "description": "How it works: 8 steps from first conversation to a live website, with a free homepage sketch, two rounds of revisions and 24 months of maintenance."
+      "title": "Process | 7 steps from scan to live website | ManonIT",
+      "description": "How it works: 7 steps from a free scan to a live website, with a fixed price up front, two rounds of revisions and maintenance."
     },
     "portfolioPage": {
       "title": "Portfolio | Websites and apps by ManonIT",
@@ -537,6 +549,7 @@
           "Changes to text, photos and pages",
           "Keeping updates and security current",
           "Backups of your website",
+          "Domain and hosting management, in your name",
           "Monitoring: I know when your site goes down",
           "Monthly speed and SEO check",
           "Reply within 1 business day"
@@ -547,6 +560,7 @@
         "hours": "4 hours of work per month included",
         "items": [
           "Everything in Maintenance Basic",
+          "Improvement list from the AI assistant, checked by me and fixed within your hours",
           "SEO: improving keywords, content and pages",
           "GEO: visible in ChatGPT, Claude, Perplexity and Google AI Overviews",
           "Monthly report with visitors and results",
@@ -555,7 +569,35 @@
         ]
       }
     },
-    "terms": "Minimum 3 months, then cancel monthly."
+    "terms": "Minimum 3 months, then cancel monthly.",
+    "hostTitle": "Domain and hosting.",
+    "host": "Both are in your name. I manage the settings and the secure connection, and keep an eye on renewal. You pay the provider directly: about €12 to 15 per year for the domain, about €8 to 15 per month for hosting.",
+    "ai": {
+      "title": "AI that takes work off your hands",
+      "intro": "An assistant on your site, a reply ready for each request, or help with translation. You start with one task. If AI won't help you, I'll say so at the scan.",
+      "setup": "Set-up from {{price}} one-off, excl. VAT",
+      "cta": "Request the free scan",
+      "plans": {
+        "care": {
+          "name": "AI alongside your maintenance",
+          "hours": "1 hour of work per month included",
+          "items": [
+            "For clients with Maintenance Basic or Growth",
+            "I check the answers and keep them up to date",
+            "You pay for the AI software yourself, to the supplier"
+          ]
+        },
+        "only": {
+          "name": "AI only",
+          "hours": "2 hours of work per month included",
+          "items": [
+            "Also if someone else manages your site",
+            "I check the answers and keep them up to date",
+            "You pay for the AI software yourself, to the supplier"
+          ]
+        }
+      }
+    }
   },
   "subscription": {
     "label": "Subscription",
@@ -565,7 +607,7 @@
     "perMonth": "per month, excl. VAT",
     "setup": "one-time setup, excl. VAT",
     "total": "Total over 24 months: {{total}} excl. VAT",
-    "cta": "Book a 30-minute intro call",
+    "cta": "Request the free scan",
     "noOtherTitle": "Hosting and domain.",
     "noOther": "The client pays the hosting costs (about €8 to 15 a month) and the domain (about €12 to 15 a year) directly to the provider. This applies to a subscription and to a project. With a subscription, maintenance, backups and security updates are included in the monthly price.",
     "plans": {
@@ -609,8 +651,8 @@
       "A small change means replacing text or an image, 15 minutes at most. It cannot be saved up. Bigger work gets a fixed price in advance.",
       "Your domain is always in your name."
     ],
-    "sketchTitle": "See first, then choose",
-    "sketch": "After the intro call I make a free sketch of your homepage: how your site could look. You see what you get before you decide anything, and you're not committed to anything.",
+    "sketchTitle": "First a scan, then a plan.",
+    "sketch": "I look at your site and the work that keeps coming back. Within five working days you get three improvements and one job AI can take over. Followed by a 20-minute call, if you like. I do four scans a month at most.",
     "more": "Need more, such as a web app with login and database (like CasaCrew), a web shop or fully custom work? See the project prices below."
   },
   "faq": {
@@ -701,6 +743,10 @@
             "a": "Yes. Your domain is always in your name."
           },
           {
+            "q": "Does ManonIT manage the domain and hosting too?",
+            "a": "Yes, it is part of both maintenance plans. Domain and hosting are in the client's name with a professional provider. ManonIT manages the settings and keeps an eye on renewal, and does not run its own servers."
+          },
+          {
             "q": "Can I use my existing domain?",
             "a": "Yes. The domain is moved using a transfer code (also called an auth code) from the current provider and stays in the client's name."
           },
@@ -780,30 +826,25 @@
   "faqPage": {
     "intro": "Answers about costs, term, technology and working together. Question not listed? Feel free to get in touch."
   },
-  "homePricing": {
-    "title": "A website from {{price}} a month",
-    "text": "Choose a subscription with Start, Growth or Brand, or have a fixed-price project built. With a subscription, maintenance, back-ups and security are included. The client pays hosting and domain.",
-    "cta": "View pricing"
-  },
   "howPage": {
     "eyebrow": "Process",
     "title": "From first idea to a website that works",
-    "intro": "I take care of design, copy and technology. All that's needed is an idea and a conversation.",
+    "intro": "I take care of design, copy and technology. It starts with a free scan.",
     "who": {
       "me": "Me",
       "together": "Together",
       "client": "Client"
     },
     "step": "Step",
-    "expand": "Open all",
-    "collapse": "Close all",
+    "expand": "Flip all",
+    "collapse": "Flip all back",
     "endTitle": "Ready to start?",
-    "endText": "Step 1 costs nothing: a 30-minute conversation, no strings attached.",
+    "endText": "Step 1 costs nothing: a free scan, no strings attached.",
     "steps": [
       {
-        "title": "Getting to know each other",
-        "text": "A free 30-minute conversation. I listen first, then I think along.",
-        "detail": "By phone, WhatsApp or email: whichever suits best."
+        "title": "Free scan",
+        "text": "I look at your site and the work that keeps coming back. Within five working days you get three improvements and one job AI can take over.",
+        "detail": "Followed by a 20-minute call, if you like. I do four scans a month at most."
       },
       {
         "title": "Supply the basics",
@@ -816,13 +857,8 @@
         "detail": "That way the design fits the maker, not a template."
       },
       {
-        "title": "Free sketch",
-        "text": "A first draft of the homepage, no obligation. See first, then choose.",
-        "detail": "If it doesn't fit, it ends here at no cost."
-      },
-      {
         "title": "Approval",
-        "text": "If the sketch fits, a proposal follows with a fixed price or a fixed monthly fee.",
+        "text": "You receive a proposal with a fixed price or a fixed monthly fee. If you agree, I start.",
         "detail": "With a subscription: one-off setup (€295, €495 or €795), then the monthly fee."
       },
       {
@@ -843,12 +879,12 @@
     ],
     "facts": [
       {
-        "v": "30'",
-        "l": "free introduction"
+        "v": "€0",
+        "l": "free scan"
       },
       {
-        "v": "€0",
-        "l": "homepage sketch"
+        "v": "4",
+        "l": "scans a month at most"
       },
       {
         "v": "2×",
@@ -1021,15 +1057,302 @@
       "alt": "Cover of the book 147 Hoofdstraat"
     }
   },
-  "cine": {
-    "eyebrow": "ManonIT · Web design & development",
-    "line1": "Most websites are read.",
-    "line2": "Mine are experienced.",
-    "sub": "Design, code and copy from one person, for entrepreneurs, makers and holiday rentals.",
-    "practice": "The practice",
-    "p1": "A page is something you look at.",
-    "p2": "A world is something you're inside of.",
-    "scroll": "Scroll",
-    "loading": "Loading"
+  "home": {
+    "line1": "I build your website",
+    "line2": "and take the work behind it off your hands.",
+    "sub": "For rentals, places to stay and other businesses. Design, code and copy from one person, with AI for the work that keeps coming back.",
+    "workA": "Take a look at",
+    "workB": "recent work.",
+    "workSub": "Pick a project and see what went into it.",
+    "allWork": "View all work",
+    "reviewsTitle": "Real clients, their own words.",
+    "stepsTitle": "First a scan, then a plan.",
+    "allSteps": "View all steps",
+    "barLabel": "On this page",
+    "quotes": {
+      "saskia": "Professional, decisive and collaborative! A breath of fresh air.",
+      "villa": "Suddenly I had no spreadsheet left to curse at.",
+      "marie": "Manon, thank you for listening, for building…"
+    },
+    "steps": [
+      [
+        "Free scan",
+        "I look at your site and the work that keeps coming back. You get three improvements and one job AI can take over.",
+        "Within five working days"
+      ],
+      [
+        "Proposal",
+        "A plan with a fixed price, so you know where you stand in advance.",
+        "Only then do you decide"
+      ],
+      [
+        "Build",
+        "The homepage first, then the rest. You follow along as it grows.",
+        "Two revision rounds included"
+      ]
+    ],
+    "ai": {
+      "nav": "AI",
+      "a": "AI that does the",
+      "b": "boring work.",
+      "sub": "An extra with your website, if it's useful to you. Pick an example and try it.",
+      "example": "Example",
+      "cta": "Which job could AI take off your hands?",
+      "items": [
+        [
+          "Assistant on your site",
+          "Answers visitors' questions from your own texts."
+        ],
+        [
+          "Help with enquiries",
+          "Prepares a reply. You read it and send it."
+        ],
+        [
+          "Translation help",
+          "Translates your site into more languages. I check the result."
+        ]
+      ],
+      "bot": "Hi, I'm an AI assistant. What would you like to know?",
+      "q1": "Are you open on Monday?",
+      "a1": "No, we're closed on Mondays. You're welcome from Tuesday at 9 am.",
+      "q2": "Can I bring ten people?",
+      "a2": "You can. I'll pass your question to a colleague, who will confirm by email.",
+      "ask": "Pick a question",
+      "mail": "New enquiry",
+      "mailText": "Hi, I'm looking for someone to build a fence of about 12 metres. Is March possible?",
+      "draftBtn": "Prepare a reply",
+      "draft": "Draft",
+      "draftText": "Thank you for your enquiry. March is possible. Could you send two photos of the spot? Then I'll price the 12 metres.",
+      "sendBtn": "Read and send",
+      "sent": "Sent, after you read it",
+      "pick": "Pick a language",
+      "setup": "setup, excl. VAT",
+      "month": "per month, excl. VAT",
+      "note": "Includes two hours of work a month. You pay for the AI software yourself, directly to the supplier.",
+      "withCare": "Already on a maintenance plan with me? Then it's {{price}} per month, with one hour of work."
+    },
+    "priceTitle": "Know the cost in advance.",
+    "scanMax": "Four scans a month at most",
+    "googleCount_one": "{{count}} review on Google",
+    "googleCount_other": "{{count}} reviews on Google",
+    "viaGoogle": "via Google",
+    "orbit": {
+      "you": "You",
+      "title": "You do your job, the rest keeps turning.",
+      "sub": "Four things that take up your time now. Pick one and see what I take over.",
+      "items": [
+        [
+          "Website",
+          "A site that keeps up",
+          "I keep your site fast, secure and up to date. You don't have to think about it."
+        ],
+        [
+          "Mail",
+          "A reply that is already waiting",
+          "AI drafts a reply to a new enquiry. You read it and send it."
+        ],
+        [
+          "Follow-up",
+          "No customer left waiting",
+          "For every enquiry you see the next step: send a quote, call or remind."
+        ],
+        [
+          "Visibility",
+          "Found without ads",
+          "Good copy and solid code, so customers find you in Google and in AI search."
+        ]
+      ]
+    },
+    "better": {
+      "title": "AI finds what can be better. I check everything.",
+      "sub": "An AI assistant goes through your site every month. Nothing goes live until I have checked it.",
+      "items": [
+        [
+          "AI searches",
+          "Slow pages, weak titles, broken links and pending updates end up on one list."
+        ],
+        [
+          "I check and fix",
+          "I handle small points within your maintenance hours."
+        ],
+        [
+          "You decide",
+          "Bigger changes only go ahead once you approve."
+        ]
+      ],
+      "link": "See maintenance plans",
+      "listTitle": "Improvement list",
+      "list": [
+        "Made photos lighter",
+        "Sharpened the homepage title",
+        "Ran updates and backup",
+        "Tested the form",
+        "Added a new question to the FAQ"
+      ],
+      "by": "Checked by Manon",
+      "incl": "Part of your maintenance, at no extra cost."
+    },
+    "proof": {
+      "title": "Measured, not promised.",
+      "before": "Before",
+      "after": "After",
+      "items": [
+        [
+          "Waiting time on mobile",
+          "Villa Vredestein, after one round of maintenance."
+        ],
+        [
+          "Technical SEO",
+          "An SEO score of 100, on both sites."
+        ],
+        [
+          "Speed",
+          "Desktop score, on both sites."
+        ],
+        [
+          "Online",
+          "The lower of the two sites in December. The other reached 100%."
+        ]
+      ],
+      "note": "Measured in December 2026 on villavredestein.com and thebigthree.nl, with Google PageSpeed, Lighthouse and UptimeRobot. SEO and speed are scores from 0 to 100."
+    },
+    "desk": {
+      "title": "More than a website: you stay in control.",
+      "sub": "You change what you like and see what happens. I look after the technical side.",
+      "items": [
+        [
+          "Edit it yourself",
+          "Change text, photos and blog posts yourself, without code. With every website with a CMS."
+        ],
+        [
+          "Requests straight to your inbox",
+          "Every form reaches you right away. A client portal of your own is possible too, as custom work."
+        ],
+        [
+          "A report every month",
+          "Visitors, clicks from Google and what I did. With Maintenance & Growth."
+        ],
+        [
+          "Domain and hosting taken care of",
+          "Everything is in your name. I keep an eye on settings and renewal."
+        ]
+      ],
+      "link": "What does maintenance cost?",
+      "field": "Title on your homepage",
+      "value": "Welcome to our workshop",
+      "hint": "Try it: type your own title.",
+      "inbox": "New requests",
+      "mails": [
+        [
+          "Appointment on Friday",
+          "New"
+        ],
+        [
+          "Question about a quote",
+          "New"
+        ],
+        [
+          "Are you open on Saturday?",
+          "Answered"
+        ]
+      ],
+      "report": "Monthly report",
+      "rows": [
+        [
+          "Visitors",
+          "412"
+        ],
+        [
+          "Clicks from Google",
+          "138"
+        ],
+        [
+          "Improvements made",
+          "5"
+        ]
+      ],
+      "domain": "yourbusiness.com",
+      "checks": [
+        [
+          "Owner",
+          "You"
+        ],
+        [
+          "Renewal",
+          "Checked"
+        ],
+        [
+          "Secure connection",
+          "Active"
+        ],
+        [
+          "Backup",
+          "Done"
+        ]
+      ]
+    },
+    "show": {
+      "pause": "Pause the animation",
+      "play": "Play the animation",
+      "measured": "Measured in December 2026",
+      "scores": [
+        "Speed",
+        "SEO",
+        "Accessibility",
+        "Online"
+      ],
+      "specs": {
+        "bigthree": [
+          [
+            "3 languages",
+            "Dutch, English and German"
+          ],
+          [
+            "Self-managed",
+            "the garage puts cars online itself"
+          ],
+          [
+            "+17%",
+            "more clicks from Google in a month"
+          ]
+        ],
+        "backend": [
+          [
+            "Payments",
+            "with automatic reminders"
+          ],
+          [
+            "Contracts",
+            "digital, per tenant"
+          ],
+          [
+            "Own login",
+            "for tenant and landlord"
+          ],
+          [
+            "Cleaning",
+            "a schedule per house"
+          ]
+        ],
+        "frontend": [
+          [
+            "6 languages",
+            "each with its own web address"
+          ],
+          [
+            "−59%",
+            "waiting time on mobile"
+          ],
+          [
+            "+51%",
+            "more often shown in Google in a month"
+          ]
+        ]
+      }
+    }
+  },
+  "flip": {
+    "more": "Flip card",
+    "back": "Flip back"
   }
 }

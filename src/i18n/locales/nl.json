@@ -30,7 +30,7 @@
       }
     },
     "services": "Diensten",
-    "cta": "Gratis gesprek",
+    "cta": "Gratis scan",
     "pricing": "Tarieven",
     "faq": "FAQ",
     "how": "Werkwijze",
@@ -49,7 +49,7 @@
     "journal": "Journal",
     "available": "Beschikbaar voor nieuwe opdrachten",
     "ctaWork": "Bekijk mijn werk",
-    "ctaContact": "Plan een gratis gesprek",
+    "ctaContact": "Vraag de gratis scan aan",
     "points": [
       "Ontwerp, bouw én teksten door dezelfde persoon",
       "Snel, mobielvriendelijk en vindbaar",
@@ -118,25 +118,27 @@
     "form": {
       "name": "Naam",
       "email": "E-mail",
-      "message": "Bericht",
+      "message": "Welk werk doe je elke week opnieuw?",
       "namePlaceholder": "Naam",
       "emailPlaceholder": "naam@email.nl",
-      "messagePlaceholder": "Vertel kort waar het om gaat...",
-      "send": "Versturen",
+      "messagePlaceholder": "Bijvoorbeeld: steeds dezelfde vragen beantwoorden",
+      "send": "Scan aanvragen",
       "sending": "Versturen...",
-      "success": "Bedankt! Ik neem zo snel mogelijk contact op.",
-      "error": "Er ging iets mis. Probeer het opnieuw."
+      "success": "Bedankt! Je krijgt de scan binnen vijf werkdagen.",
+      "error": "Er ging iets mis. Probeer het opnieuw.",
+      "website": "Website (als je die hebt)",
+      "websitePlaceholder": "jouwsite.nl"
     },
     "title": "Laten we kennismaken",
     "personRole": "Webdeveloper & designer · ManonIT",
     "points": [
       "Ontwerp, tekst en techniek bij één vakpersoon",
       "Twintig jaar ervaring als ontwerper, aangevuld met schrijven en programmeren",
-      "Kennismaking van 30 minuten, vrijblijvend, met een voorstel waarin de kosten vooraf vaststaan"
+      "Eerst een gratis scan, daarna een voorstel waarin de kosten vooraf vaststaan"
     ],
     "whatsapp": "Stuur een WhatsApp",
-    "formTitle": "Stuur een bericht",
-    "formSub": "Een korte omschrijving is genoeg. Reactie binnen één werkdag.",
+    "formTitle": "Vraag de gratis scan aan",
+    "formSub": "Binnen vijf werkdagen krijg je één pagina: drie verbeterpunten voor je site en één klus die AI kan overnemen. Daarna een gesprek van 20 minuten, als je dat wilt. Maximaal vier scans per maand.",
     "onLocation": "Ook op locatie mogelijk",
     "follow": "Volg mijn werk en verhalen:"
   },
@@ -214,7 +216,7 @@
     "rights": "Alle rechten voorbehouden | Code & Content - Manon Keeman",
     "tagline": "Ik los technische problemen op en bouw de website die daarbij hoort.",
     "ctaTitle": "Klaar voor een website die werkt?",
-    "ctaSub": "Plan een gratis kennismaking van 30 minuten. Vrijblijvend.",
+    "ctaSub": "Binnen vijf werkdagen drie verbeterpunten voor je site en één klus die AI kan overnemen.",
     "navHeading": "Navigatie"
   },
   "portfolio": {
@@ -230,7 +232,12 @@
     },
     "projects": {
       "frontend": {
-        "desc": "Webdesign voor Villa Vredestein, een historische villa in Driebergen: geschiedenis, verblijf en contact, in zes talen."
+        "desc": "Webdesign voor Villa Vredestein, een historische villa in Driebergen: geschiedenis, verblijf en contact, in zes talen.",
+        "result": {
+          "value": "+51%",
+          "label": "vaker getoond in Google",
+          "source": "Van 249 naar 377 vertoningen: 1 t/m 26 december 2026, vergeleken met dezelfde dagen in november. Bron: Google Search Console."
+        }
       },
       "acupuncture": {
         "desc": "WordPress-site met rustige uitstraling en duidelijke info voor cliënten."
@@ -239,7 +246,12 @@
         "desc": "Verhuurapp voor hospita's: betalingen, contracten, schoonmaakrooster en huisregels op één plek."
       },
       "bigthree": {
-        "desc": "Website voor een garage in Amerikaanse auto's in Nunspeet, vernoemd naar GM, Ford en Chrysler. Met CMS, SEO en in drie talen, in een stoer dark theme."
+        "desc": "Website voor een garage in Amerikaanse auto's in Nunspeet, vernoemd naar GM, Ford en Chrysler. Met CMS, SEO en in drie talen, in een stoer dark theme.",
+        "result": {
+          "value": "+17%",
+          "label": "meer klikken uit Google",
+          "source": "Van 109 naar 127 klikken: 1 t/m 25 december 2026, vergeleken met dezelfde dagen in november. Bron: Google Search Console."
+        }
       },
       "marieboddaert": {
         "desc": "Schrijverswebsite in HTML/CSS met literaire typografie en webdesign op maat. Live op Netlify, SEO-geoptimaliseerd en voorzien van een CMS zodat Marie zelf content beheert."
@@ -278,8 +290,8 @@
   },
   "seo": {
     "home": {
-      "title": "Website laten maken vanaf €39 per maand | Webdesign & SEO | ManonIT",
-      "description": "Website laten maken door één webdesigner en developer. Vanaf €39 per maand of als project vanaf €1.200. Snel en vindbaar in Google en AI."
+      "title": "Website laten maken en AI voor het werk erachter | ManonIT",
+      "description": "Ik bouw je website en neem het werk erachter uit handen. Voor verhuur, verblijf en andere ondernemers. Vraag de gratis scan aan."
     },
     "about": {
       "title": "Over mij | Manon Keeman | Full Stack Developer",
@@ -366,8 +378,8 @@
       "description": "Antwoorden over kosten, looptijd, domein, teksten, hosting, vindbaarheid en meertaligheid bij een website van ManonIT."
     },
     "how": {
-      "title": "Werkwijze | In 8 stappen van gesprek naar live website | ManonIT",
-      "description": "Zo werkt het: 8 stappen van eerste gesprek tot website die online staat, met gratis schets van de homepage, twee revisierondes en 24 maanden onderhoud."
+      "title": "Werkwijze | In 7 stappen van scan naar live website | ManonIT",
+      "description": "Zo werkt het: 7 stappen van gratis scan tot website die online staat, met een vaste prijs vooraf, twee revisierondes en onderhoud."
     },
     "portfolioPage": {
       "title": "Portfolio | Websites en apps door ManonIT",
@@ -537,6 +549,7 @@
           "Aanpassingen aan teksten, foto's en pagina's",
           "Updates en beveiliging bijhouden",
           "Back-ups van de website",
+          "Domein- en hostingbeheer, op jouw naam",
           "Monitoring: ik zie het zodra de site offline gaat",
           "Maandelijkse check van snelheid en SEO",
           "Reactie binnen 1 werkdag"
@@ -547,6 +560,7 @@
         "hours": "4 uur werk per maand inbegrepen",
         "items": [
           "Alles uit Onderhoud Basis",
+          "Verbeterlijst van de AI-assistent, door mij nagekeken en opgelost binnen je uren",
           "SEO: zoekwoorden, content en pagina's verbeteren",
           "GEO: zichtbaar in ChatGPT, Claude, Perplexity en Google AI-overzichten",
           "Maandelijks rapport met bezoekers en resultaten",
@@ -555,7 +569,35 @@
         ]
       }
     },
-    "terms": "Minimaal 3 maanden, daarna maandelijks opzegbaar."
+    "terms": "Minimaal 3 maanden, daarna maandelijks opzegbaar.",
+    "hostTitle": "Domein en hosting.",
+    "host": "Beide staan op jouw naam. Ik beheer de instellingen, de beveiligde verbinding en houd de verlenging in de gaten. De kosten betaal je rechtstreeks aan de aanbieder: het domein circa €12 tot 15 per jaar, hosting circa €8 tot 15 per maand.",
+    "ai": {
+      "title": "AI die werk overneemt",
+      "intro": "Een assistent op je site, een antwoord dat klaarstaat bij een aanvraag of hulp bij vertalen. Je begint met één klus. Levert AI je niets op, dan zeg ik dat al bij de scan.",
+      "setup": "Inrichten vanaf {{price}} eenmalig, excl. btw",
+      "cta": "Vraag de gratis scan aan",
+      "plans": {
+        "care": {
+          "name": "AI naast je onderhoud",
+          "hours": "1 uur werk per maand inbegrepen",
+          "items": [
+            "Voor klanten met Onderhoud Basis of Groei",
+            "Ik controleer de antwoorden en werk ze bij",
+            "De AI-software betaal je zelf, aan de leverancier"
+          ]
+        },
+        "only": {
+          "name": "Alleen AI",
+          "hours": "2 uur werk per maand inbegrepen",
+          "items": [
+            "Ook als iemand anders je site beheert",
+            "Ik controleer de antwoorden en werk ze bij",
+            "De AI-software betaal je zelf, aan de leverancier"
+          ]
+        }
+      }
+    }
   },
   "subscription": {
     "label": "Abonnement",
@@ -565,7 +607,7 @@
     "perMonth": "per maand, excl. btw",
     "setup": "eenmalige opstart, excl. btw",
     "total": "Totaal over 24 maanden: {{total}} excl. btw",
-    "cta": "Plan een kennismaking van 30 minuten",
+    "cta": "Vraag de gratis scan aan",
     "noOtherTitle": "Hosting en domein.",
     "noOther": "De hostingkosten (circa €8 tot 15 per maand) en het domein (circa €12 tot 15 per jaar) betaalt de klant zelf, rechtstreeks aan de aanbieder. Dat geldt voor een abonnement en voor een project. Onderhoud, back-ups en beveiligingsupdates zitten bij een abonnement in de maandprijs.",
     "plans": {
@@ -609,8 +651,8 @@
       "Een kleine wijziging is tekst of beeld vervangen, maximaal 15 minuten. Niet opspaarbaar. Groter werk krijgt vooraf een vaste prijs.",
       "Het domein staat altijd op naam van de klant."
     ],
-    "sketchTitle": "Eerst zien, dan kiezen",
-    "sketch": "Na het kennismakingsgesprek maak ik gratis een schets van de homepage: hoe de site eruit zou kunnen zien. Zo is zichtbaar wat het wordt voordat er iets besloten is, zonder verplichting.",
+    "sketchTitle": "Eerst een scan, dan een plan.",
+    "sketch": "Ik bekijk je site en het werk dat steeds terugkomt. Binnen vijf werkdagen krijg je drie verbeterpunten en één klus die AI kan overnemen. Daarna een gesprek van 20 minuten, als je dat wilt. Ik doe maximaal vier scans per maand.",
     "more": "Meer nodig, zoals een webapp met inlog en database (zoals CasaCrew), een webshop of volledig maatwerk? Bekijk de projectprijzen hieronder."
   },
   "faq": {
@@ -701,6 +743,10 @@
             "a": "Ja. Het domein staat altijd op naam van de klant."
           },
           {
+            "q": "Beheert ManonIT ook domein en hosting?",
+            "a": "Ja, dat zit in beide onderhoudsabonnementen. Domein en hosting staan op naam van de klant bij een professionele aanbieder. ManonIT beheert de instellingen en houdt de verlenging in de gaten, en heeft geen eigen servers."
+          },
+          {
             "q": "Kan ik mijn bestaande domein gebruiken?",
             "a": "Ja. Het domein wordt verhuisd met een transfercode (ook wel auth-code) van de huidige provider en blijft op naam van de klant."
           },
@@ -780,30 +826,25 @@
   "faqPage": {
     "intro": "Antwoorden over kosten, looptijd, techniek en samenwerking. Staat de vraag er niet tussen? Neem gerust contact op."
   },
-  "homePricing": {
-    "title": "Een website vanaf {{price}} per maand",
-    "text": "Kies een abonnement met Start, Groei of Merk, of laat een project met vaste prijs bouwen. Bij een abonnement zijn onderhoud, back-ups en beveiliging inbegrepen. Hosting en domein betaalt de klant zelf.",
-    "cta": "Bekijk de tarieven"
-  },
   "howPage": {
     "eyebrow": "Werkwijze",
     "title": "Van eerste idee tot website die werkt",
-    "intro": "Ik zorg voor ontwerp, teksten en techniek. Het enige wat nodig is: een idee en een gesprek.",
+    "intro": "Ik zorg voor ontwerp, teksten en techniek. Het begint met een gratis scan.",
     "who": {
       "me": "Ik",
       "together": "Samen",
       "client": "Klant"
     },
     "step": "Stap",
-    "expand": "Alles openen",
-    "collapse": "Alles sluiten",
+    "expand": "Alles omdraaien",
+    "collapse": "Alles terugdraaien",
     "endTitle": "Klaar om te beginnen?",
-    "endText": "Stap 1 kost niets: een gesprek van 30 minuten, vrijblijvend.",
+    "endText": "Stap 1 kost niets: een gratis scan, vrijblijvend.",
     "steps": [
       {
-        "title": "Kennismaken",
-        "text": "Een gratis gesprek van 30 minuten. Ik luister eerst, daarna denk ik mee.",
-        "detail": "Bellen, appen of mailen: wat het best bevalt."
+        "title": "Gratis scan",
+        "text": "Ik bekijk je site en het werk dat steeds terugkomt. Binnen vijf werkdagen krijg je drie verbeterpunten en één klus die AI kan overnemen.",
+        "detail": "Daarna een gesprek van 20 minuten, als je dat wilt. Ik doe maximaal vier scans per maand."
       },
       {
         "title": "Basis aanleveren",
@@ -816,13 +857,8 @@
         "detail": "Zo past het ontwerp bij de maker, niet bij een sjabloon."
       },
       {
-        "title": "Gratis schets",
-        "text": "Een eerste opzet van de homepage, vrijblijvend. Eerst zien, dan kiezen.",
-        "detail": "Past het niet, dan stopt het hier, zonder kosten."
-      },
-      {
         "title": "Akkoord",
-        "text": "Bevalt de schets, dan volgt een voorstel met een vaste prijs of een vast maandbedrag.",
+        "text": "Je krijgt een voorstel met een vaste prijs of een vast maandbedrag. Akkoord? Dan begin ik.",
         "detail": "Bij een abonnement: eenmalige opstart (€295, €495 of €795), daarna het maandbedrag."
       },
       {
@@ -843,12 +879,12 @@
     ],
     "facts": [
       {
-        "v": "30'",
-        "l": "gratis kennismaking"
+        "v": "€0",
+        "l": "gratis scan"
       },
       {
-        "v": "€0",
-        "l": "schets van de homepage"
+        "v": "4",
+        "l": "scans per maand, maximaal"
       },
       {
         "v": "2×",
@@ -1021,15 +1057,302 @@
       "alt": "Omslag van het boek 147 Hoofdstraat"
     }
   },
-  "cine": {
-    "eyebrow": "ManonIT · Webdesign & development",
-    "line1": "De meeste websites worden gelezen.",
-    "line2": "Die van mij worden beleefd.",
-    "sub": "Ontwerp, code en teksten van één persoon, voor ondernemers, makers en verhuurders.",
-    "practice": "De aanpak",
-    "p1": "Een pagina is iets waar je naar kijkt.",
-    "p2": "Een wereld is iets waar je in staat.",
-    "scroll": "Scroll",
-    "loading": "Laden"
+  "home": {
+    "line1": "Ik bouw je website",
+    "line2": "en neem het werk erachter uit handen.",
+    "sub": "Voor verhuur, verblijf en andere ondernemers. Ontwerp, code en teksten van één persoon, met AI voor het werk dat steeds terugkomt.",
+    "workA": "Kijk rond in",
+    "workB": "recent werk.",
+    "workSub": "Kies een project en zie wat erin zit.",
+    "allWork": "Bekijk al het werk",
+    "reviewsTitle": "Echte klanten, eigen woorden.",
+    "stepsTitle": "Eerst een scan, dan een plan.",
+    "allSteps": "Alle stappen bekijken",
+    "barLabel": "Op deze pagina",
+    "quotes": {
+      "saskia": "Professioneel, doortastend en meedenkend! Een verademing.",
+      "villa": "Ineens hoefde ik geen Excel-sheet meer te vervloeken.",
+      "marie": "Manon dank je wel, voor het luisteren, het bouwen…"
+    },
+    "steps": [
+      [
+        "Gratis scan",
+        "Ik bekijk je site en het werk dat steeds terugkomt. Je krijgt drie verbeterpunten en één klus die AI kan overnemen.",
+        "Binnen vijf werkdagen"
+      ],
+      [
+        "Voorstel",
+        "Een plan met een vaste prijs, zodat je vooraf weet waar je aan toe bent.",
+        "Pas daarna kies je"
+      ],
+      [
+        "Bouwen",
+        "De homepage eerst, daarna de rest. Onderweg kijk je mee.",
+        "Twee revisierondes inbegrepen"
+      ]
+    ],
+    "ai": {
+      "nav": "AI",
+      "a": "AI die het",
+      "b": "saaie werk doet.",
+      "sub": "Een extra bij je website, als je er iets aan hebt. Kies een voorbeeld en probeer het.",
+      "example": "Voorbeeld",
+      "cta": "Welke klus kan AI van jou overnemen?",
+      "items": [
+        [
+          "Assistent op je site",
+          "Beantwoordt vragen van bezoekers uit je eigen teksten."
+        ],
+        [
+          "Hulp bij aanvragen",
+          "Zet een antwoord klaar. Jij leest het na en verstuurt."
+        ],
+        [
+          "Vertaalhulp",
+          "Vertaalt je site naar meer talen. Ik controleer het resultaat."
+        ]
+      ],
+      "bot": "Hoi, ik ben een AI-assistent. Wat wil je weten?",
+      "q1": "Zijn jullie maandag open?",
+      "a1": "Nee, op maandag zijn we dicht. Vanaf dinsdag 9.00 uur ben je welkom.",
+      "q2": "Kan ik met tien mensen komen?",
+      "a2": "Dat kan. Ik geef je vraag door aan een medewerker, die bevestigt het per mail.",
+      "ask": "Kies een vraag",
+      "mail": "Nieuwe aanvraag",
+      "mailText": "Hoi, ik zoek iemand voor een schutting van ongeveer 12 meter. Kan dat in maart?",
+      "draftBtn": "Zet een antwoord klaar",
+      "draft": "Concept",
+      "draftText": "Dank je voor je aanvraag. Maart kan. Wil je twee foto's van de plek sturen? Dan maak ik een prijs voor 12 meter.",
+      "sendBtn": "Lezen en versturen",
+      "sent": "Verstuurd, nadat jij het las",
+      "pick": "Kies een taal",
+      "setup": "inrichten, excl. btw",
+      "month": "per maand, excl. btw",
+      "note": "Inclusief twee uur werk per maand. De AI-software betaal je zelf, rechtstreeks aan de leverancier.",
+      "withCare": "Heb je al onderhoud bij mij? Dan kost het {{price}} per maand, met één uur werk."
+    },
+    "priceTitle": "Vooraf weten wat het kost.",
+    "scanMax": "Maximaal vier scans per maand",
+    "googleCount_one": "{{count}} beoordeling op Google",
+    "googleCount_other": "{{count}} beoordelingen op Google",
+    "viaGoogle": "via Google",
+    "orbit": {
+      "you": "Jij",
+      "title": "Jij doet je vak, de rest draait mee.",
+      "sub": "Vier dingen die nu tijd kosten. Kies er een en zie wat ik ervan overneem.",
+      "items": [
+        [
+          "Website",
+          "Een site die bijblijft",
+          "Ik houd je site snel, veilig en actueel. Jij hoeft er niet aan te denken."
+        ],
+        [
+          "Mail",
+          "Een antwoord dat al klaarstaat",
+          "AI schrijft een concept bij een nieuwe aanvraag. Jij leest het na en verstuurt."
+        ],
+        [
+          "Opvolging",
+          "Geen klant die blijft liggen",
+          "Per aanvraag zie je de volgende stap: offerte maken, bellen of herinneren."
+        ],
+        [
+          "Vindbaarheid",
+          "Gevonden zonder advertenties",
+          "Goede teksten en techniek, zodat klanten je vinden in Google en in AI-zoekmachines."
+        ]
+      ]
+    },
+    "better": {
+      "title": "AI zoekt wat beter kan. Ik kijk alles na.",
+      "sub": "Een AI-assistent loopt elke maand je site na. Er gaat niets live zonder dat ik het heb gecontroleerd.",
+      "items": [
+        [
+          "AI zoekt",
+          "Trage pagina's, zwakke titels, kapotte links en open updates komen op één lijst."
+        ],
+        [
+          "Ik controleer en los op",
+          "Kleine punten pak ik aan binnen je onderhoudsuren."
+        ],
+        [
+          "Jij beslist",
+          "Grotere wijzigingen gaan pas door na jouw akkoord."
+        ]
+      ],
+      "link": "Bekijk het onderhoud",
+      "listTitle": "Verbeterlijst",
+      "list": [
+        "Foto's lichter gemaakt",
+        "Titel van de homepage aangescherpt",
+        "Updates en back-up gedaan",
+        "Formulier getest",
+        "Nieuwe vraag toegevoegd aan de FAQ"
+      ],
+      "by": "Nagekeken door Manon",
+      "incl": "Zit in je onderhoud, zonder extra kosten."
+    },
+    "proof": {
+      "title": "Gemeten, niet beloofd.",
+      "before": "Voor",
+      "after": "Na",
+      "items": [
+        [
+          "Wachttijd op mobiel",
+          "Villa Vredestein, na één onderhoudsbeurt."
+        ],
+        [
+          "Techniek voor Google",
+          "SEO-score van 100, bij beide sites."
+        ],
+        [
+          "Snelheid",
+          "Score op desktop, bij beide sites."
+        ],
+        [
+          "Online",
+          "De laagste score van de twee sites in december. De andere haalde 100%."
+        ]
+      ],
+      "note": "Gemeten in december 2026 op villavredestein.com en thebigthree.nl, met Google PageSpeed, Lighthouse en UptimeRobot. SEO en snelheid zijn scores van 0 tot 100."
+    },
+    "desk": {
+      "title": "Meer dan een website: jij houdt de regie.",
+      "sub": "Je past zelf aan wat je wilt en ziet wat er gebeurt. De techniek houd ik bij.",
+      "items": [
+        [
+          "Zelf aanpassen",
+          "Teksten, foto's en blog wijzig je zelf, zonder code. Bij elke website met CMS."
+        ],
+        [
+          "Aanvragen direct in je mail",
+          "Elk formulier komt meteen bij je binnen. Een eigen klantomgeving kan ook, als maatwerk."
+        ],
+        [
+          "Elke maand een rapport",
+          "Bezoekers, klikken uit Google en wat ik heb gedaan. Bij Onderhoud & Groei."
+        ],
+        [
+          "Domein en hosting geregeld",
+          "Alles staat op jouw naam. Ik houd de instellingen en de verlenging in de gaten."
+        ]
+      ],
+      "link": "Wat kost onderhoud?",
+      "field": "Titel op je homepage",
+      "value": "Welkom in onze werkplaats",
+      "hint": "Probeer het: typ je eigen titel.",
+      "inbox": "Nieuwe aanvragen",
+      "mails": [
+        [
+          "Afspraak maken op vrijdag",
+          "Nieuw"
+        ],
+        [
+          "Vraag over een offerte",
+          "Nieuw"
+        ],
+        [
+          "Zijn jullie zaterdag open?",
+          "Beantwoord"
+        ]
+      ],
+      "report": "Maandrapport",
+      "rows": [
+        [
+          "Bezoekers",
+          "412"
+        ],
+        [
+          "Klikken uit Google",
+          "138"
+        ],
+        [
+          "Verbeterpunten opgelost",
+          "5"
+        ]
+      ],
+      "domain": "jouwbedrijf.nl",
+      "checks": [
+        [
+          "Eigenaar",
+          "Jij"
+        ],
+        [
+          "Verlenging",
+          "Gecontroleerd"
+        ],
+        [
+          "Beveiligde verbinding",
+          "Actief"
+        ],
+        [
+          "Back-up",
+          "Gemaakt"
+        ]
+      ]
+    },
+    "show": {
+      "pause": "Pauzeer het beeld",
+      "play": "Speel het beeld af",
+      "measured": "Gemeten in december 2026",
+      "scores": [
+        "Snelheid",
+        "SEO",
+        "Toegankelijkheid",
+        "Online"
+      ],
+      "specs": {
+        "bigthree": [
+          [
+            "3 talen",
+            "Nederlands, Engels en Duits"
+          ],
+          [
+            "Eigen beheer",
+            "de garage zet zelf auto's online"
+          ],
+          [
+            "+17%",
+            "meer klikken uit Google in een maand"
+          ]
+        ],
+        "backend": [
+          [
+            "Betalingen",
+            "met automatische herinnering"
+          ],
+          [
+            "Contracten",
+            "digitaal, per huurder"
+          ],
+          [
+            "Eigen inlog",
+            "voor huurder en verhuurder"
+          ],
+          [
+            "Schoonmaak",
+            "een rooster per woning"
+          ]
+        ],
+        "frontend": [
+          [
+            "6 talen",
+            "elk met een eigen webadres"
+          ],
+          [
+            "−59%",
+            "wachttijd op mobiel"
+          ],
+          [
+            "+51%",
+            "vaker getoond in Google in een maand"
+          ]
+        ]
+      }
+    }
+  },
+  "flip": {
+    "more": "Draai om",
+    "back": "Draai terug"
   }
 }
