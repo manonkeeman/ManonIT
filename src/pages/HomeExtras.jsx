@@ -52,7 +52,7 @@ export function Orbit() {
                     <div className="hm-options">
                         {items.map(([name, title, text], i) => (
                             <button key={name} type="button" aria-pressed={i === now} onClick={() => pick(i)}>
-                                <span><strong>{title}</strong><small>{text}</small></span>
+                                <span><em>{name}</em><strong>{title}</strong><small>{text}</small></span>
                             </button>
                         ))}
                     </div>

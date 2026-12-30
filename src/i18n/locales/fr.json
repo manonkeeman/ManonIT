@@ -1132,7 +1132,6 @@
       "withCare": "Vous avez déjà une maintenance chez moi ? Alors c'est {{price}} par mois, avec une heure de travail."
     },
     "priceTitle": "Connaître le prix à l'avance.",
-    "priceText": "Chaque projet reçoit un prix fixe à l'avance. Vous préférez un montant fixe par mois ? Il existe un abonnement, maintenance et sauvegardes comprises.",
     "scanMax": "Quatre scans par mois au maximum",
     "googleCount_one": "{{count}} avis sur Google",
     "googleCount_other": "{{count}} avis sur Google",
@@ -1292,6 +1291,65 @@
           "Faite"
         ]
       ]
+    },
+    "show": {
+      "pause": "Mettre l'image en pause",
+      "play": "Lancer l'image",
+      "measured": "Mesuré en décembre 2026",
+      "scores": [
+        "Vitesse",
+        "SEO",
+        "Accessibilité",
+        "En ligne"
+      ],
+      "specs": {
+        "bigthree": [
+          [
+            "3 langues",
+            "néerlandais, anglais et allemand"
+          ],
+          [
+            "Autonome",
+            "le garage met lui-même ses voitures en ligne"
+          ],
+          [
+            "+17 %",
+            "de clics depuis Google en un mois"
+          ]
+        ],
+        "backend": [
+          [
+            "Paiements",
+            "avec rappel automatique"
+          ],
+          [
+            "Contrats",
+            "numériques, par locataire"
+          ],
+          [
+            "Accès propre",
+            "pour locataire et bailleur"
+          ],
+          [
+            "Ménage",
+            "un planning par logement"
+          ]
+        ],
+        "frontend": [
+          [
+            "6 langues",
+            "chacune avec sa propre adresse"
+          ],
+          [
+            "−59 %",
+            "d'attente sur mobile"
+          ],
+          [
+            "+51 %",
+            "d'affichages dans Google en un mois"
+          ]
+        ]
+      }
     }
   },
   "flip": {

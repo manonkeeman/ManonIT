@@ -1132,7 +1132,6 @@
       "withCare": "¿Ya tienes mantenimiento conmigo? Entonces cuesta {{price}} al mes, con una hora de trabajo."
     },
     "priceTitle": "Saber el precio de antemano.",
-    "priceText": "Cada proyecto recibe un precio fijo por adelantado. ¿Prefieres un importe fijo al mes? Hay una suscripción, con mantenimiento y copias de seguridad.",
     "scanMax": "Cuatro análisis al mes como máximo",
     "googleCount_one": "{{count}} reseña en Google",
     "googleCount_other": "{{count}} reseñas en Google",
@@ -1292,6 +1291,65 @@
           "Hecha"
         ]
       ]
+    },
+    "show": {
+      "pause": "Pausar la imagen",
+      "play": "Reproducir la imagen",
+      "measured": "Medido en diciembre de 2026",
+      "scores": [
+        "Velocidad",
+        "SEO",
+        "Accesibilidad",
+        "En línea"
+      ],
+      "specs": {
+        "bigthree": [
+          [
+            "3 idiomas",
+            "neerlandés, inglés y alemán"
+          ],
+          [
+            "Autogestión",
+            "el taller publica sus propios coches"
+          ],
+          [
+            "+17 %",
+            "más clics desde Google en un mes"
+          ]
+        ],
+        "backend": [
+          [
+            "Pagos",
+            "con recordatorio automático"
+          ],
+          [
+            "Contratos",
+            "digitales, por inquilino"
+          ],
+          [
+            "Acceso propio",
+            "para inquilino y propietario"
+          ],
+          [
+            "Limpieza",
+            "un horario por vivienda"
+          ]
+        ],
+        "frontend": [
+          [
+            "6 idiomas",
+            "cada uno con su propia dirección"
+          ],
+          [
+            "−59 %",
+            "de espera en móvil"
+          ],
+          [
+            "+51 %",
+            "más apariciones en Google en un mes"
+          ]
+        ]
+      }
     }
   },
   "flip": {

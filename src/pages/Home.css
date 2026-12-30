@@ -55,19 +55,49 @@
 
 /* Werk: vastgezet terwijl de projecten langsvliegen */
 .hm-pin{ position:relative; z-index:1 }
-.is-flying .hm-pin{ height:440vh }
+.is-flying .hm-pin{ height:340vh }
 .hm-pin-view{ display:grid; align-items:center; padding:72px 24px 88px; overflow:clip }
 .is-flying .hm-pin-view{ position:sticky; top:0; height:100vh; height:100svh }
 .hm-pin-view > .hm-in{ width:100% }
 .hm-work{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.6fr); gap:0 72px; align-items:center }
-.hm-work-pick{ grid-row:1 / span 2 }
-.hm-shots{ position:relative; aspect-ratio:16/10; perspective:1400px; align-self:end }
+.hm-shots{ position:relative; aspect-ratio:16/10; perspective:1400px }
 .hm-shots > a{ position:absolute; inset:0; display:block; opacity:0; transform-style:preserve-3d }
 .hm-shots > a.is-now{ opacity:1; z-index:2 }
 .hm-shots .hm-screen{ width:96% }
 .hm-shots .hm-phone{ position:absolute; right:0; bottom:-4%; width:21% }
-.hm-tags{ list-style:none; margin:30px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:8px; align-self:start }
-.hm-tags li{ padding:8px 16px; border-radius:999px; background:var(--card); border:1px solid var(--border); font-weight:500; font-size:.95rem; line-height:1.5; animation:hm-tag .45s ease-out }
+/* Podium: browservenster met specificaties en cijfers eromheen */
+.ws-stage{ position:relative; min-width:0; padding:64px 0 96px }
+.ws-browser{ display:block; width:96%; overflow:hidden; border-radius:16px; border:1px solid var(--border); background:var(--card); box-shadow:var(--shadow) }
+.ws-bar{ display:flex; align-items:center; gap:7px; height:38px; padding:0 14px }
+.ws-bar i{ width:10px; height:10px; border-radius:50%; background:var(--border) }
+.ws-bar i:first-child{ background:var(--accent) }
+.ws-bar b{ margin:0 auto; padding:3px 18px; border-radius:999px; background:var(--bg); font-weight:400; font-size:.88rem; color:var(--muted) }
+.ws-view{ display:block; aspect-ratio:16/9.4; overflow:hidden; container-type:size }
+.ws-view img{ display:block; width:100%; height:auto; border-radius:0 }
+.is-now .ws-view img{ animation:ws-film var(--sec) ease-in-out 1.2s infinite alternate }
+.is-paused .ws-view img, .hm-shots a:hover .ws-view img, .hm-shots a:focus-visible .ws-view img{ animation-play-state:paused }
+@keyframes ws-film{ 6%{ transform:none } 94%, to{ transform:translateY(calc(-100% + 100cqh)) } }
+.ws-pause{ position:absolute; z-index:14; left:14px; bottom:0; display:grid; place-items:center; width:44px; height:44px; border-radius:50%; border:1px solid var(--border); background:var(--card); color:var(--text); cursor:pointer }
+.ws-pause:focus-visible{ outline:3px solid var(--accent); outline-offset:3px }
+.ws-specs{ list-style:none; margin:0; padding:0 }
+.ws-specs li, .ws-scores{ position:absolute; z-index:13; border-radius:16px; background:var(--card); border:1px solid var(--border); box-shadow:var(--shadow); animation:hm-tag .5s ease-out backwards; animation-delay:calc(var(--i,3) * 90ms) }
+.ws-specs li{ padding:13px 18px; font-size:.95rem; line-height:1.35; color:var(--muted); max-width:210px }
+.ws-specs strong{ display:block; font-family:var(--font-display); font-weight:500; font-size:1.5rem; line-height:1.15; color:var(--text) }
+.ws-specs li:nth-child(1){ left:-34px; top:22px }
+.ws-specs li:nth-child(2){ right:-6px; top:8px }
+.ws-specs li:nth-child(3){ right:-26px; top:36% }
+.ws-specs li:nth-child(4){ left:-40px; bottom:34px }
+.ws-scores{ left:72px; bottom:-18px; width:270px; padding:16px 20px 18px; border-top:4px solid var(--accent) }
+.ws-scores p{ margin:0 0 8px; font-weight:500 }
+.ws-scores dl{ margin:0; display:grid; gap:9px }
+.ws-scores div{ position:relative; display:flex; justify-content:space-between; padding-bottom:8px; font-size:.95rem }
+.ws-scores div::before, .ws-scores div::after{ content:""; position:absolute; left:0; bottom:0; height:4px; border-radius:2px; width:100%; background:var(--border) }
+.ws-scores div::after{ width:var(--w); background:var(--accent); transform-origin:left; animation:ws-grow .9s cubic-bezier(.2,.7,.2,1) backwards; animation-delay:calc(var(--i) * 110ms + .3s) }
+@keyframes ws-grow{ from{ transform:scaleX(0) } }
+.ws-scores dt{ color:var(--muted) } .ws-scores dd{ margin:0; font-weight:500 }
+.ws-page{ max-width:1160px; margin:0 auto 72px }
+.ws-page .hm-shots > a{ transition:opacity .45s ease; visibility:hidden } .ws-page .hm-shots > a.is-now{ visibility:visible }
+@media (prefers-reduced-motion:reduce){ .ws-view img, .ws-specs li, .ws-scores, .ws-scores div::after{ animation:none !important } .ws-pause{ display:none } }
 @keyframes hm-tag{ from{ opacity:0; transform:translateY(12px) } }
 
 /* Keuzelijst, bij projecten en AI */
@@ -139,7 +169,14 @@
 }
 .hm-orbit button svg{ width:24px; height:24px }
 .hm-orbit button.is-now{ border-color:var(--accent); scale:1.14 }
-.hm-orbit-grid .hm-options button[aria-pressed="false"] small{ display:none }
+.hm-orbit-grid .hm-options em{ display:block; margin-bottom:6px; font-style:normal; font-size:.92rem; color:var(--muted) }
+@media (min-width:921px){
+  .hm-orbit-grid .hm-options{ grid-template-columns:1fr 1fr; gap:14px; border:0 }
+  .hm-orbit-grid .hm-options button{ padding:20px; border:1px solid var(--border); border-radius:18px; background:var(--card); transition:border-color .3s ease, box-shadow .3s ease, translate .3s ease }
+  .hm-orbit-grid .hm-options button::before{ display:none }
+  .hm-orbit-grid .hm-options button[aria-pressed="true"]{ border-color:var(--accent); box-shadow:0 0 0 1px var(--accent), var(--shadow); translate:0 -4px }
+}
+@media (max-width:920px){ .hm-orbit-grid .hm-options button[aria-pressed="false"] small{ display:none } }
 
 /* Steeds beter */
 .hm-better{ display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:56px 100px; align-items:center }
@@ -240,12 +277,16 @@
 .hm-steps .hm-fact{ flex-grow:0; font-weight:500; color:var(--text) }
 
 /* Tarieven */
-.hm-price{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); gap:36px 72px; align-items:center }
-.hm-price > div{ position:relative }
-.hm-price > div > p{ line-height:1.65; margin:0 0 12px; color:var(--muted) }
-.hm-plans{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:20px }
+.hm-plans{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:20px }
 .hm-plans article{ padding:30px 28px; border-radius:20px; background:var(--card); border:1px solid var(--border); box-shadow:var(--shadow) }
-.hm-plans h3{ display:flex; flex-wrap:wrap; align-items:center; gap:4px 10px; font-size:1.35rem; margin:0 }
+.hm-rate-title{ margin:34px 0 18px !important; font-size:1.45rem !important }
+.hm-plans article.is-featured{ border:2px solid var(--accent) }
+.hm-plans h4{ display:flex; flex-wrap:wrap; align-items:center; gap:4px 10px; font-family:var(--font-display); font-weight:500; font-size:1.35rem; margin:0 }
+.hm-once{ list-style:none; margin:0 0 22px; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:0 20px }
+.hm-once li{ display:grid; gap:4px; padding:20px 0; border-top:1px solid var(--border); border-bottom:1px solid var(--border); margin-bottom:-1px }
+.hm-once strong{ font-weight:500; font-size:1.1rem }
+.hm-once span{ color:var(--muted) }
+.hm-once b{ font-family:var(--font-display); font-weight:500; font-size:1.7rem; color:var(--text) }
 .hm-plans small{ padding:3px 10px; border-radius:999px; background:var(--accent); color:var(--on-accent); font:500 .82rem/1.5 var(--font-ui) }
 .hm-plans p{ margin:0; line-height:1.55 }
 .hm-plans .hm-amount{ margin:10px 0 2px; font-family:var(--font-display); font-weight:500; font-size:2.8rem; line-height:1.1 }
@@ -266,9 +307,10 @@
 /* Contact */
 .hm-contact{ position:relative; z-index:1; padding:clamp(72px,9vw,130px) 24px 130px; scroll-margin-top:var(--nav-h) }
 
+@media (max-width:1280px){ .ws-specs li:nth-child(1){ left:-20px } .ws-specs li:nth-child(3){ right:-6px } }
 @media (max-width:1400px){ .hm-s1{ right:-2% } .hm-s3{ left:-1% } .hm-ai{ gap:56px 80px } }
 @media (max-width:920px){
-  .hm-hero-grid, .hm-price, .hm-ai, .hm-orbit-grid, .hm-better, .hm-desk, .hm-reviews{ grid-template-columns:minmax(0,1fr) }
+  .hm-hero-grid, .hm-ai, .hm-orbit-grid, .hm-better, .hm-desk, .hm-reviews{ grid-template-columns:minmax(0,1fr) }
   .hm-orbit{ --r:min(33vw,200px); width:100%; margin:0 auto }
   .hm-orbit-grid{ gap:20px } .hm-orbit-text{ display:contents }
   .hm-orbit-text h2, .hm-orbit-text .hm-sub{ order:-1; margin:0 }
@@ -279,12 +321,18 @@
   .hm-pin-view{ padding:84px 24px 76px; align-items:start }
   .hm-work{ grid-template-columns:minmax(0,1fr); gap:20px }
   .hm-work-pick{ display:contents }
-  .hm-work h2{ order:0; margin:0 } .hm-shots{ order:1; align-self:auto } .hm-tags{ order:2; margin:0 } .hm-work .hm-options{ order:3; margin:0 } .hm-work .hm-next{ order:4 }
+  .hm-work h2{ order:0; margin:0 } .ws-stage{ order:1; padding:0 } .hm-work .hm-options{ order:3; margin:0 } .hm-work .hm-next{ order:4 }
   .hm-work h2{ position:relative; z-index:3 }
   .hm-work .hm-options{ grid-template-columns:1fr 1fr; column-gap:20px }
   .hm-work .hm-options button{ padding:11px 0 11px 14px; min-height:48px }
   .hm-work .hm-options button small{ display:none }
   .hm-work .hm-options strong{ font-size:1.02rem }
+  .ws-specs{ display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:26px }
+  .ws-specs li{ position:static; max-width:none; padding:10px 14px; font-size:.9rem } .ws-specs strong{ font-size:1.25rem }
+  .ws-specs li:nth-child(4), .hm-pin .ws-scores{ display:none } .ws-specs li:nth-child(3){ grid-column:1 / -1 }
+  .ws-scores{ position:static; width:auto; margin-top:10px }
+  .ws-pause{ bottom:-14px } .ws-page{ margin-bottom:48px }
+  .ws-page .hm-options{ order:-1; grid-template-columns:1fr }
   .hm-anchor--work{ top:-6%; height:112% }
   .hm-ai{ gap:64px }
   .hm-desk > :first-child{ order:1 } .hm-stack{ --step:11px } .hm-sheet{ padding:20px 18px; min-height:360px } .hm-edit-view{ font-size:1.4rem }
@@ -304,5 +352,5 @@
   .hm-anchor--reviews{ right:20px; top:-70px; height:80px }
   .ai-window{ min-height:400px; padding:18px }
 }
-/* Lage schermen: tags weg, zodat alles in het vastgezette beeld past */
-@media (max-height:700px){ .is-flying .hm-tags{ display:none } }
+/* Lage schermen: minder kaartjes, zodat alles in het vastgezette beeld past */
+@media (max-height:700px){ .is-flying .ws-specs li:nth-child(n+3), .is-flying .ws-scores{ display:none } }

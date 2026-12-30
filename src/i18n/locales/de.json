@@ -1132,7 +1132,6 @@
       "withCare": "Hast du schon Wartung bei mir? Dann kostet es {{price}} pro Monat, mit einer Stunde Arbeit."
     },
     "priceTitle": "Vorher wissen, was es kostet.",
-    "priceText": "Jedes Projekt bekommt vorab einen Festpreis. Lieber ein fester Betrag pro Monat? Dafür gibt es ein Abo, inklusive Wartung und Backups.",
     "scanMax": "Höchstens vier Scans pro Monat",
     "googleCount_one": "{{count}} Bewertung auf Google",
     "googleCount_other": "{{count}} Bewertungen auf Google",
@@ -1291,6 +1290,65 @@
           "Erstellt"
         ]
       ]
+    },
+    "show": {
+      "pause": "Bild anhalten",
+      "play": "Bild abspielen",
+      "measured": "Gemessen im Dezember 2026",
+      "scores": [
+        "Tempo",
+        "SEO",
+        "Barrierefreiheit",
+        "Online"
+      ],
+      "specs": {
+        "bigthree": [
+          [
+            "3 Sprachen",
+            "Niederländisch, Englisch und Deutsch"
+          ],
+          [
+            "Selbst verwaltet",
+            "die Werkstatt stellt Autos selbst online"
+          ],
+          [
+            "+17 %",
+            "mehr Klicks über Google in einem Monat"
+          ]
+        ],
+        "backend": [
+          [
+            "Zahlungen",
+            "mit automatischer Erinnerung"
+          ],
+          [
+            "Verträge",
+            "digital, pro Mieter"
+          ],
+          [
+            "Eigener Login",
+            "für Mieter und Vermieter"
+          ],
+          [
+            "Reinigung",
+            "ein Plan pro Wohnung"
+          ]
+        ],
+        "frontend": [
+          [
+            "6 Sprachen",
+            "jede mit eigener Webadresse"
+          ],
+          [
+            "−59 %",
+            "Wartezeit auf dem Handy"
+          ],
+          [
+            "+51 %",
+            "häufiger in Google gezeigt in einem Monat"
+          ]
+        ]
+      }
     }
   },
   "flip": {

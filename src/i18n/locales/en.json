@@ -1132,7 +1132,6 @@
       "withCare": "Already on a maintenance plan with me? Then it's {{price}} per month, with one hour of work."
     },
     "priceTitle": "Know the cost in advance.",
-    "priceText": "Every project gets a fixed price up front. Prefer a fixed amount per month? There is a subscription, including maintenance and back-ups.",
     "scanMax": "Four scans a month at most",
     "googleCount_one": "{{count}} review on Google",
     "googleCount_other": "{{count}} reviews on Google",
@@ -1291,6 +1290,65 @@
           "Done"
         ]
       ]
+    },
+    "show": {
+      "pause": "Pause the animation",
+      "play": "Play the animation",
+      "measured": "Measured in December 2026",
+      "scores": [
+        "Speed",
+        "SEO",
+        "Accessibility",
+        "Online"
+      ],
+      "specs": {
+        "bigthree": [
+          [
+            "3 languages",
+            "Dutch, English and German"
+          ],
+          [
+            "Self-managed",
+            "the garage puts cars online itself"
+          ],
+          [
+            "+17%",
+            "more clicks from Google in a month"
+          ]
+        ],
+        "backend": [
+          [
+            "Payments",
+            "with automatic reminders"
+          ],
+          [
+            "Contracts",
+            "digital, per tenant"
+          ],
+          [
+            "Own login",
+            "for tenant and landlord"
+          ],
+          [
+            "Cleaning",
+            "a schedule per house"
+          ]
+        ],
+        "frontend": [
+          [
+            "6 languages",
+            "each with its own web address"
+          ],
+          [
+            "−59%",
+            "waiting time on mobile"
+          ],
+          [
+            "+51%",
+            "more often shown in Google in a month"
+          ]
+        ]
+      }
     }
   },
   "flip": {

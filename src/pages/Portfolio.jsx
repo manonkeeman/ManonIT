@@ -3,6 +3,7 @@ import { useLangPrefix } from "../assets/Components/useLangPrefix.js";
 import { useTranslation } from "react-i18next";
 import { FiMail } from "react-icons/fi";
 import FlipCard from "../assets/Components/FlipCard.jsx";
+import WorkShow from "./WorkShow.jsx";
 import Seo from "../assets/Components/Seo.jsx";
 import { MockupPicture } from "../assets/Helpers/imageHelpers.jsx";
 import { CASA_REILLE_URL } from "../assets/Helpers/links.js";
@@ -18,6 +19,17 @@ function Title({ p }) {
 // The Big Three: klikken 109 naar 127. Villa Vredestein: vertoningen 249 naar 377. Teksten in portfolio.projects.*.result
 const projects = [
     {
+        key: "bigthree",
+        title: "Webdesign · The Big Three",
+        tags: ["webdesign", "uxui", "cms", "lang3", "seogeo"],
+        route: "/thebigthree",
+        base: "/Portfolio/de-grote-drie-mockup",
+        liveUrl: "https://thebigthree.nl",
+        journalLink: "/journal/samenwerking-the-big-three",
+        num: "01",
+        result: true,
+    },
+    {
         key: "backend",
         title: "CasaCrew · Verhuurapp voor hospita's",
         tags: ["webapp", "uxui", "login", "payments", "seogeo"],
@@ -25,7 +37,7 @@ const projects = [
         base: "/Portfolio/casacrew-mockup",
         liveUrl: "https://casacrew.nl",
         journalLink: "/journal/verhaal-achter-casacrew",
-        num: "01",
+        num: "02",
     },
     {
         key: "frontend",
@@ -35,7 +47,7 @@ const projects = [
         base: "/Portfolio/villa-vredestein-mockup",
         liveUrl: "https://villavredestein.com",
         journalLink: "/journal/website-villa-vredestein",
-        num: "02",
+        num: "03",
         result: true,
     },
     {
@@ -44,18 +56,7 @@ const projects = [
         tags: ["webdesign", "wordpress", "uxui", "seogeo"],
         route: "/webdesignacupuncture",
         base: "/Portfolio/acupuncture-mockup",
-        num: "03",
-    },
-    {
-        key: "bigthree",
-        title: "Webdesign · The Big Three",
-        tags: ["webdesign", "uxui", "cms", "lang3", "seogeo"],
-        route: "/thebigthree",
-        base: "/Portfolio/de-grote-drie-mockup",
-        liveUrl: "https://thebigthree.nl",
-        journalLink: "/journal/samenwerking-the-big-three",
         num: "04",
-        result: true,
     },
     {
         key: "marieboddaert",
@@ -105,6 +106,8 @@ export default function Portfolio({ asPage = false }) {
                 <Heading>{t('portfolio.title')}</Heading>
                 <p>{t('portfolio.intro')}</p>
             </div>
+
+            <WorkShow />
 
             <div className="pf-grid">
                 {projects.map((p) => (

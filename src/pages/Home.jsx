@@ -5,34 +5,9 @@ import { Link } from "../assets/Components/LocaleLink.jsx";
 import { useLangPrefix } from "../assets/Components/useLangPrefix.js";
 import AiDemos from "./AiDemos.jsx";
 import { Orbit, Desk, Better, Proof, Stars } from "./HomeExtras.jsx";
+import { WORK, Screen, Stage, Picker } from "./WorkShow.jsx";
 import { useFlight } from "./useFlight.js";
 import "./Home.css";
-
-// Projecten in de kiezer. De labels zijn dezelfde tags als op /portfolio.
-const WORK = [
-    { key: "backend",    name: "CasaCrew",         img: "casacrew", sizes: [656],       phone: 221, route: "/backendstudentendashboard",   tags: ["webapp", "payments", "login"] },
-    { key: "frontend",   name: "Villa Vredestein", img: "villa",    sizes: [640, 1200], phone: 360, route: "/frontendvredestein",          tags: ["lang6", "uxui", "seogeo"] },
-    { key: "casareille", name: "Casa Reille",      img: "reille",   sizes: [656],       phone: 221, route: "/journal/website-vakantiehuis", tags: ["booking", "multilingual"], building: true },
-    { key: "bigthree",   name: "The Big Three",    img: "bigthree", sizes: [640, 1200], phone: 360, route: "/thebigthree",                 tags: ["lang3", "cms", "seogeo"] },
-];
-
-// Echte schermafbeelding van een klantsite, los of op een telefoon
-function Screen({ work, phone = false, eager = false, alt = "" }) {
-    const widths = phone ? [work.phone] : work.sizes;
-    const base = `/home/${work.img}${phone ? "-phone" : ""}`;
-    const set = (ext) => widths.map((w) => `${base}-${w}.${ext} ${w}w`).join(", ");
-    const sizes = phone ? "200px" : "(max-width: 920px) 88vw, 640px";
-    return (
-        <span className={phone ? "hm-phone" : "hm-screen"}>
-            <picture>
-                <source type="image/avif" srcSet={set("avif")} sizes={sizes} />
-                <img src={`${base}-${widths[0]}.webp`} srcSet={set("webp")} sizes={sizes} alt={alt}
-                    width={phone ? 360 : 1600} height={phone ? 702 : 900}
-                    loading={eager ? "eager" : "lazy"} fetchPriority={eager ? "high" : undefined} decoding="async" />
-            </picture>
-        </span>
-    );
-}
 
 const SERVICES = [
     { key: "websites", Icon: FiCode },
@@ -49,10 +24,16 @@ const REVIEWS = [
     { key: "marie",  name: "Marie H. Boddaert", where: null },
 ];
 
-// Projectprijzen, gelijk aan /tarieven
-const PLANS = [
+// Zelfde bedragen als op /tarieven, van laag naar hoog
+const MONTHLY = [
+    { key: "start",  setup: 295, monthly: 39 },
+    { key: "growth", setup: 495, monthly: 59, featured: true },
+    { key: "brand",  setup: 795, monthly: 79 },
+];
+const ONCE = [
+    { key: "basic",  price: 1200 },
+    { key: "cms",    price: 2450 },
     { key: "custom", price: 4250 },
-    { key: "cms",    price: 2450, featured: true },
 ];
 
 const SECTIONS = [
@@ -94,7 +75,6 @@ export default function Home() {
         window.scrollTo({ top: top + (pin.offsetHeight - window.innerHeight) * (i / (WORK.length - 1)), behavior: "smooth" });
     };
 
-    const current = WORK[project];
     const steps = t("home.steps", { returnObjects: true });
 
     return (
@@ -117,9 +97,9 @@ export default function Home() {
                     <div className="hm-stage">
                         <span className="hm-anchor hm-anchor--hero" data-anchor="0.62 19" aria-hidden="true" />
                         <div className="hm-scene">
-                            <div className="hm-s1" data-out="260 -260 -200 14"><div className="hm-float hm-float--b"><Screen work={WORK[2]} /></div></div>
-                            <div className="hm-s2" data-out="-60 -120 320 -6"><Link to={WORK[0].route} className="hm-float"><Screen work={WORK[0]} eager alt="CasaCrew" /></Link></div>
-                            <div className="hm-s3" data-out="-420 -60 420 -24"><div className="hm-float hm-float--c"><Screen work={WORK[1]} phone /></div></div>
+                            <div className="hm-s1" data-out="260 -260 -200 14"><div className="hm-float hm-float--b"><Screen work={WORK[1]} /></div></div>
+                            <div className="hm-s2" data-out="-60 -120 320 -6"><Link to={WORK[0].route} className="hm-float"><Screen work={WORK[0]} eager alt="The Big Three" /></Link></div>
+                            <div className="hm-s3" data-out="-420 -60 420 -24"><div className="hm-float hm-float--c"><Screen work={WORK[2]} phone /></div></div>
                         </div>
                     </div>
                 </div>
@@ -131,28 +111,12 @@ export default function Home() {
                     <div className="hm-in hm-work">
                         <div className="hm-work-pick">
                             <h2>{t("home.workA")} {t("home.workB")}</h2>
-                            <div className="hm-options">
-                                {WORK.map((p, i) => (
-                                    <button key={p.key} type="button" aria-pressed={i === project} onClick={() => showProject(i)}>
-                                        <span><strong>{p.name}</strong><small>{t(`portfolio.projects.${p.key}.desc`)}</small></span>
-                                    </button>
-                                ))}
-                            </div>
+                            <Picker project={project} onPick={showProject} />
                             <Link to="/portfolio" className="hm-next">{t("home.allWork")}</Link>
                         </div>
-                        <div className="hm-shots">
+                        <Stage project={project}>
                             <span className="hm-anchor hm-anchor--work" data-anchor="1.1 19" aria-hidden="true" />
-                            {WORK.map((p, i) => (
-                                <Link key={p.key} to={p.route} className={i === project ? "is-now" : ""} data-shot tabIndex={i === project ? undefined : -1} aria-hidden={i === project ? undefined : true}>
-                                    <Screen work={p} alt={`Website ${p.name}`} />
-                                    <Screen work={p} phone />
-                                </Link>
-                            ))}
-                        </div>
-                        <ul className="hm-tags" key={current.key}>
-                            {current.building && <li>{t("portfolio.status.inDevelopment")}</li>}
-                            {current.tags.map((tag) => <li key={tag}>{t(`portfolio.tags.${tag}`)}</li>)}
-                        </ul>
+                        </Stage>
                     </div>
                 </div>
             </section>
@@ -236,23 +200,31 @@ export default function Home() {
 
             {/* TARIEVEN */}
             <section id="tarieven" className="hm-section">
-                <div className="hm-in hm-price">
-                    <div>
-                        <span className="hm-anchor hm-anchor--price" data-anchor="0.3 19" aria-hidden="true" />
-                        <h2>{t("home.priceTitle")}</h2>
-                        <p>{t("home.priceText")}</p>
-                        <Link to="/tarieven" className="hm-next">{t("nav.pricing")}</Link>
-                    </div>
+                <div className="hm-in">
+                    <span className="hm-anchor hm-anchor--price" data-anchor="0.3 19" aria-hidden="true" />
+                    <h2>{t("home.priceTitle")}</h2>
+                    <h3 className="hm-rate-title">{t("pricingCompare.tabSub")}</h3>
                     <div className="hm-plans">
-                        {PLANS.map((p, i) => (
-                            <article key={p.key} data-fly={`${i ? 240 : 120} ${i ? 200 : 120} -300 ${i ? 12 : 7}`} data-depth={i ? -0.05 : 0.04}>
-                                <h3>{t(`pricing.packages.${p.key}.name`)}{p.featured && <small>{t("pricing.popular")}</small>}</h3>
-                                <p className="hm-amount"><span>{t("pricing.from")}</span> {euro(p.price)}</p>
-                                <p className="hm-terms">{t("pricing.vat")}</p>
-                                <p>{t(`pricing.packages.${p.key}.tagline`)}</p>
+                        {MONTHLY.map((p, i) => (
+                            <article key={p.key} className={p.featured ? "is-featured" : ""} data-fly={`${(i - 1) * 160} ${120 + i * 40} -300 ${(i - 1) * 7}`}>
+                                <h4>{t(`subscription.plans.${p.key}.name`)}{p.featured && <small>{t("subscription.popular")}</small>}</h4>
+                                <p className="hm-amount">{euro(p.monthly)}</p>
+                                <p className="hm-terms">{t("subscription.perMonth")}<br />{euro(p.setup)} {t("subscription.setup")}</p>
+                                <p>{t(`subscription.plans.${p.key}.tagline`)}</p>
+                                <p className="hm-terms">{t(`subscription.plans.${p.key}.items`, { returnObjects: true })[0]}</p>
                             </article>
                         ))}
                     </div>
+                    <h3 className="hm-rate-title">{t("pricingCompare.tabProj")}</h3>
+                    <ul className="hm-once">
+                        {ONCE.map((p, i) => (
+                            <li key={p.key} data-fly={`${(i - 1) * 90} ${70 + i * 30} -200 ${(i - 1) * 3}`}>
+                                <strong>{t(`pricing.packages.${p.key}.name`)}</strong>
+                                <span>{t("pricing.from")} <b>{euro(p.price)}</b> {t("pricing.vat")}</span>
+                            </li>
+                        ))}
+                    </ul>
+                    <Link to="/tarieven" className="hm-next">{t("nav.pricing")}</Link>
                 </div>
             </section>
 

@@ -1132,7 +1132,6 @@
       "withCare": "Hai già la manutenzione con me? Allora costa {{price}} al mese, con un'ora di lavoro."
     },
     "priceTitle": "Sapere prima quanto costa.",
-    "priceText": "Ogni progetto riceve in anticipo un prezzo fisso. Preferisci un importo fisso al mese? C'è un abbonamento, con manutenzione e backup inclusi.",
     "scanMax": "Al massimo quattro analisi al mese",
     "googleCount_one": "{{count}} recensione su Google",
     "googleCount_other": "{{count}} recensioni su Google",
@@ -1292,6 +1291,65 @@
           "Fatto"
         ]
       ]
+    },
+    "show": {
+      "pause": "Metti in pausa l'immagine",
+      "play": "Riproduci l'immagine",
+      "measured": "Misurato a dicembre 2026",
+      "scores": [
+        "Velocità",
+        "SEO",
+        "Accessibilità",
+        "Online"
+      ],
+      "specs": {
+        "bigthree": [
+          [
+            "3 lingue",
+            "olandese, inglese e tedesco"
+          ],
+          [
+            "In autonomia",
+            "l'officina pubblica da sola le auto"
+          ],
+          [
+            "+17%",
+            "di clic da Google in un mese"
+          ]
+        ],
+        "backend": [
+          [
+            "Pagamenti",
+            "con promemoria automatico"
+          ],
+          [
+            "Contratti",
+            "digitali, per inquilino"
+          ],
+          [
+            "Accesso proprio",
+            "per inquilino e proprietario"
+          ],
+          [
+            "Pulizie",
+            "un turno per ogni casa"
+          ]
+        ],
+        "frontend": [
+          [
+            "6 lingue",
+            "ognuna con il proprio indirizzo"
+          ],
+          [
+            "−59%",
+            "di attesa su mobile"
+          ],
+          [
+            "+51%",
+            "di visualizzazioni su Google in un mese"
+          ]
+        ]
+      }
     }
   },
   "flip": {

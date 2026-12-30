@@ -23,9 +23,9 @@ export default function Pricing() {
     const euro = (n) => new Intl.NumberFormat(i18n.language || "nl", { style: "currency", currency: "EUR", maximumFractionDigits: 0 }).format(n);
 
     const packages = [
-        { key: "custom", price: "€4.250" },
-        { key: "cms",    price: "€2.450", featured: true },
         { key: "basic",  price: "€1.200" },
+        { key: "cms",    price: "€2.450", featured: true },
+        { key: "custom", price: "€4.250" },
     ];
 
     const plans = [
@@ -33,17 +33,17 @@ export default function Pricing() {
         { key: "growth", price: "€240", featured: true },
     ];
 
-    const [mode, setMode] = useState("proj");
+    const [mode, setMode] = useState("sub");
     useEffect(() => {
         const h = window.location.hash;
-        if (h === "#abonnement") setMode("sub");
+        if (h === "#tarieven") setMode("proj");
     }, []);
     const pick = (m) => {
         setMode(m);
         requestAnimationFrame(() => document.getElementById("cmp-panels")?.scrollIntoView({ behavior: "smooth", block: "start" }));
     };
     const labels = t("pricingCompare.labels", { returnObjects: true });
-    const cmp = ["proj", "sub"].map((k) => ({
+    const cmp = ["sub", "proj"].map((k) => ({
         k,
         values: t(`pricingCompare.${k}.values`, { returnObjects: true }),
     }));
@@ -144,8 +144,8 @@ export default function Pricing() {
 
             <div id="cmp-panels" className="cmp-tabs-wrap">
                 <div className="cmp-tabs" role="tablist">
-                    <button type="button" role="tab" aria-selected={mode === "proj"} className={mode === "proj" ? "on" : ""} onClick={() => setMode("proj")}>{t("pricingCompare.tabProj")}</button>
                     <button type="button" role="tab" aria-selected={mode === "sub"} className={mode === "sub" ? "on" : ""} onClick={() => setMode("sub")}>{t("pricingCompare.tabSub")}</button>
+                    <button type="button" role="tab" aria-selected={mode === "proj"} className={mode === "proj" ? "on" : ""} onClick={() => setMode("proj")}>{t("pricingCompare.tabProj")}</button>
                 </div>
             </div>
 
@@ -256,6 +256,19 @@ export default function Pricing() {
                         })}
                     </div>
 
+                    <div className="price-extras">
+                        <p><strong>{t("pricing.alwaysTitle")}</strong> {t("pricing.always")}</p>
+                        <p><strong>{t("pricing.extrasTitle")}</strong> {t("pricing.extras")}</p>
+                    </div>
+                </div>
+            </section>
+
+
+            </div>
+
+            {/* Voor elke site, los van de keuze hierboven */}
+            <section className="section care-section">
+                <div className="container">
                     {/* Onderhoud: terugkerend abonnement */}
                     <div className="care" id="onderhoud">
                         <div className="care-intro">
@@ -325,16 +338,8 @@ export default function Pricing() {
                             ))}
                         </div>
                     </div>
-
-                    <div className="price-extras">
-                        <p><strong>{t("pricing.alwaysTitle")}</strong> {t("pricing.always")}</p>
-                        <p><strong>{t("pricing.extrasTitle")}</strong> {t("pricing.extras")}</p>
-                    </div>
                 </div>
             </section>
-
-
-            </div>
 
             <ServiceStyles />
         </>

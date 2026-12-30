@@ -1132,7 +1132,6 @@
       "withCare": "Heb je al onderhoud bij mij? Dan kost het {{price}} per maand, met één uur werk."
     },
     "priceTitle": "Vooraf weten wat het kost.",
-    "priceText": "Een project krijgt vooraf een vaste prijs. Liever een vast bedrag per maand? Dan is er een abonnement, inclusief onderhoud en back-ups.",
     "scanMax": "Maximaal vier scans per maand",
     "googleCount_one": "{{count}} beoordeling op Google",
     "googleCount_other": "{{count}} beoordelingen op Google",
@@ -1291,6 +1290,65 @@
           "Gemaakt"
         ]
       ]
+    },
+    "show": {
+      "pause": "Pauzeer het beeld",
+      "play": "Speel het beeld af",
+      "measured": "Gemeten in december 2026",
+      "scores": [
+        "Snelheid",
+        "SEO",
+        "Toegankelijkheid",
+        "Online"
+      ],
+      "specs": {
+        "bigthree": [
+          [
+            "3 talen",
+            "Nederlands, Engels en Duits"
+          ],
+          [
+            "Eigen beheer",
+            "de garage zet zelf auto's online"
+          ],
+          [
+            "+17%",
+            "meer klikken uit Google in een maand"
+          ]
+        ],
+        "backend": [
+          [
+            "Betalingen",
+            "met automatische herinnering"
+          ],
+          [
+            "Contracten",
+            "digitaal, per huurder"
+          ],
+          [
+            "Eigen inlog",
+            "voor huurder en verhuurder"
+          ],
+          [
+            "Schoonmaak",
+            "een rooster per woning"
+          ]
+        ],
+        "frontend": [
+          [
+            "6 talen",
+            "elk met een eigen webadres"
+          ],
+          [
+            "−59%",
+            "wachttijd op mobiel"
+          ],
+          [
+            "+51%",
+            "vaker getoond in Google in een maand"
+          ]
+        ]
+      }
     }
   },
   "flip": {
