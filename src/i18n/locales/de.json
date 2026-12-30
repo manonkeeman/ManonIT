@@ -1146,12 +1146,30 @@
         "Neue Frage in der FAQ ergänzt"
       ]
     },
-    "numbers": [
-      "Projekte in meinem Portfolio",
-      "Sprachen auf dieser Website",
-      "Werktage bis zu deinem kostenlosen Scan",
-      "Person für Design, Code und Texte"
-    ]
+    "proof": {
+      "title": "Gemessen, nicht versprochen.",
+      "before": "Vorher",
+      "after": "Nachher",
+      "items": [
+        [
+          "Wartezeit auf dem Handy",
+          "Villa Vredestein, nach einer Wartungsrunde."
+        ],
+        [
+          "Technik für Google",
+          "SEO-Wert von 100, bei beiden Websites."
+        ],
+        [
+          "Tempo",
+          "Desktop-Wert, bei beiden Websites."
+        ],
+        [
+          "Online",
+          "Der niedrigere Wert der beiden Websites im Dezember. Die andere erreichte 100 %."
+        ]
+      ],
+      "note": "Gemessen im Dezember 2026 auf villavredestein.com und thebigthree.nl, mit Google PageSpeed, Lighthouse und UptimeRobot. SEO und Tempo sind Werte von 0 bis 100."
+    }
   },
   "flip": {
     "more": "Umdrehen",

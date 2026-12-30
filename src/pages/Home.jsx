@@ -4,7 +4,7 @@ import { FiCode, FiPenTool, FiEdit3, FiSearch, FiCamera, FiShare2 } from "react-
 import { Link } from "../assets/Components/LocaleLink.jsx";
 import { useLangPrefix } from "../assets/Components/useLangPrefix.js";
 import AiDemos from "./AiDemos.jsx";
-import { Orbit, Better, Numbers, Stars } from "./HomeExtras.jsx";
+import { Orbit, Better, Proof, Stars } from "./HomeExtras.jsx";
 import { useFlight } from "./useFlight.js";
 import "./Home.css";
 
@@ -182,6 +182,7 @@ export default function Home() {
             <AiDemos ctaHref={`${prefix}/#contact`} />
 
             <Better />
+            <Proof />
 
             {/* REVIEWS */}
             <section id="reviews" className="hm-section">
@@ -214,8 +215,6 @@ export default function Home() {
                     </div>
                 </div>
             </section>
-
-            <Numbers />
 
             {/* WERKWIJZE */}
             <section id="werkwijze" className="hm-section">

@@ -96,35 +96,68 @@ export function Better() {
 }
 
 // Loopt op tot het echte getal zodra het in beeld komt
-function Count({ to }) {
+function Count({ to, seen, digits = 0, before = "" }) {
+    const { i18n } = useTranslation();
     const ref = useRef(null);
-    const seen = useSeen(ref);
+    const show = (n) => before + n.toLocaleString(i18n.language, { minimumFractionDigits: digits, maximumFractionDigits: digits });
     useEffect(() => {
         if (!seen || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
         const start = performance.now();
         let id = requestAnimationFrame(function step(now) {
-            const p = Math.min(1, (now - start) / 900);
-            if (ref.current) ref.current.textContent = Math.round(to * (1 - (1 - p) ** 3));
+            const p = Math.min(1, Math.max(0, (now - start) / 1300));
+            if (ref.current) ref.current.textContent = show(to * (1 - (1 - p) ** 3));
             if (p < 1) id = requestAnimationFrame(step);
         });
         return () => cancelAnimationFrame(id);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [seen, to]);
-    return <strong ref={ref}>{to}</strong>;
+    return <span ref={ref}>{show(to)}</span>;
 }
 
-// Alleen cijfers die kloppen: projecten op /portfolio, talen van deze site, termijn van de scan, één maker
-const NUMBERS = [8, 7, 5, 1];
-
-export function Numbers() {
-    const { t } = useTranslation();
-    const labels = t("home.numbers", { returnObjects: true });
+function Ring({ value, seen }) {
     return (
-        <section className="hm-section hm-numbers-section">
-            <ul className="hm-in hm-numbers">
-                {NUMBERS.map((n, i) => (
-                    <li key={labels[i]} data-fly={`${(i - 1.5) * 90} ${110 + (i % 2) * 70} -380 ${(i - 1.5) * 5}`}><Count to={n} /><span>{labels[i]}</span></li>
-                ))}
-            </ul>
+        <div className="hm-ring" style={{ "--v": value }}>
+            <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" /><circle cx="60" cy="60" r="52" pathLength="100" /></svg>
+            <strong><Count to={value} seen={seen} /></strong>
+        </div>
+    );
+}
+
+// Gemeten resultaten van opgeleverde sites. Bronnen, bijwerken als er nieuwe metingen zijn:
+//  SEO 100         Lighthouse, 30 dec 2026, villavredestein.com en thebigthree.nl, mobiel en desktop
+//  snelheid 97     PageSpeed Insights desktop, 28 dec 2026, beide sites
+//  online 99,98 %  UptimeRobot, december 2026, laagste van de twee
+//  7,1 naar 2,9 s  hoofdbeeld (LCP) mobiel villavredestein.com, voor en na het onderhoud van 28 dec 2026
+export function Proof() {
+    const { t, i18n } = useTranslation();
+    const box = useRef(null);
+    const seen = useSeen(box);
+    const items = t("home.proof.items", { returnObjects: true });
+    const sec = (n) => new Intl.NumberFormat(i18n.language, { style: "unit", unit: "second", unitDisplay: "short", minimumFractionDigits: 1 }).format(n);
+    const text = ([title, detail]) => <><h3>{title}</h3><p>{detail}</p></>;
+
+    return (
+        <section id="resultaat" className="hm-section">
+            <div className="hm-in">
+                <h2 data-fly="0 70 -200 0">{t("home.proof.title")}</h2>
+                <div ref={box} className={`hm-proofs ${seen ? "is-seen" : ""}`}>
+                    <article className="hm-proof-wide" data-fly="-200 120 -420 -8">
+                        <strong className="hm-big"><Count to={59} seen={seen} before="−" />%</strong>
+                        {text(items[0])}
+                        <dl className="hm-race">
+                            <div><dt>{t("home.proof.before")}</dt><dd style={{ "--w": "100%" }}><span>{sec(7.1)}</span></dd></div>
+                            <div><dt>{t("home.proof.after")}</dt><dd style={{ "--w": "40.8%" }}><span>{sec(2.9)}</span></dd></div>
+                        </dl>
+                    </article>
+                    <article data-fly="60 200 -460 5"><Ring value={100} seen={seen} />{text(items[1])}</article>
+                    <article data-fly="220 130 -420 10"><Ring value={97} seen={seen} />{text(items[2])}</article>
+                    <article className="hm-proof-line" data-fly="0 160 -400 -3">
+                        <strong className="hm-big"><Count to={99.98} digits={2} seen={seen} />%</strong>
+                        <div>{text(items[3])}</div>
+                    </article>
+                </div>
+                <p className="hm-source">{t("home.proof.note")}</p>
+            </div>
         </section>
     );
 }

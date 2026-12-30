@@ -1146,12 +1146,30 @@
         "Nieuwe vraag toegevoegd aan de FAQ"
       ]
     },
-    "numbers": [
-      "projecten in mijn portfolio",
-      "talen op deze site",
-      "werkdagen tot je gratis scan",
-      "persoon voor ontwerp, code en teksten"
-    ]
+    "proof": {
+      "title": "Gemeten, niet beloofd.",
+      "before": "Voor",
+      "after": "Na",
+      "items": [
+        [
+          "Wachttijd op mobiel",
+          "Villa Vredestein, na één onderhoudsbeurt."
+        ],
+        [
+          "Techniek voor Google",
+          "SEO-score van 100, bij beide sites."
+        ],
+        [
+          "Snelheid",
+          "Score op desktop, bij beide sites."
+        ],
+        [
+          "Online",
+          "De laagste score van de twee sites in december. De andere haalde 100%."
+        ]
+      ],
+      "note": "Gemeten in december 2026 op villavredestein.com en thebigthree.nl, met Google PageSpeed, Lighthouse en UptimeRobot. SEO en snelheid zijn scores van 0 tot 100."
+    }
   },
   "flip": {
     "more": "Draai om",

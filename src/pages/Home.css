@@ -174,12 +174,28 @@
 .hm-quotes figcaption{ color:var(--muted) }
 .hm-quotes strong{ display:block; font-weight:500; color:var(--text) }
 
-/* Cijfers */
-.hm-numbers-section{ padding-top:0 }
-.hm-numbers{ list-style:none; padding:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px }
-.hm-numbers li{ padding:28px 24px; border-radius:20px; background:var(--card); border:1px solid var(--border); box-shadow:var(--shadow) }
-.hm-numbers strong{ display:block; margin-bottom:8px; font-family:var(--font-display); font-weight:500; font-size:clamp(3rem,5vw,4.4rem); line-height:1 }
-.hm-numbers span{ line-height:1.5; color:var(--muted) }
+/* Gemeten resultaten */
+.hm-proofs{ display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) minmax(0,1fr); gap:20px; margin-top:32px }
+.hm-proofs article{ padding:32px 30px; border-radius:22px; background:var(--card); border:1px solid var(--border); box-shadow:var(--shadow) }
+.hm-proofs h3{ margin:0 0 6px }
+.hm-proofs p{ margin:0; line-height:1.55; color:var(--muted) }
+.hm-big{ display:block; margin-bottom:12px; font-family:var(--font-display); font-weight:500; font-size:clamp(4rem,8.5vw,7.4rem); line-height:1; letter-spacing:-.03em; font-variant-numeric:tabular-nums }
+.hm-ring{ position:relative; width:100%; max-width:180px; margin:0 0 24px }
+.hm-ring svg{ display:block; width:100%; rotate:-90deg }
+.hm-ring circle{ fill:none; stroke:var(--border); stroke-width:9 }
+.hm-ring circle + circle{ stroke:var(--accent); stroke-linecap:round; stroke-dasharray:100; stroke-dashoffset:100; transition:stroke-dashoffset 1.3s cubic-bezier(.2,.7,.2,1) }
+.is-seen .hm-ring circle + circle{ stroke-dashoffset:calc(100 - var(--v)) }
+.hm-ring strong{ position:absolute; inset:0; display:grid; place-items:center; font-family:var(--font-display); font-weight:500; font-size:3.2rem; font-variant-numeric:tabular-nums }
+.hm-race{ display:grid; gap:12px; margin:28px 0 0 }
+.hm-race > div{ display:grid; grid-template-columns:4.6rem minmax(0,1fr); align-items:center; gap:12px }
+.hm-race dt{ color:var(--muted) }
+.hm-race dd{ display:flex; justify-content:flex-end; align-items:center; width:var(--w); min-width:84px; height:44px; margin:0; padding:0 16px; border-radius:12px; background:var(--border); font-weight:500; white-space:nowrap; transform-origin:left; clip-path:inset(0 100% 0 0 round 12px); transition:clip-path 1.2s cubic-bezier(.2,.7,.2,1) }
+.hm-race > div:last-child dd{ background:var(--accent); color:var(--on-accent); transition-duration:.55s; transition-delay:.5s }
+.is-seen .hm-race dd{ clip-path:inset(0 0 0 0 round 12px) }
+.hm-proof-line{ grid-column:1 / -1; display:flex; flex-wrap:wrap; align-items:center; gap:12px 44px }
+.hm-proof-line .hm-big{ margin:0 }
+.hm-proof-line > div{ flex:1 1 260px }
+.hm-source{ margin:18px 0 0; font-size:.92rem; line-height:1.55; color:var(--muted) }
 
 /* Werkwijze */
 .hm-steps{ list-style:none; margin:36px 0 26px; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:32px 48px; counter-reset:stap }
@@ -222,7 +238,7 @@
   .hm-orbit{ --r:min(33vw,200px); width:100%; margin:0 auto }
   .hm-orbit-grid{ gap:20px } .hm-orbit-text{ display:contents }
   .hm-orbit-text h2, .hm-orbit-text .hm-sub{ order:-1; margin:0 }
-  .hm-numbers{ grid-template-columns:1fr 1fr }
+  .hm-proofs{ grid-template-columns:1fr 1fr } .hm-proof-wide{ grid-column:1 / -1 }
   .hm-hero{ padding-top:32px }
   .hm-stage{ width:100%; max-width:560px; margin:0 auto }
   .hm-s1{ right:-4% } .hm-s3{ left:0 }
@@ -245,7 +261,7 @@
 @media (max-width:560px){
   .hm-quotes{ columns:1 }
   .hm-orbit button{ font-size:.78rem }
-  .hm-numbers{ gap:12px } .hm-numbers li{ padding:20px 16px }
+  .hm-proofs{ gap:12px } .hm-proofs article{ padding:22px 18px } .hm-proofs article h3{ font-size:1.1rem } .hm-ring strong{ font-size:2.4rem }
   .hm-section, .hm-hero, .hm-contact, .hm-pin-view{ padding-left:20px; padding-right:20px }
   .hm-bar > div{ overflow-x:auto; scrollbar-width:none }
   .hm-bar a{ padding:0 9px; font-size:.84rem }
