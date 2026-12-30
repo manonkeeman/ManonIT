@@ -171,7 +171,12 @@
     },
     "projects": {
       "frontend": {
-        "desc": "Diseño web para Villa Vredestein, una villa histórica en Driebergen: historia, estancias y contacto, en seis idiomas."
+        "desc": "Diseño web para Villa Vredestein, una villa histórica en Driebergen: historia, estancias y contacto, en seis idiomas.",
+        "result": {
+          "value": "+51 %",
+          "label": "más apariciones en Google",
+          "source": "De 249 a 377 impresiones: del 1 al 26 de diciembre de 2026, frente a los mismos días de noviembre. Fuente: Google Search Console."
+        }
       },
       "acupuncture": {
         "desc": "Sitio WordPress con estética tranquila e información clara para clientes."
@@ -180,7 +185,12 @@
         "desc": "Panel para arrendadores de habitaciones estudiantiles: pagos, contratos, calendario de limpieza y normas del hogar en un solo lugar."
       },
       "bigthree": {
-        "desc": "Concepto de sitio web para un taller de coches americanos. Tema oscuro con carácter americano."
+        "desc": "Web para un taller de coches americanos en Nunspeet, llamado así por GM, Ford y Chrysler. Con CMS, SEO y en tres idiomas, con un tema oscuro y con carácter.",
+        "result": {
+          "value": "+17 %",
+          "label": "más clics desde Google",
+          "source": "De 109 a 127 clics: del 1 al 25 de diciembre de 2026, frente a los mismos días de noviembre. Fuente: Google Search Console."
+        }
       },
       "marieboddaert": {
         "desc": "Web de escritora en HTML/CSS con tipografía literaria y webdesign a medida. En vivo en Netlify, optimizada para SEO y con CMS para que Marie gestione su propio contenido."

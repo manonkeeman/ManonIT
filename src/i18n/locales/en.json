@@ -232,7 +232,12 @@
     },
     "projects": {
       "frontend": {
-        "desc": "Web design for Villa Vredestein, a historic villa in Driebergen: history, stays and contact, in six languages."
+        "desc": "Web design for Villa Vredestein, a historic villa in Driebergen: history, stays and contact, in six languages.",
+        "result": {
+          "value": "+51%",
+          "label": "more often shown in Google",
+          "source": "From 249 to 377 impressions: 1 to 26 December 2026, compared with the same days in November. Source: Google Search Console."
+        }
       },
       "acupuncture": {
         "desc": "WordPress website with a calm aesthetic and clear information for clients."
@@ -244,7 +249,12 @@
         "desc": "Writer's website in HTML/CSS with literary typography and custom webdesign. Live on Netlify, SEO-optimised and equipped with a CMS so Marie manages her own content."
       },
       "bigthree": {
-        "desc": "Website for an American car garage in Nunspeet, named after GM, Ford and Chrysler. With a CMS, SEO and three languages, in a bold dark theme."
+        "desc": "Website for an American car garage in Nunspeet, named after GM, Ford and Chrysler. With a CMS, SEO and three languages, in a bold dark theme.",
+        "result": {
+          "value": "+17%",
+          "label": "more clicks from Google",
+          "source": "From 109 to 127 clicks: 1 to 25 December 2026, compared with the same days in November. Source: Google Search Console."
+        }
       },
       "casareille": {
         "desc": "A website on the smallest possible budget for renting out Casa Reille, a holiday home near Atri in Abruzzo, Italy. With the house, the surroundings, its own olive oil and the yearly olive picking holiday."
