@@ -5,7 +5,7 @@ import JsonLd from "../../assets/Components/JsonLd.jsx";
 import { MockupPicture } from "../../assets/Helpers/imageHelpers.jsx";
 
 const MOCKUP   = "/Portfolio/marie-boddaert-blog-mockup";
-const LIVE_URL = "https://marie-boddaert.netlify.app/";
+const LIVE_URL = "https://marieboddaert.nl/";
 const OG_IMAGE = "https://manonit.com/og/project-marie-boddaert.jpg";
 
 const SCHEMA = {

@@ -158,11 +158,12 @@
   force = true
 
 # SPA fallback: geprerenderde pagina's (dist/<pad>.html) worden direct
-# geserveerd; alle andere routes krijgen de onbewerkte app-shell (zie scripts/prerender.mjs)
+# geserveerd. Elk ander adres bestaat niet: dat krijgt de app-shell met code 404, zodat
+# Google het niet als pagina ziet. Nieuwe pagina? Zet hem in public/sitemap.xml, anders is het een 404.
 [[redirects]]
   from = "/*"
   to = "/app.html"
-  status = 200
+  status = 404
 
 # Long-term cache for hashed Vite assets (JS/CSS/fonts with content hash in filename)
 [[headers]]

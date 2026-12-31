@@ -1,4 +1,5 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
+import { useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { SiSubstack, SiX, SiFacebook, SiInstagram } from "react-icons/si";
 import { FaLinkedin } from "react-icons/fa";
@@ -9,11 +10,8 @@ const SUBSTACK = "https://manonkeeman.substack.com";
 export default function ArticleFooter({ shareTitle, shareText }) {
     const { t } = useTranslation();
     const [copied, setCopied] = useState(false);
-    const [articleUrl, setArticleUrl] = useState("");
-
-    useEffect(() => {
-        setArticleUrl(window.location.href);
-    }, []);
+    // Vast adres, zodat de deellinks ook in de voorgerenderde HTML kloppen
+    const articleUrl = `https://manonit.com${useLocation().pathname}`;
 
     const enc = encodeURIComponent(articleUrl);
     const encTweet = encodeURIComponent(`${shareText || shareTitle} | door Manon Keeman`);

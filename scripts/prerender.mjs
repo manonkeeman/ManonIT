@@ -6,8 +6,9 @@
 // slaat de volledig gerenderde HTML op als dist/<pad>.html. Netlify serveert
 // die bestanden direct; in de browser neemt React het daarna gewoon over.
 //
-// Gaat er iets mis (bijv. Chrome start niet op de buildserver), dan faalt de
-// build niet: de site werkt dan zoals voorheen, alleen zonder prerendering.
+// Gaat er iets mis (bijv. Chrome start niet op de buildserver), dan stopt de build
+// en blijft de vorige versie live. Zonder prerendering zou elke pagina een 404 geven
+// (zie de laatste redirect in netlify.toml).
 
 import { createServer } from "node:http";
 import { readFile, writeFile, mkdir, copyFile, stat } from "node:fs/promises";
@@ -55,8 +56,7 @@ async function main() {
     try {
         puppeteer = (await import("puppeteer")).default;
     } catch {
-        console.warn("[prerender] puppeteer niet beschikbaar, overgeslagen");
-        return;
+        throw new Error("puppeteer niet beschikbaar");
     }
 
     const routes = await routesFromSitemap();
@@ -121,8 +121,10 @@ async function main() {
         server.close();
     }
     console.log(`[prerender] ${ok}/${routes.length} pagina's geprerenderd`);
+    if (ok < routes.length) throw new Error(`${routes.length - ok} pagina's niet geprerenderd`);
 }
 
 main().catch((err) => {
-    console.warn("[prerender] mislukt, site blijft een gewone SPA:", err.message);
+    console.error("[prerender] mislukt, build gestopt:", err.message);
+    process.exit(1);
 });
