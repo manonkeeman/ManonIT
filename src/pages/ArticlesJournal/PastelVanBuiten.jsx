@@ -58,7 +58,7 @@ const bodies = {
             </p>
             <p>
                 Bekijk Marie's website:{" "}
-                <a href="https://marie-boddaert.netlify.app" target="_blank" rel="noreferrer">
+                <a href="https://marieboddaert.nl" target="_blank" rel="noreferrer">
                     marieboddaert.nl
                 </a>
             </p>
@@ -117,7 +117,7 @@ const bodies = {
             </p>
             <p>
                 Visit Marie's website:{" "}
-                <a href="https://marie-boddaert.netlify.app" target="_blank" rel="noreferrer">
+                <a href="https://marieboddaert.nl" target="_blank" rel="noreferrer">
                     marieboddaert.nl
                 </a>
             </p>
@@ -179,7 +179,7 @@ const bodies = {
             </p>
             <p>
                 Visitez le site de Marie:{" "}
-                <a href="https://marie-boddaert.netlify.app" target="_blank" rel="noreferrer">
+                <a href="https://marieboddaert.nl" target="_blank" rel="noreferrer">
                     marieboddaert.nl
                 </a>
             </p>
@@ -241,7 +241,7 @@ const bodies = {
             </p>
             <p>
                 Besuchen Sie Maries Website:{" "}
-                <a href="https://marie-boddaert.netlify.app" target="_blank" rel="noreferrer">
+                <a href="https://marieboddaert.nl" target="_blank" rel="noreferrer">
                     marieboddaert.nl
                 </a>
             </p>
@@ -303,7 +303,7 @@ const bodies = {
             </p>
             <p>
                 Visita el sitio de Marie:{" "}
-                <a href="https://marie-boddaert.netlify.app" target="_blank" rel="noreferrer">
+                <a href="https://marieboddaert.nl" target="_blank" rel="noreferrer">
                     marieboddaert.nl
                 </a>
             </p>
@@ -364,7 +364,7 @@ const bodies = {
             </p>
             <p>
                 Visita il sito di Marie:{" "}
-                <a href="https://marie-boddaert.netlify.app" target="_blank" rel="noreferrer">
+                <a href="https://marieboddaert.nl" target="_blank" rel="noreferrer">
                     marieboddaert.nl
                 </a>
             </p>
@@ -422,7 +422,7 @@ const bodies = {
             </p>
             <p>
                 Відвідай сайт Марі:{" "}
-                <a href="https://marie-boddaert.netlify.app" target="_blank" rel="noreferrer">
+                <a href="https://marieboddaert.nl" target="_blank" rel="noreferrer">
                     marieboddaert.nl
                 </a>
             </p>
